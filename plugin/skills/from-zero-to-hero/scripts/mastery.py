@@ -25,7 +25,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-VERSION = "1.2.1"
+VERSION = "1.2.2"
 
 
 def say(*lines):

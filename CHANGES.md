@@ -1,5 +1,9 @@
 # Changes
 
+## 1.2.2
+
+- An icon, and a README in the plugin that says everything it does and saves on the computer. The skill itself is the same
+
 ## 1.2.1
 
 - The skill has a new name, From Zero to Hero. Before: Mastery Anything
