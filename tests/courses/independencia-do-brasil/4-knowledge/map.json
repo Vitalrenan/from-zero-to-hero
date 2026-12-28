@@ -1,0 +1,1622 @@
+{
+ "kts": {
+  "bloqueio-continental": {
+   "name": "Bloqueio Continental",
+   "type": "concept",
+   "class": "M01-C01",
+   "page": 1,
+   "title": "O Bloqueio Continental",
+   "from": [
+    "S01-p1"
+   ],
+   "used_again": [
+    "M01-C01, page 2"
+   ],
+   "needs": [],
+   "needed_by": [
+    "decisao-de-partir"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "bloqueio-continental-e1",
+    "bloqueio-continental-e2",
+    "bloqueio-continental-m1",
+    "bloqueio-continental-m2",
+    "bloqueio-continental-m3",
+    "bloqueio-continental-m4",
+    "bloqueio-continental-h1",
+    "bloqueio-continental-h2",
+    "bloqueio-continental-h3"
+   ],
+   "mixed_in": [
+    "decisao-de-partir-h1",
+    "decisao-de-partir-h3",
+    "chegada-1808-h2",
+    "abertura-dos-portos-h2"
+   ]
+  },
+  "decisao-de-partir": {
+   "name": "A decisão de partir",
+   "type": "concept",
+   "class": "M01-C01",
+   "page": 2,
+   "title": "A decisão de partir",
+   "from": [
+    "S01-p2",
+    "S01-p12"
+   ],
+   "used_again": [
+    "M01-C01, page 3",
+    "M01-C01, page 5"
+   ],
+   "needs": [
+    "bloqueio-continental"
+   ],
+   "needed_by": [
+    "chegada-1808"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "decisao-de-partir-e1",
+    "decisao-de-partir-e2",
+    "decisao-de-partir-m1",
+    "decisao-de-partir-m2",
+    "decisao-de-partir-m3",
+    "decisao-de-partir-m4",
+    "decisao-de-partir-h1",
+    "decisao-de-partir-h2",
+    "decisao-de-partir-h3"
+   ],
+   "mixed_in": [
+    "bloqueio-continental-h1",
+    "bloqueio-continental-h2",
+    "chegada-1808-h2",
+    "chegada-1808-h3",
+    "papel-da-inglaterra-h1",
+    "fim-da-proibicao-h3",
+    "d-joao-h1",
+    "volta-do-rei-h3"
+   ]
+  },
+  "chegada-1808": {
+   "name": "A chegada em 1808",
+   "type": "fact",
+   "class": "M01-C01",
+   "page": 3,
+   "title": "A chegada em 1808",
+   "from": [
+    "S01-p3",
+    "S02"
+   ],
+   "used_again": [
+    "M01-C01, page 4",
+    "M01-C02, page 1",
+    "M01-C02, page 3"
+   ],
+   "needs": [
+    "decisao-de-partir"
+   ],
+   "needed_by": [
+    "abertura-dos-portos",
+    "rio-sede",
+    "fim-da-proibicao"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "chegada-1808-e1",
+    "chegada-1808-e2",
+    "chegada-1808-m1",
+    "chegada-1808-m2",
+    "chegada-1808-m3",
+    "chegada-1808-m4",
+    "chegada-1808-h1",
+    "chegada-1808-h2",
+    "chegada-1808-h3"
+   ],
+   "mixed_in": [
+    "decisao-de-partir-h2",
+    "rio-sede-h2",
+    "fim-da-proibicao-h3"
+   ]
+  },
+  "abertura-dos-portos": {
+   "name": "Abertura dos portos",
+   "type": "fact",
+   "class": "M01-C01",
+   "page": 4,
+   "title": "Abertura dos portos",
+   "from": [
+    "S01-p4",
+    "S03-p1"
+   ],
+   "used_again": [
+    "M01-C01, page 5",
+    "M01-C03, page 4"
+   ],
+   "needs": [
+    "chegada-1808"
+   ],
+   "needed_by": [
+    "papel-da-inglaterra",
+    "quase-um-pais"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "abertura-dos-portos-e1",
+    "abertura-dos-portos-e2",
+    "abertura-dos-portos-m1",
+    "abertura-dos-portos-m2",
+    "abertura-dos-portos-m3",
+    "abertura-dos-portos-m4",
+    "abertura-dos-portos-h1",
+    "abertura-dos-portos-h2",
+    "abertura-dos-portos-h3"
+   ],
+   "mixed_in": [
+    "bloqueio-continental-h3",
+    "chegada-1808-h1",
+    "papel-da-inglaterra-h1",
+    "papel-da-inglaterra-h2",
+    "papel-da-inglaterra-h3",
+    "novas-instituicoes-h3",
+    "fim-da-proibicao-h1",
+    "fim-da-proibicao-h2",
+    "reino-unido-h2",
+    "quase-um-pais-h2",
+    "quase-um-pais-h3"
+   ]
+  },
+  "papel-da-inglaterra": {
+   "name": "O papel da Inglaterra",
+   "type": "concept",
+   "class": "M01-C01",
+   "page": 5,
+   "title": "O papel da Inglaterra",
+   "from": [
+    "S01-p4",
+    "S01-p5"
+   ],
+   "used_again": [
+    "M03-C02, page 1"
+   ],
+   "needs": [
+    "abertura-dos-portos"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "papel-da-inglaterra-e1",
+    "papel-da-inglaterra-e2",
+    "papel-da-inglaterra-m1",
+    "papel-da-inglaterra-m2",
+    "papel-da-inglaterra-m3",
+    "papel-da-inglaterra-m4",
+    "papel-da-inglaterra-h1",
+    "papel-da-inglaterra-h2",
+    "papel-da-inglaterra-h3"
+   ],
+   "mixed_in": [
+    "bloqueio-continental-h3",
+    "decisao-de-partir-h3",
+    "abertura-dos-portos-h1",
+    "fim-da-proibicao-h1",
+    "reconhecimento-h1"
+   ]
+  },
+  "rio-sede": {
+   "name": "O Rio, sede da corte",
+   "type": "concept",
+   "class": "M01-C02",
+   "page": 1,
+   "title": "O Rio, sede da corte",
+   "from": [
+    "S01-p6"
+   ],
+   "used_again": [
+    "M01-C02, page 2",
+    "M01-C02, page 4",
+    "M01-C02, page 5",
+    "M01-C03, page 1"
+   ],
+   "needs": [
+    "chegada-1808"
+   ],
+   "needed_by": [
+    "novas-instituicoes",
+    "vida-no-rio",
+    "custo-da-corte",
+    "reino-unido"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "rio-sede-e1",
+    "rio-sede-e2",
+    "rio-sede-m1",
+    "rio-sede-m2",
+    "rio-sede-m3",
+    "rio-sede-m4",
+    "rio-sede-h1",
+    "rio-sede-h2",
+    "rio-sede-h3"
+   ],
+   "mixed_in": [
+    "novas-instituicoes-h2",
+    "vida-no-rio-h1",
+    "custo-da-corte-h1",
+    "custo-da-corte-h2",
+    "reino-unido-h1",
+    "revolucao-pernambucana-h3",
+    "quase-um-pais-h1",
+    "revolucao-do-porto-h2",
+    "d-pedro-h2"
+   ]
+  },
+  "novas-instituicoes": {
+   "name": "Novas instituições",
+   "type": "fact",
+   "class": "M01-C02",
+   "page": 2,
+   "title": "Novas instituições",
+   "from": [
+    "S01-p7"
+   ],
+   "used_again": [
+    "M01-C02, page 4",
+    "M01-C03, page 4"
+   ],
+   "needs": [
+    "rio-sede"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "novas-instituicoes-e1",
+    "novas-instituicoes-e2",
+    "novas-instituicoes-m1",
+    "novas-instituicoes-m2",
+    "novas-instituicoes-m3",
+    "novas-instituicoes-m4",
+    "novas-instituicoes-h1",
+    "novas-instituicoes-h2",
+    "novas-instituicoes-h3"
+   ],
+   "mixed_in": [
+    "rio-sede-h1",
+    "vida-no-rio-h3",
+    "custo-da-corte-h1",
+    "quase-um-pais-h2"
+   ]
+  },
+  "fim-da-proibicao": {
+   "name": "Fábricas permitidas",
+   "type": "fact",
+   "class": "M01-C02",
+   "page": 3,
+   "title": "Fábricas permitidas",
+   "from": [
+    "S01-p8",
+    "S03-p1"
+   ],
+   "used_again": [],
+   "needs": [
+    "chegada-1808"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "fim-da-proibicao-e1",
+    "fim-da-proibicao-e2",
+    "fim-da-proibicao-m1",
+    "fim-da-proibicao-m2",
+    "fim-da-proibicao-m3",
+    "fim-da-proibicao-m4",
+    "fim-da-proibicao-h1",
+    "fim-da-proibicao-h2",
+    "fim-da-proibicao-h3"
+   ],
+   "mixed_in": [
+    "abertura-dos-portos-h3",
+    "novas-instituicoes-h3",
+    "reino-unido-h2",
+    "d-joao-h1"
+   ]
+  },
+  "vida-no-rio": {
+   "name": "A vida no Rio muda",
+   "type": "concept",
+   "class": "M01-C02",
+   "page": 4,
+   "title": "A vida no Rio muda",
+   "from": [
+    "S01-p9"
+   ],
+   "used_again": [],
+   "needs": [
+    "rio-sede"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "vida-no-rio-e1",
+    "vida-no-rio-e2",
+    "vida-no-rio-m1",
+    "vida-no-rio-m2",
+    "vida-no-rio-m3",
+    "vida-no-rio-m4",
+    "vida-no-rio-h1",
+    "vida-no-rio-h2",
+    "vida-no-rio-h3"
+   ],
+   "mixed_in": [
+    "novas-instituicoes-h1"
+   ]
+  },
+  "custo-da-corte": {
+   "name": "O custo da corte",
+   "type": "concept",
+   "class": "M01-C02",
+   "page": 5,
+   "title": "O custo da corte",
+   "from": [
+    "S01-p10"
+   ],
+   "used_again": [
+    "M01-C03, page 3"
+   ],
+   "needs": [
+    "rio-sede"
+   ],
+   "needed_by": [
+    "revolucao-pernambucana"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "custo-da-corte-e1",
+    "custo-da-corte-e2",
+    "custo-da-corte-m1",
+    "custo-da-corte-m2",
+    "custo-da-corte-m3",
+    "custo-da-corte-m4",
+    "custo-da-corte-h1",
+    "custo-da-corte-h2",
+    "custo-da-corte-h3"
+   ],
+   "mixed_in": [
+    "rio-sede-h3",
+    "vida-no-rio-h2",
+    "revolucao-pernambucana-h1",
+    "revolucao-pernambucana-h3"
+   ]
+  },
+  "reino-unido": {
+   "name": "Reino Unido em 1815",
+   "type": "fact",
+   "class": "M01-C03",
+   "page": 1,
+   "title": "Reino Unido em 1815",
+   "from": [
+    "S01-p11",
+    "S02",
+    "S03-p1"
+   ],
+   "used_again": [
+    "M01-C03, page 2",
+    "M01-C03, page 4",
+    "M02-C01, page 1"
+   ],
+   "needs": [
+    "rio-sede"
+   ],
+   "needed_by": [
+    "d-joao",
+    "quase-um-pais",
+    "revolucao-do-porto"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "reino-unido-e1",
+    "reino-unido-e2",
+    "reino-unido-m1",
+    "reino-unido-m2",
+    "reino-unido-m3",
+    "reino-unido-m4",
+    "reino-unido-h1",
+    "reino-unido-h2",
+    "reino-unido-h3"
+   ],
+   "mixed_in": [
+    "d-joao-h2",
+    "d-joao-h3",
+    "revolucao-pernambucana-h2",
+    "quase-um-pais-h1",
+    "quase-um-pais-h3",
+    "sete-de-setembro-h3"
+   ]
+  },
+  "d-joao": {
+   "name": "D. João VI",
+   "type": "fact",
+   "class": "M01-C03",
+   "page": 2,
+   "title": "D. João VI",
+   "from": [
+    "S01-p12"
+   ],
+   "used_again": [
+    "M02-C01, page 2",
+    "M02-C01, page 3"
+   ],
+   "needs": [
+    "reino-unido"
+   ],
+   "needed_by": [
+    "volta-do-rei"
+   ],
+   "vs": [
+    "d-pedro"
+   ],
+   "with": [],
+   "questions": [
+    "d-joao-e1",
+    "d-joao-e2",
+    "d-joao-m1",
+    "d-joao-m2",
+    "d-joao-m3",
+    "d-joao-m4",
+    "d-joao-h1",
+    "d-joao-h2",
+    "d-joao-h3"
+   ],
+   "mixed_in": [
+    "reino-unido-h3",
+    "revolucao-do-porto-h2",
+    "volta-do-rei-h2",
+    "d-pedro-h1",
+    "d-pedro-h3",
+    "imperador-h1",
+    "imperador-h3"
+   ]
+  },
+  "revolucao-pernambucana": {
+   "name": "Revolução Pernambucana",
+   "type": "fact",
+   "class": "M01-C03",
+   "page": 3,
+   "title": "Revolução Pernambucana",
+   "from": [
+    "S01-p13",
+    "S03-p1"
+   ],
+   "used_again": [],
+   "needs": [
+    "custo-da-corte"
+   ],
+   "needed_by": [],
+   "vs": [
+    "revolucao-do-porto"
+   ],
+   "with": [],
+   "questions": [
+    "revolucao-pernambucana-e1",
+    "revolucao-pernambucana-e2",
+    "revolucao-pernambucana-m1",
+    "revolucao-pernambucana-m2",
+    "revolucao-pernambucana-m3",
+    "revolucao-pernambucana-m4",
+    "revolucao-pernambucana-h1",
+    "revolucao-pernambucana-h2",
+    "revolucao-pernambucana-h3"
+   ],
+   "mixed_in": [
+    "custo-da-corte-h3",
+    "d-joao-h3",
+    "revolucao-do-porto-h1",
+    "revolucao-do-porto-h3",
+    "o-que-nao-mudou-h2"
+   ]
+  },
+  "quase-um-pais": {
+   "name": "Quase um país",
+   "type": "concept",
+   "class": "M01-C03",
+   "page": 4,
+   "title": "Quase um país",
+   "from": [
+    "S01-p14"
+   ],
+   "used_again": [],
+   "needs": [
+    "reino-unido",
+    "abertura-dos-portos"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "quase-um-pais-e1",
+    "quase-um-pais-e2",
+    "quase-um-pais-m1",
+    "quase-um-pais-m2",
+    "quase-um-pais-m3",
+    "quase-um-pais-m4",
+    "quase-um-pais-h1",
+    "quase-um-pais-h2",
+    "quase-um-pais-h3"
+   ],
+   "mixed_in": [
+    "volta-do-rei-h1",
+    "cortes-de-lisboa-h1"
+   ]
+  },
+  "revolucao-do-porto": {
+   "name": "Revolução do Porto",
+   "type": "fact",
+   "class": "M02-C01",
+   "page": 1,
+   "title": "Revolução do Porto",
+   "from": [
+    "S01-p15",
+    "S02",
+    "S03-p2"
+   ],
+   "used_again": [
+    "M02-C01, page 2",
+    "M02-C02, page 1"
+   ],
+   "needs": [
+    "reino-unido"
+   ],
+   "needed_by": [
+    "volta-do-rei"
+   ],
+   "vs": [
+    "revolucao-pernambucana"
+   ],
+   "with": [],
+   "questions": [
+    "revolucao-do-porto-e1",
+    "revolucao-do-porto-e2",
+    "revolucao-do-porto-m1",
+    "revolucao-do-porto-m2",
+    "revolucao-do-porto-m3",
+    "revolucao-do-porto-m4",
+    "revolucao-do-porto-h1",
+    "revolucao-do-porto-h2",
+    "revolucao-do-porto-h3"
+   ],
+   "mixed_in": [
+    "volta-do-rei-h1",
+    "volta-do-rei-h2",
+    "volta-do-rei-h3",
+    "cortes-de-lisboa-h2",
+    "sete-de-setembro-h2",
+    "constituicao-h1"
+   ]
+  },
+  "volta-do-rei": {
+   "name": "A volta do rei",
+   "type": "fact",
+   "class": "M02-C01",
+   "page": 2,
+   "title": "A volta do rei",
+   "from": [
+    "S01-p16"
+   ],
+   "used_again": [
+    "M02-C01, page 3",
+    "M02-C02, page 1"
+   ],
+   "needs": [
+    "revolucao-do-porto",
+    "d-joao"
+   ],
+   "needed_by": [
+    "d-pedro"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "volta-do-rei-e1",
+    "volta-do-rei-e2",
+    "volta-do-rei-m1",
+    "volta-do-rei-m2",
+    "volta-do-rei-m3",
+    "volta-do-rei-m4",
+    "volta-do-rei-h1",
+    "volta-do-rei-h2",
+    "volta-do-rei-h3"
+   ],
+   "mixed_in": [
+    "d-pedro-h1",
+    "d-pedro-h2",
+    "cortes-de-lisboa-h3",
+    "dia-do-fico-h2"
+   ]
+  },
+  "d-pedro": {
+   "name": "D. Pedro, o regente",
+   "type": "fact",
+   "class": "M02-C01",
+   "page": 3,
+   "title": "D. Pedro, o regente",
+   "from": [
+    "S01-p17"
+   ],
+   "used_again": [
+    "M03-C01, page 1"
+   ],
+   "needs": [
+    "volta-do-rei"
+   ],
+   "needed_by": [
+    "cortes-de-lisboa"
+   ],
+   "vs": [
+    "d-joao"
+   ],
+   "with": [],
+   "questions": [
+    "d-pedro-e1",
+    "d-pedro-e2",
+    "d-pedro-m1",
+    "d-pedro-m2",
+    "d-pedro-m3",
+    "d-pedro-m4",
+    "d-pedro-h1",
+    "d-pedro-h2",
+    "d-pedro-h3"
+   ],
+   "mixed_in": [
+    "cortes-de-lisboa-h1",
+    "cortes-de-lisboa-h3",
+    "dia-do-fico-h3",
+    "imperador-h1"
+   ]
+  },
+  "cortes-de-lisboa": {
+   "name": "As ordens de Lisboa",
+   "type": "concept",
+   "class": "M02-C02",
+   "page": 1,
+   "title": "Dois anos que mudaram tudo",
+   "from": [
+    "S01-p18",
+    "S01-p20"
+   ],
+   "used_again": [],
+   "needs": [
+    "d-pedro"
+   ],
+   "needed_by": [
+    "dia-do-fico"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "cortes-de-lisboa-e1",
+    "cortes-de-lisboa-e2",
+    "cortes-de-lisboa-m1",
+    "cortes-de-lisboa-m2",
+    "cortes-de-lisboa-m3",
+    "cortes-de-lisboa-m4",
+    "cortes-de-lisboa-h1",
+    "cortes-de-lisboa-h2",
+    "cortes-de-lisboa-h3"
+   ],
+   "mixed_in": [
+    "dia-do-fico-h1",
+    "dia-do-fico-h2"
+   ]
+  },
+  "dia-do-fico": {
+   "name": "O Dia do Fico",
+   "type": "fact",
+   "class": "M02-C02",
+   "page": 1,
+   "title": "Dois anos que mudaram tudo",
+   "from": [
+    "S01-p18",
+    "S01-p20"
+   ],
+   "used_again": [
+    "M02-C02, page 2"
+   ],
+   "needs": [
+    "cortes-de-lisboa"
+   ],
+   "needed_by": [
+    "sete-de-setembro"
+   ],
+   "vs": [
+    "sete-de-setembro"
+   ],
+   "with": [],
+   "questions": [
+    "dia-do-fico-e1",
+    "dia-do-fico-e2",
+    "dia-do-fico-m1",
+    "dia-do-fico-m2",
+    "dia-do-fico-m3",
+    "dia-do-fico-m4",
+    "dia-do-fico-h1",
+    "dia-do-fico-h2",
+    "dia-do-fico-h3"
+   ],
+   "mixed_in": [
+    "sete-de-setembro-h1",
+    "sete-de-setembro-h2",
+    "guerras-h2"
+   ]
+  },
+  "sete-de-setembro": {
+   "name": "7 de setembro",
+   "type": "fact",
+   "class": "M02-C02",
+   "page": 2,
+   "title": "7 de setembro",
+   "from": [
+    "S01-p19",
+    "S02",
+    "S03-p2"
+   ],
+   "used_again": [
+    "M03-C01, page 1",
+    "M03-C01, page 2"
+   ],
+   "needs": [
+    "dia-do-fico"
+   ],
+   "needed_by": [
+    "imperador",
+    "guerras"
+   ],
+   "vs": [
+    "dia-do-fico"
+   ],
+   "with": [],
+   "questions": [
+    "sete-de-setembro-e1",
+    "sete-de-setembro-e2",
+    "sete-de-setembro-m1",
+    "sete-de-setembro-m2",
+    "sete-de-setembro-m3",
+    "sete-de-setembro-m4",
+    "sete-de-setembro-h1",
+    "sete-de-setembro-h2",
+    "sete-de-setembro-h3"
+   ],
+   "mixed_in": [
+    "dia-do-fico-h1",
+    "dia-do-fico-h3",
+    "imperador-h2",
+    "guerras-h1",
+    "guerras-h2",
+    "constituicao-h3",
+    "reconhecimento-h2",
+    "o-que-nao-mudou-h1"
+   ]
+  },
+  "imperador": {
+   "name": "D. Pedro I, imperador",
+   "type": "fact",
+   "class": "M03-C01",
+   "page": 1,
+   "title": "D. Pedro I, imperador",
+   "from": [
+    "S01-p21",
+    "S03-p2"
+   ],
+   "used_again": [
+    "M03-C01, page 3"
+   ],
+   "needs": [
+    "sete-de-setembro"
+   ],
+   "needed_by": [
+    "constituicao"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "imperador-e1",
+    "imperador-e2",
+    "imperador-m1",
+    "imperador-m2",
+    "imperador-m3",
+    "imperador-m4",
+    "imperador-h1",
+    "imperador-h2",
+    "imperador-h3"
+   ],
+   "mixed_in": [
+    "guerras-h3",
+    "constituicao-h2",
+    "constituicao-h3",
+    "o-que-nao-mudou-h2"
+   ]
+  },
+  "guerras": {
+   "name": "Guerras de independência",
+   "type": "concept",
+   "class": "M03-C01",
+   "page": 2,
+   "title": "Guerras de independência",
+   "from": [
+    "S01-p22"
+   ],
+   "used_again": [
+    "M03-C02, page 1"
+   ],
+   "needs": [
+    "sete-de-setembro"
+   ],
+   "needed_by": [
+    "reconhecimento"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "guerras-e1",
+    "guerras-e2",
+    "guerras-m1",
+    "guerras-m2",
+    "guerras-m3",
+    "guerras-m4",
+    "guerras-h1",
+    "guerras-h2",
+    "guerras-h3"
+   ],
+   "mixed_in": [
+    "reconhecimento-h2",
+    "reconhecimento-h3"
+   ]
+  },
+  "constituicao": {
+   "name": "Constituição de 1824",
+   "type": "fact",
+   "class": "M03-C01",
+   "page": 3,
+   "title": "Constituição de 1824",
+   "from": [
+    "S01-p23",
+    "S03-p2"
+   ],
+   "used_again": [
+    "M03-C02, page 2"
+   ],
+   "needs": [
+    "imperador"
+   ],
+   "needed_by": [
+    "o-que-nao-mudou"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "constituicao-e1",
+    "constituicao-e2",
+    "constituicao-m1",
+    "constituicao-m2",
+    "constituicao-m3",
+    "constituicao-m4",
+    "constituicao-h1",
+    "constituicao-h2",
+    "constituicao-h3"
+   ],
+   "mixed_in": [
+    "reconhecimento-h3",
+    "o-que-nao-mudou-h3"
+   ]
+  },
+  "reconhecimento": {
+   "name": "O reconhecimento em 1825",
+   "type": "fact",
+   "class": "M03-C02",
+   "page": 1,
+   "title": "O reconhecimento em 1825",
+   "from": [
+    "S01-p24",
+    "S03-p2"
+   ],
+   "used_again": [],
+   "needs": [
+    "guerras"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "reconhecimento-e1",
+    "reconhecimento-e2",
+    "reconhecimento-m1",
+    "reconhecimento-m2",
+    "reconhecimento-m3",
+    "reconhecimento-m4",
+    "reconhecimento-h1",
+    "reconhecimento-h2",
+    "reconhecimento-h3"
+   ],
+   "mixed_in": []
+  },
+  "o-que-nao-mudou": {
+   "name": "O que não mudou",
+   "type": "concept",
+   "class": "M03-C02",
+   "page": 2,
+   "title": "O que não mudou",
+   "from": [
+    "S01-p25"
+   ],
+   "used_again": [],
+   "needs": [
+    "constituicao"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "o-que-nao-mudou-e1",
+    "o-que-nao-mudou-e2",
+    "o-que-nao-mudou-m1",
+    "o-que-nao-mudou-m2",
+    "o-que-nao-mudou-m3",
+    "o-que-nao-mudou-m4",
+    "o-que-nao-mudou-h1",
+    "o-que-nao-mudou-h2",
+    "o-que-nao-mudou-h3"
+   ],
+   "mixed_in": []
+  }
+ },
+ "sources": {
+  "S01-p1": {
+   "pages": [
+    "M01-C01, page 1"
+   ],
+   "kts": [
+    "bloqueio-continental"
+   ],
+   "questions": [
+    "bloqueio-continental-e1",
+    "bloqueio-continental-e2",
+    "bloqueio-continental-m1",
+    "bloqueio-continental-m2",
+    "bloqueio-continental-m3",
+    "bloqueio-continental-m4",
+    "bloqueio-continental-h1",
+    "bloqueio-continental-h2",
+    "bloqueio-continental-h3",
+    "decisao-de-partir-m4",
+    "decisao-de-partir-h1",
+    "chegada-1808-h2",
+    "abertura-dos-portos-h2"
+   ]
+  },
+  "S01-p2": {
+   "pages": [
+    "M01-C01, page 2"
+   ],
+   "kts": [
+    "decisao-de-partir"
+   ],
+   "questions": [
+    "bloqueio-continental-h1",
+    "bloqueio-continental-h2",
+    "decisao-de-partir-e1",
+    "decisao-de-partir-e2",
+    "decisao-de-partir-m1",
+    "decisao-de-partir-m2",
+    "decisao-de-partir-m3",
+    "decisao-de-partir-m4",
+    "decisao-de-partir-h1",
+    "decisao-de-partir-h2",
+    "decisao-de-partir-h3",
+    "chegada-1808-m1",
+    "chegada-1808-h2",
+    "chegada-1808-h3",
+    "papel-da-inglaterra-h1",
+    "volta-do-rei-h3"
+   ]
+  },
+  "S01-p3": {
+   "pages": [
+    "M01-C01, page 3"
+   ],
+   "kts": [
+    "chegada-1808"
+   ],
+   "questions": [
+    "decisao-de-partir-h2",
+    "chegada-1808-e1",
+    "chegada-1808-e2",
+    "chegada-1808-m1",
+    "chegada-1808-m2",
+    "chegada-1808-m3",
+    "chegada-1808-m4",
+    "chegada-1808-h1",
+    "chegada-1808-h2",
+    "chegada-1808-h3",
+    "rio-sede-h2"
+   ]
+  },
+  "S01-p4": {
+   "pages": [
+    "M01-C01, page 4",
+    "M01-C01, page 5"
+   ],
+   "kts": [
+    "abertura-dos-portos",
+    "papel-da-inglaterra"
+   ],
+   "questions": [
+    "bloqueio-continental-h3",
+    "chegada-1808-h1",
+    "abertura-dos-portos-e1",
+    "abertura-dos-portos-e2",
+    "abertura-dos-portos-m1",
+    "abertura-dos-portos-m2",
+    "abertura-dos-portos-m3",
+    "abertura-dos-portos-m4",
+    "abertura-dos-portos-h1",
+    "abertura-dos-portos-h2",
+    "abertura-dos-portos-h3",
+    "papel-da-inglaterra-m3",
+    "papel-da-inglaterra-m4",
+    "papel-da-inglaterra-h2",
+    "papel-da-inglaterra-h3",
+    "fim-da-proibicao-h2",
+    "reino-unido-h2",
+    "quase-um-pais-h2"
+   ]
+  },
+  "S01-p5": {
+   "pages": [
+    "M01-C01, page 5"
+   ],
+   "kts": [
+    "papel-da-inglaterra"
+   ],
+   "questions": [
+    "decisao-de-partir-h3",
+    "abertura-dos-portos-h1",
+    "papel-da-inglaterra-e1",
+    "papel-da-inglaterra-e2",
+    "papel-da-inglaterra-m1",
+    "papel-da-inglaterra-m2",
+    "papel-da-inglaterra-m3",
+    "papel-da-inglaterra-m4",
+    "papel-da-inglaterra-h1",
+    "papel-da-inglaterra-h2",
+    "papel-da-inglaterra-h3",
+    "fim-da-proibicao-h1",
+    "reconhecimento-h1"
+   ]
+  },
+  "S01-p6": {
+   "pages": [
+    "M01-C02, page 1"
+   ],
+   "kts": [
+    "rio-sede"
+   ],
+   "questions": [
+    "rio-sede-e1",
+    "rio-sede-e2",
+    "rio-sede-m1",
+    "rio-sede-m2",
+    "rio-sede-m3",
+    "rio-sede-m4",
+    "rio-sede-h1",
+    "rio-sede-h2",
+    "rio-sede-h3",
+    "novas-instituicoes-h2",
+    "vida-no-rio-h1",
+    "custo-da-corte-h2",
+    "reino-unido-h1",
+    "revolucao-pernambucana-h3",
+    "revolucao-do-porto-h2"
+   ]
+  },
+  "S01-p7": {
+   "pages": [
+    "M01-C02, page 2"
+   ],
+   "kts": [
+    "novas-instituicoes"
+   ],
+   "questions": [
+    "rio-sede-h1",
+    "novas-instituicoes-e1",
+    "novas-instituicoes-e2",
+    "novas-instituicoes-m1",
+    "novas-instituicoes-m2",
+    "novas-instituicoes-m3",
+    "novas-instituicoes-m4",
+    "novas-instituicoes-h1",
+    "novas-instituicoes-h2",
+    "novas-instituicoes-h3",
+    "vida-no-rio-h3",
+    "custo-da-corte-h1",
+    "quase-um-pais-m2",
+    "quase-um-pais-h2"
+   ]
+  },
+  "S01-p8": {
+   "pages": [
+    "M01-C02, page 3"
+   ],
+   "kts": [
+    "fim-da-proibicao"
+   ],
+   "questions": [
+    "abertura-dos-portos-h3",
+    "novas-instituicoes-h3",
+    "fim-da-proibicao-e1",
+    "fim-da-proibicao-e2",
+    "fim-da-proibicao-m1",
+    "fim-da-proibicao-m2",
+    "fim-da-proibicao-m3",
+    "fim-da-proibicao-m4",
+    "fim-da-proibicao-h1",
+    "fim-da-proibicao-h2",
+    "fim-da-proibicao-h3",
+    "d-joao-h1"
+   ]
+  },
+  "S01-p9": {
+   "pages": [
+    "M01-C02, page 4"
+   ],
+   "kts": [
+    "vida-no-rio"
+   ],
+   "questions": [
+    "novas-instituicoes-h1",
+    "vida-no-rio-e1",
+    "vida-no-rio-e2",
+    "vida-no-rio-m1",
+    "vida-no-rio-m2",
+    "vida-no-rio-m3",
+    "vida-no-rio-m4",
+    "vida-no-rio-h1",
+    "vida-no-rio-h2",
+    "vida-no-rio-h3"
+   ]
+  },
+  "S01-p10": {
+   "pages": [
+    "M01-C02, page 5"
+   ],
+   "kts": [
+    "custo-da-corte"
+   ],
+   "questions": [
+    "rio-sede-h3",
+    "vida-no-rio-h2",
+    "custo-da-corte-e1",
+    "custo-da-corte-e2",
+    "custo-da-corte-m1",
+    "custo-da-corte-m2",
+    "custo-da-corte-m3",
+    "custo-da-corte-m4",
+    "custo-da-corte-h1",
+    "custo-da-corte-h2",
+    "custo-da-corte-h3",
+    "revolucao-pernambucana-m3",
+    "revolucao-pernambucana-h1",
+    "revolucao-pernambucana-h3"
+   ]
+  },
+  "S01-p11": {
+   "pages": [
+    "M01-C03, page 1"
+   ],
+   "kts": [
+    "reino-unido"
+   ],
+   "questions": [
+    "reino-unido-e1",
+    "reino-unido-e2",
+    "reino-unido-m1",
+    "reino-unido-m2",
+    "reino-unido-m3",
+    "reino-unido-m4",
+    "reino-unido-h1",
+    "reino-unido-h2",
+    "reino-unido-h3",
+    "d-joao-h2",
+    "revolucao-pernambucana-h2",
+    "quase-um-pais-m2",
+    "quase-um-pais-h1",
+    "quase-um-pais-h3",
+    "sete-de-setembro-h3"
+   ]
+  },
+  "S01-p12": {
+   "pages": [
+    "M01-C01, page 2",
+    "M01-C03, page 2"
+   ],
+   "kts": [
+    "decisao-de-partir",
+    "d-joao"
+   ],
+   "questions": [
+    "decisao-de-partir-m2",
+    "fim-da-proibicao-h3",
+    "reino-unido-h3",
+    "d-joao-e1",
+    "d-joao-e2",
+    "d-joao-m1",
+    "d-joao-m2",
+    "d-joao-m3",
+    "d-joao-m4",
+    "d-joao-h1",
+    "d-joao-h2",
+    "d-joao-h3",
+    "volta-do-rei-m2",
+    "d-pedro-m1",
+    "d-pedro-h1",
+    "d-pedro-h3",
+    "imperador-h1",
+    "imperador-h3"
+   ]
+  },
+  "S01-p13": {
+   "pages": [
+    "M01-C03, page 3"
+   ],
+   "kts": [
+    "revolucao-pernambucana"
+   ],
+   "questions": [
+    "custo-da-corte-h3",
+    "d-joao-h3",
+    "revolucao-pernambucana-e1",
+    "revolucao-pernambucana-e2",
+    "revolucao-pernambucana-m1",
+    "revolucao-pernambucana-m2",
+    "revolucao-pernambucana-m3",
+    "revolucao-pernambucana-m4",
+    "revolucao-pernambucana-h1",
+    "revolucao-pernambucana-h2",
+    "revolucao-pernambucana-h3",
+    "revolucao-do-porto-m3",
+    "revolucao-do-porto-h1",
+    "revolucao-do-porto-h3",
+    "o-que-nao-mudou-h2"
+   ]
+  },
+  "S01-p14": {
+   "pages": [
+    "M01-C03, page 4"
+   ],
+   "kts": [
+    "quase-um-pais"
+   ],
+   "questions": [
+    "quase-um-pais-e1",
+    "quase-um-pais-e2",
+    "quase-um-pais-m1",
+    "quase-um-pais-m2",
+    "quase-um-pais-m3",
+    "quase-um-pais-m4",
+    "quase-um-pais-h1",
+    "quase-um-pais-h2",
+    "quase-um-pais-h3",
+    "volta-do-rei-h1",
+    "cortes-de-lisboa-m1",
+    "cortes-de-lisboa-h1"
+   ]
+  },
+  "S01-p15": {
+   "pages": [
+    "M02-C01, page 1"
+   ],
+   "kts": [
+    "revolucao-do-porto"
+   ],
+   "questions": [
+    "revolucao-do-porto-e1",
+    "revolucao-do-porto-e2",
+    "revolucao-do-porto-m1",
+    "revolucao-do-porto-m2",
+    "revolucao-do-porto-m3",
+    "revolucao-do-porto-m4",
+    "revolucao-do-porto-h1",
+    "revolucao-do-porto-h2",
+    "revolucao-do-porto-h3",
+    "volta-do-rei-m1",
+    "volta-do-rei-m3",
+    "volta-do-rei-h2",
+    "cortes-de-lisboa-m3",
+    "cortes-de-lisboa-h2",
+    "cortes-de-lisboa-h3",
+    "sete-de-setembro-h2",
+    "constituicao-h1"
+   ]
+  },
+  "S01-p16": {
+   "pages": [
+    "M02-C01, page 2"
+   ],
+   "kts": [
+    "volta-do-rei"
+   ],
+   "questions": [
+    "volta-do-rei-e1",
+    "volta-do-rei-e2",
+    "volta-do-rei-m1",
+    "volta-do-rei-m2",
+    "volta-do-rei-m3",
+    "volta-do-rei-m4",
+    "volta-do-rei-h1",
+    "volta-do-rei-h2",
+    "volta-do-rei-h3",
+    "d-pedro-m3",
+    "d-pedro-h2",
+    "dia-do-fico-h2"
+   ]
+  },
+  "S01-p17": {
+   "pages": [
+    "M02-C01, page 3"
+   ],
+   "kts": [
+    "d-pedro"
+   ],
+   "questions": [
+    "volta-do-rei-m4",
+    "d-pedro-e1",
+    "d-pedro-e2",
+    "d-pedro-m1",
+    "d-pedro-m2",
+    "d-pedro-m3",
+    "d-pedro-m4",
+    "d-pedro-h1",
+    "d-pedro-h2",
+    "d-pedro-h3",
+    "imperador-m2"
+   ]
+  },
+  "S01-p18": {
+   "pages": [
+    "M02-C02, page 1"
+   ],
+   "kts": [
+    "cortes-de-lisboa",
+    "dia-do-fico"
+   ],
+   "questions": [
+    "cortes-de-lisboa-e1",
+    "cortes-de-lisboa-e2",
+    "cortes-de-lisboa-m1",
+    "cortes-de-lisboa-m2",
+    "cortes-de-lisboa-m3",
+    "cortes-de-lisboa-m4",
+    "cortes-de-lisboa-h1",
+    "cortes-de-lisboa-h2",
+    "cortes-de-lisboa-h3",
+    "dia-do-fico-e1",
+    "dia-do-fico-e2",
+    "dia-do-fico-m1",
+    "dia-do-fico-m2",
+    "dia-do-fico-m3",
+    "dia-do-fico-m4",
+    "dia-do-fico-h1",
+    "dia-do-fico-h2",
+    "dia-do-fico-h3",
+    "sete-de-setembro-h1",
+    "sete-de-setembro-h2",
+    "guerras-h2"
+   ]
+  },
+  "S01-p19": {
+   "pages": [
+    "M02-C02, page 2"
+   ],
+   "kts": [
+    "sete-de-setembro"
+   ],
+   "questions": [
+    "dia-do-fico-m2",
+    "dia-do-fico-m3",
+    "dia-do-fico-h1",
+    "dia-do-fico-h3",
+    "sete-de-setembro-e1",
+    "sete-de-setembro-e2",
+    "sete-de-setembro-m1",
+    "sete-de-setembro-m2",
+    "sete-de-setembro-m3",
+    "sete-de-setembro-m4",
+    "sete-de-setembro-h1",
+    "sete-de-setembro-h2",
+    "sete-de-setembro-h3",
+    "imperador-h2",
+    "guerras-m3",
+    "guerras-h1",
+    "constituicao-h3",
+    "reconhecimento-m2",
+    "o-que-nao-mudou-h1"
+   ]
+  },
+  "S01-p20": {
+   "pages": [
+    "M02-C02, page 1"
+   ],
+   "kts": [
+    "cortes-de-lisboa",
+    "dia-do-fico"
+   ],
+   "questions": [
+    "dia-do-fico-h3"
+   ]
+  },
+  "S01-p21": {
+   "pages": [
+    "M03-C01, page 1"
+   ],
+   "kts": [
+    "imperador"
+   ],
+   "questions": [
+    "imperador-e1",
+    "imperador-e2",
+    "imperador-m1",
+    "imperador-m2",
+    "imperador-m3",
+    "imperador-m4",
+    "imperador-h1",
+    "imperador-h2",
+    "imperador-h3",
+    "guerras-h3",
+    "constituicao-h2"
+   ]
+  },
+  "S01-p22": {
+   "pages": [
+    "M03-C01, page 2"
+   ],
+   "kts": [
+    "guerras"
+   ],
+   "questions": [
+    "guerras-e1",
+    "guerras-e2",
+    "guerras-m1",
+    "guerras-m2",
+    "guerras-m3",
+    "guerras-m4",
+    "guerras-h1",
+    "guerras-h2",
+    "guerras-h3",
+    "reconhecimento-h2"
+   ]
+  },
+  "S01-p23": {
+   "pages": [
+    "M03-C01, page 3"
+   ],
+   "kts": [
+    "constituicao"
+   ],
+   "questions": [
+    "constituicao-e1",
+    "constituicao-e2",
+    "constituicao-m1",
+    "constituicao-m2",
+    "constituicao-m3",
+    "constituicao-m4",
+    "constituicao-h1",
+    "constituicao-h2",
+    "constituicao-h3",
+    "reconhecimento-h3",
+    "o-que-nao-mudou-h3"
+   ]
+  },
+  "S01-p24": {
+   "pages": [
+    "M03-C02, page 1"
+   ],
+   "kts": [
+    "reconhecimento"
+   ],
+   "questions": [
+    "reconhecimento-e1",
+    "reconhecimento-e2",
+    "reconhecimento-m1",
+    "reconhecimento-m2",
+    "reconhecimento-m3",
+    "reconhecimento-m4",
+    "reconhecimento-h1",
+    "reconhecimento-h2",
+    "reconhecimento-h3"
+   ]
+  },
+  "S01-p25": {
+   "pages": [
+    "M03-C02, page 2"
+   ],
+   "kts": [
+    "o-que-nao-mudou"
+   ],
+   "questions": [
+    "o-que-nao-mudou-e1",
+    "o-que-nao-mudou-e2",
+    "o-que-nao-mudou-m1",
+    "o-que-nao-mudou-m2",
+    "o-que-nao-mudou-m3",
+    "o-que-nao-mudou-m4",
+    "o-que-nao-mudou-h1",
+    "o-que-nao-mudou-h2",
+    "o-que-nao-mudou-h3"
+   ]
+  },
+  "S02": {
+   "pages": [
+    "M01-C01, page 3",
+    "M01-C03, page 1",
+    "M02-C01, page 1",
+    "M02-C02, page 2"
+   ],
+   "kts": [
+    "chegada-1808",
+    "reino-unido",
+    "revolucao-do-porto",
+    "sete-de-setembro"
+   ],
+   "questions": [
+    "chegada-1808-e2",
+    "reino-unido-e2",
+    "dia-do-fico-e2"
+   ]
+  },
+  "S03-p1": {
+   "pages": [
+    "M01-C01, page 4",
+    "M01-C02, page 3",
+    "M01-C03, page 1",
+    "M01-C03, page 3"
+   ],
+   "kts": [
+    "abertura-dos-portos",
+    "fim-da-proibicao",
+    "reino-unido",
+    "revolucao-pernambucana"
+   ],
+   "questions": []
+  },
+  "S03-p2": {
+   "pages": [
+    "M02-C01, page 1",
+    "M02-C02, page 2",
+    "M03-C01, page 1",
+    "M03-C01, page 3",
+    "M03-C02, page 1"
+   ],
+   "kts": [
+    "revolucao-do-porto",
+    "sete-de-setembro",
+    "imperador",
+    "constituicao",
+    "reconhecimento"
+   ],
+   "questions": [
+    "sete-de-setembro-m2",
+    "constituicao-e1",
+    "constituicao-e2"
+   ]
+  }
+ }
+}

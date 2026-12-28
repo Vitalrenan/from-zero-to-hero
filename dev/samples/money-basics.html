@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Money basics</title>
+<style>
+@font-face { font-family: Nunito; src: url(nunito.woff2); font-weight: 200 1000 }
+@page { size: 13.333in 7.5in; margin: 0 } body { margin: 0; font: 25px/1.45 Nunito; color: #1b2a41 }
+section { width: 1280px; height: 720px; box-sizing: border-box; padding: 56px 80px; position: relative; break-after: page } section:last-child { break-after: auto }
+h1 { font-size: 46px; margin: 0 0 26px; color: #0b5d6e } p { margin: 0 0 14px } footer { position: absolute; left: 80px; bottom: 24px; font-size: 15px; color: #667 }
+li { margin-bottom: 12px } .cols { display: flex; gap: 40px; align-items: flex-end; margin-top: 34px } .cols div { text-align: center; font-size: 22px }
+.cols i { display: block; width: 130px; background: #2a9d8f } .cols i b { display: block; background: #f4a261 }
+</style>
+<section><h1>Money that costs money</h1><ul><li>When you borrow money, you pay back more than you got</li><li>When you save money, you get more than you put in</li><li>In both cases somebody uses the money of another person for a time</li></ul></section>
+<section><h1>Percentage</h1><ul><li>10% means 10 of every 100</li><li>10% of 1,000 = 100</li><li>5% of 2,000 = 100, too</li><li>To calculate it: 1,000 × 10 ÷ 100</li></ul></section>
+<section><h1>Interest</h1><ul><li>Interest is the price of using money for a time</li><li>The person who lends or saves the money gets it</li><li>The person who borrows the money pays it</li></ul></section>
+<section><h1>Starting amount and rate</h1><ul><li>Starting amount: the money at the beginning</li><li>Interest rate: the percentage for each period</li><li>Example: 1,000 at 10% a year. The starting amount is 1,000 and the rate is 10%</li></ul></section>
+<section><h1>Period</h1><ul><li>A period is the time between two interest payments: a month or a year</li><li>2 years with a payment every month = 24 periods</li></ul></section>
+<section><h1>Simple interest</h1><ul><li>Interest is always calculated on the starting amount</li><li>So every period brings the same interest</li><li>1,000 at 10% a year: 100 in year 1, 100 in year 2, 100 in year 3</li></ul></section>
+<section><h1>Total with simple interest</h1><ul><li>1,000 at 10% a year for 3 years: 1,000 + 3 × 100 = 1,300</li><li>Total = starting amount + number of periods × interest of one period</li></ul></section>
+<section><h1>Where simple interest is used</h1><ul><li>Some short loans between people and companies</li><li>Always ask: is it simple or compound? The word is in the contract</li></ul></section>
+<section><h1>Interest on interest</h1><ul><li>The interest stays in the account. The next interest is calculated on the new amount</li><li>So the interest of the first year earns interest in the second year</li></ul></section>
+<section><h1>A first example</h1><ul><li>Year 1: 10% of 1,000 = 100</li><li>Year 2: 10% of 1,100 = 110</li><li>Year 3: 10% of 1,210 = 121</li></ul></section>
+<section><h1>Total with compound interest</h1><ul><li>Total = starting amount × (1 + rate)<sup>n</sup></li><li>n is the number of periods</li><li>Example: 1,000 × 1.10<sup>3</sup> = 1,331</li></ul></section>
+<section><h1>Compound interest</h1><ul><li>Interest is added to the amount. The next interest is calculated on the new amount</li><li>Example: 1,000 at 10% a year</li></ul>
+<div class="cols"><div>1,000<i style="height:200px"></i>start</div><div>1,100<i style="height:220px"><b style="height:20px"></b></i>year 1</div><div>1,210<i style="height:242px"><b style="height:42px"></b></i>year 2</div><div>1,331<i style="height:266px"><b style="height:66px"></b></i>year 3</div></div></section>
+<section><h1>Months and years</h1><ul><li>Rate and time need the same unit: a rate per month goes with a time in months</li><li>1% a month for 2 years = 24 months at 1%</li><li>Simple interest: 12% a year is 1% a month</li><li>1 year = 12 months, half a year = 6 months</li></ul></section>
+<section><h1>More time, more interest</h1><ul><li>With compound interest, the last years bring the most</li></ul><img src="time.png" width="880" height="440"></section>
+<section><h1>Loans</h1><ul><li>A loan is money that you get now and pay back later, with interest</li><li>Fees are extra costs, for example for the contract</li></ul></section>
+<section><h1>Total cost of a loan</h1><ul><li>Total cost = everything you pay back − the money you got</li><li>Example: you get 1,000 and pay 12 × 90 = 1,080. The loan costs 80</li></ul></section>
+<section><h1>Comparing loans</h1><ul><li>Compare the total, with the same time and the same unit</li><li>A smaller monthly payment for a longer time usually costs more in total</li><li>Example: 12 × 90 = 1,080, but 24 × 50 = 1,200</li></ul></section>
+<section><h1>A savings plan</h1><ul><li>Put a fixed amount in the account every month</li><li>A goal has an amount and a date</li><li>Example: 3,000 in 24 months = 125 a month, without interest</li></ul></section>
+<section><h1>Inflation</h1><ul><li>Inflation: prices go up, so the same money buys less</li><li>Real gain = interest minus inflation, approximately</li><li>Example: 5% interest and 3% inflation is a real gain of about 2%</li></ul></section>
+<section></section>
+<script>document.querySelectorAll('section').forEach((s, i) => { const f = document.createElement('footer'); f.textContent = `Money basics · evening course · page ${i + 1}`; s.append(f); });</script>
+</html>

@@ -1,0 +1,3 @@
+# M01-exam1 | module | M01 | 2026-12-27
+part: corazon-m4, lado-derecho-m4, ventriculos-m4, valvula-tricuspide-m4, valvula-mitral-m4, valvulas-de-salida-m4, venas-cavas-m4, arteria-pulmonar-m4, aorta-m4
+part: lado-izquierdo-m4, venas-pulmonares-m4, auriculas-m4, valvulas-m4, venas-cavas-h3, valvulas-de-salida-h3, tabique-m4, valvula-tricuspide-h3

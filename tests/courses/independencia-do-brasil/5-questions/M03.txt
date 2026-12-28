@@ -1,0 +1,442 @@
+# imperador
+
+id: imperador-e1 | easy | understand | S01-p21
+scene: cantar
+? No dia 12 de outubro de 1822 há dois motivos para cantar. Um é o aniversário de D. Pedro. E o outro?
++ Ele é aclamado imperador
+- d-joao | Ele é aclamado rei de Portugal
+- dia-do-fico | Ele diz que fica no Brasil
+- constituicao | Ele impõe a Constituição
+! D. Pedro foi aclamado imperador no dia do seu aniversário.
+
+id: imperador-e2 | easy | remember | S01-p21
+scene: Novelas
+? Depois da aclamação vem a festa da coroa. Em que mês foi a coroação?
++ Em dezembro de 1822
+- self | Em outubro de 1822
+- sete-de-setembro | Em setembro de 1822
+- constituicao | Em março de 1824
+! A coroação foi em 1º de dezembro de 1822.
+
+id: imperador-m1 | medium | analyze | S01-p21
+type: order
+scene: neutral
+? Coloque em ordem o fim de 1822.
+1 Independência
+2 Aclamação
+3 Coroação
+! 7 de setembro, 12 de outubro e 1º de dezembro.
+
+id: imperador-m2 | medium | analyze | S01-p17, S01-p21
+type: number
+scene: neutral
+? D. Pedro nasceu em 12 de outubro de 1798. Quantos anos fez no dia em que foi aclamado imperador?
+= 24
+! 1822 − 1798 = 24 anos.
+calc: 1822 - 1798 = 24
+
+id: imperador-m3 | medium | analyze | S01-p21
+scene: neutral
+? D. Pedro teve três títulos ou papéis em ordem. Qual é a ordem certa?
++ Filho do rei, regente, imperador
+- d-pedro | Regente, filho do rei, imperador
+- d-joao | Rei, regente, imperador
+- self | Imperador, regente, rei
+! Regente em 1821, imperador em 1822.
+
+id: imperador-m4 | medium | analyze | S01-p21
+scene: neutral
+exam: yes
+? Em novembro de 1822, D. Pedro já foi aclamado. O que ainda não aconteceu?
++ A coroação
+- sete-de-setembro | A Independência
+- dia-do-fico | O Dia do Fico
+- d-pedro | A partida do pai
+! A coroação foi em 1º de dezembro.
+
+id: imperador-h1 | hard | evaluate | S01-p12, S01-p21
+kts: imperador, d-joao, d-pedro
+scene: dar aulas de História
+? Um aluno confunde D. João VI e D. Pedro I. Que frase ajuda a separar os dois?
++ O pai foi rei, e o filho foi imperador do Brasil
+- d-joao | O pai foi imperador, e o filho foi rei do Brasil
+- self | Os dois foram imperadores do Brasil
+- d-pedro | O filho voltou a Lisboa, e o pai ficou
+! D. João VI: rei desde 1816. D. Pedro I: imperador desde 1822.
+
+id: imperador-h2 | hard | analyze | S01-p19, S01-p21
+kts: imperador, sete-de-setembro
+scene: neutral
+? Um livro diz que D. Pedro era imperador quando gritou no Ipiranga. Por que não pode ser?
++ A aclamação foi mais de um mês depois
+- sete-de-setembro | O grito foi só em 1824
+- self | Ele nunca foi imperador
+- self | A coroação foi antes, em janeiro
+! Grito em 7 de setembro, aclamação em 12 de outubro.
+
+id: imperador-h3 | hard | analyze | S01-p12, S01-p21
+kts: imperador, d-joao
+scene: neutral
+exam: yes
+? D. João VI e D. Pedro I foram aclamados na história do Brasil. O que é certo?
++ D. João em 1818, D. Pedro em 1822
+- self | D. João em 1822, D. Pedro em 1818
+- d-joao | D. João em 1808, D. Pedro em 1822
+- self | Os dois em 12 de outubro
+! D. João VI como rei, no Rio. D. Pedro I como imperador.
+
+# guerras
+
+id: guerras-e1 | easy | understand | S01-p22
+scene: ler
+? O livro não acaba no 7 de setembro. O que ainda acontece em algumas províncias?
++ Combates com tropas portuguesas
+- revolucao-pernambucana | Uma república no Recife
+- bloqueio-continental | Combates com tropas francesas
+- self | Nada: as tropas já saíram
+! As tropas portuguesas não saíram logo de todas as províncias.
+
+id: guerras-e2 | easy | remember | S01-p22
+scene: música
+? Os baianos fazem festa em 2 de julho. O que eles lembram?
++ A saída das tropas portuguesas em 1823
+- sete-de-setembro | A proclamação no Ipiranga
+- chegada-1808 | A chegada de D. João a Salvador
+- reconhecimento | O reconhecimento de Portugal
+! Na Bahia, elas só foram embora em 2 de julho de 1823.
+
+id: guerras-m1 | medium | analyze | S01-p22
+type: two
+scene: neutral
+? Em quais lugares houve combates depois da Independência?
++ Maranhão
++ Piauí
+- sete-de-setembro | São Paulo
+- revolucao-do-porto | Porto
+- rio-sede | Rio de Janeiro
+! Houve combates no Piauí, no Maranhão e na Bahia.
+
+id: guerras-m2 | medium | analyze | S01-p22
+scene: neutral
+? Por que o 7 de setembro não acabou com tudo de uma vez?
++ Ainda havia tropas portuguesas no Brasil
+- constituicao | Ainda faltava votar a Constituição
+- dia-do-fico | D. Pedro ainda não tinha dito que ficava
+- self | As tropas brasileiras estavam em Portugal
+! As tropas não saíram logo de todas as províncias, e houve combates.
+
+id: guerras-m3 | medium | apply | S01-p19, S01-p22
+scene: futebol
+? O jogo da Independência tem prorrogação na Bahia. Quanto tempo depois do 7 de setembro ela acaba?
++ Cerca de dez meses
+- self | Cerca de dez dias
+- reconhecimento | Cerca de três anos
+- self | No mesmo dia
+! De 7 de setembro de 1822 a 2 de julho de 1823.
+
+id: guerras-m4 | medium | analyze | S01-p22
+scene: neutral
+exam: yes
+? Qual frase sobre as guerras de independência é certa?
++ A Bahia só ficou sem tropas portuguesas em 1823
+- self | A Bahia foi a única província com combates
+- self | Todas as tropas saíram em 7 de setembro
+- bloqueio-continental | Os combates foram contra a França
+! Houve combates também no Piauí e no Maranhão.
+
+id: guerras-h1 | hard | evaluate | S01-p19, S01-p22
+kts: guerras, sete-de-setembro
+scene: dar aulas de História
+? Uma turma da Bahia pergunta: "Qual data é mais certa, 7 de setembro ou 2 de julho?" O que você
+  responde?
++ As duas: uma proclama, a outra tira as tropas
+- self | Só o 2 de julho: antes não havia Independência
+- sete-de-setembro | Só o 7 de setembro: as tropas saíram nesse dia
+- self | Nenhuma: tudo acabou em janeiro
+! Proclamada em 1822. As tropas portuguesas deixaram a Bahia em 1823.
+
+id: guerras-h2 | hard | analyze | S01-p18, S01-p22
+kts: guerras, dia-do-fico, sete-de-setembro
+scene: neutral
+? Na Bahia, em 1822, dizer "fico" ou proclamar não bastava. Por quê?
++ Havia soldados portugueses para vencer
+- dia-do-fico | D. Pedro tinha voltado para Lisboa
+- sete-de-setembro | A Independência só valia em São Paulo
+- self | A Bahia queria a volta das tropas francesas
+! Houve combates até a saída das tropas, em 2 de julho de 1823.
+
+id: guerras-h3 | hard | analyze | S01-p21, S01-p22
+kts: guerras, imperador
+scene: neutral
+exam: yes
+? Em dezembro de 1822, D. Pedro I é coroado. Ele já controla todo o território?
++ Não: ainda há tropas portuguesas na Bahia
+- imperador | Não: ele ainda é só regente
+- self | Sim: as tropas saíram em setembro
+- self | Sim: não houve combates
+! As tropas deixaram a Bahia só em julho de 1823.
+
+# constituicao
+
+id: constituicao-e1 | easy | understand | S01-p23, S03-p2
+scene: futebol
+? Imagine um time em que o dono faz as regras sozinho. Como foi feita a Constituição de 1824?
++ O imperador a impôs
+- revolucao-do-porto | As Cortes de Lisboa a votaram
+- self | O povo a votou
+- d-joao | D. João VI a trouxe
+! Ela foi outorgada: imposta pelo imperador, sem votação.
+
+id: constituicao-e2 | easy | remember | S01-p23, S03-p2
+type: word
+scene: ler
+? Num livro de História, a Constituição de 1824 foi imposta, sem votação. Que palavra da prova diz isso?
+= outorgada
+= foi outorgada
+! Outorgada: imposta pelo imperador, sem votação.
+
+id: constituicao-m1 | medium | analyze | S01-p23
+scene: neutral
+? Qual poder ficava acima dos outros em 1824, e de quem era?
++ O Moderador, do imperador
+- self | O Legislativo, dos deputados
+- self | O Judiciário, dos juízes
+- cortes-de-lisboa | O Executivo, das Cortes de Lisboa
+! O Poder Moderador era do imperador.
+
+id: constituicao-m2 | medium | apply | S01-p23
+type: number
+scene: neutral
+? Quantos poderes havia abaixo do Moderador na Constituição de 1824?
+= 3
+! Legislativo, Executivo e Judiciário. Com o Moderador, são quatro.
+
+id: constituicao-m3 | medium | analyze | S01-p23
+type: two
+scene: Novelas
+? Quais falas cabem na cena de 25 de março de 1824?
++ "O imperador decidiu sem votação"
++ "O imperador terá um poder só dele"
+- self | "Todos votaram a nova Constituição"
+- self | "Teremos três poderes, e nenhum é do imperador"
+- reconhecimento | "Portugal já reconheceu o Brasil"
+! Outorgada, com quatro poderes. Portugal reconheceu só em 1825.
+
+id: constituicao-m4 | medium | analyze | S01-p23
+scene: neutral
+exam: yes
+? O que "outorgada" diz sobre a Constituição de 1824?
++ Que ela foi imposta, sem votação
+- self | Que ela foi votada por deputados
+- reconhecimento | Que ela foi paga a Portugal
+- self | Que ela não criou nenhum poder
+! O imperador a impôs em 25 de março de 1824.
+
+id: constituicao-h1 | hard | evaluate | S01-p15, S01-p23
+kts: constituicao, revolucao-do-porto
+scene: dar aulas de História
+? Os alunos comparam: o Porto pediu uma Constituição em 1820, o Brasil ganhou a sua em 1824. Que
+  diferença é importante?
++ No Porto foi um pedido, no Brasil foi imposta
+- revolucao-do-porto | No Porto foi imposta, no Brasil foi um pedido
+- self | No Brasil ela tirou o poder do imperador
+- self | Nenhuma: as duas foram votadas no Brasil
+! O movimento do Porto queria o fim do absolutismo. No Brasil o imperador impôs a lei.
+
+id: constituicao-h2 | hard | evaluate | S01-p21, S01-p23
+kts: constituicao, imperador
+scene: neutral
+? O imperador e outro poder não concordam em 1824. Quem tem a última palavra, e por quê?
++ O imperador: o Moderador fica acima dos outros
+- self | O Legislativo: ele fica acima dos outros
+- imperador | O rei de Portugal: o Brasil ainda é dele
+- self | Ninguém: os quatro poderes são iguais
+! O Poder Moderador era do imperador e ficava acima dos outros.
+
+id: constituicao-h3 | hard | analyze | S01-p19, S01-p23
+kts: constituicao, sete-de-setembro, imperador
+scene: neutral
+exam: yes
+? Entre 1822 e 1824 o Brasil ganhou três coisas. Qual é a ordem?
++ Independência, imperador, Constituição
+- self | Constituição, Independência, imperador
+- imperador | Imperador, Independência, Constituição
+- sete-de-setembro | Constituição, imperador, Independência
+! Setembro de 1822, outubro de 1822 e março de 1824.
+
+# reconhecimento
+
+id: reconhecimento-e1 | easy | understand | S01-p24
+scene: Novelas
+? Três anos depois da separação, Portugal assina os papéis. O que ele reconhece em 1825?
++ A Independência do Brasil
+- constituicao | A Constituição do Brasil
+- reino-unido | O Reino Unido
+- dia-do-fico | O Dia do Fico
+! Portugal reconheceu a Independência em 29 de agosto de 1825.
+
+id: reconhecimento-e2 | easy | remember | S01-p24
+scene: cozinhar
+? Nada é de graça na cozinha nem na política. Quanto o Brasil pagou pelo reconhecimento?
++ Dois milhões de libras
+- self | Dois mil libras
+- self | Vinte milhões de libras
+- self | Nada
+! Em troca do reconhecimento, o Brasil pagou dois milhões de libras.
+
+id: reconhecimento-m1 | medium | analyze | S01-p24
+scene: neutral
+? O Brasil não tinha todo o dinheiro para pagar a Portugal. De onde ele veio?
++ De um empréstimo inglês
+- custo-da-corte | Dos impostos de Pernambuco
+- bloqueio-continental | De um presente da França
+- novas-instituicoes | Do Jardim Botânico
+! O dinheiro veio de um empréstimo inglês.
+
+id: reconhecimento-m2 | medium | apply | S01-p19, S01-p24
+type: number
+scene: neutral
+? Proclamada em 1822, reconhecida por Portugal em 1825. Quantos anos passaram?
+= 3
+! 1825 − 1822 = 3 anos.
+
+id: reconhecimento-m3 | medium | analyze | S01-p24
+type: order
+scene: perfumes
+? Como na compra de um perfume caro, siga o dinheiro. Coloque em ordem.
+1 A Inglaterra empresta
+2 O Brasil recebe o dinheiro
+3 O Brasil paga
+4 Portugal recebe
+! Empréstimo inglês, dois milhões de libras, e o reconhecimento em troca.
+
+id: reconhecimento-m4 | medium | analyze | S01-p24
+scene: neutral
+exam: yes
+? É 1824. O que Portugal ainda não fez?
++ Reconhecer a Independência
+- guerras | Tirar as tropas da Bahia
+- volta-do-rei | Chamar D. João VI de volta
+- reino-unido | Aceitar o Brasil como reino
+! O reconhecimento é só de 29 de agosto de 1825. As tropas deixaram a Bahia em 1823.
+
+id: reconhecimento-h1 | hard | evaluate | S01-p5, S01-p24
+kts: reconhecimento, papel-da-inglaterra
+scene: dar aulas de História
+? Você quer mostrar que a Inglaterra aparece do começo ao fim. Quais dois fatos usa?
++ A escolta de 1807 e o empréstimo de 1825
+- papel-da-inglaterra | O maior imposto de 1810 e o empréstimo de 1825
+- self | A escolta de 1807 e o pagamento a ela em libras por Portugal
+- self | A Constituição de 1824 e o empréstimo de 1825
+! Ela protegeu a viagem da corte e emprestou o dinheiro do reconhecimento.
+
+id: reconhecimento-h2 | hard | analyze | S01-p22, S01-p24
+kts: reconhecimento, guerras, sete-de-setembro
+scene: neutral
+? Um texto diz: "Em 2 de julho de 1823, Portugal aceitou a Independência". O que está errado?
++ As tropas saíram da Bahia, mas o aceite foi em 1825
+- guerras | As tropas ficaram na Bahia até 1825
+- sete-de-setembro | Portugal aceitou logo, em 7 de setembro
+- self | Portugal nunca aceitou a Independência
+! Sair da Bahia é uma coisa. Reconhecer, só em 29 de agosto de 1825.
+
+id: reconhecimento-h3 | hard | analyze | S01-p23, S01-p24
+kts: reconhecimento, constituicao, guerras
+scene: neutral
+exam: yes
+? Qual ordem está certa depois de 1822?
++ Bahia sem tropas, Constituição, reconhecimento
+- self | Reconhecimento, Constituição, Bahia sem tropas
+- constituicao | Constituição, Bahia sem tropas, reconhecimento
+- guerras | Constituição, reconhecimento, Bahia sem tropas
+! 1823, 1824 e 1825.
+
+# o-que-nao-mudou
+
+id: o-que-nao-mudou-e1 | easy | understand | S01-p25
+scene: dar aulas de História
+? Peça à turma uma lista: o que continuou igual depois de 1822?
++ A escravidão
+- sete-de-setembro | A união com Portugal
+- d-joao | O governo de D. João VI
+- constituicao | A falta de uma Constituição
+! A escravidão continuou depois da Independência.
+
+id: o-que-nao-mudou-e2 | easy | remember | S01-p25
+scene: cozinhar
+? As grandes fazendas produziam alimentos e outras coisas. Para quem elas continuaram a vender?
++ Para outros países
+- papel-da-inglaterra | Só para os ingleses
+- abertura-dos-portos | Só para Portugal
+- self | Para ninguém: elas acabaram
+! As grandes fazendas continuaram a produzir para vender a outros países.
+
+id: o-que-nao-mudou-m1 | medium | analyze | S01-p25
+type: two
+scene: neutral
+? O que não mudou com a Independência?
++ A monarquia
++ A escravidão
+- sete-de-setembro | A união com Portugal
+- imperador | A pessoa no governo
+- constituicao | As leis de antes de 1824
+! O país se separou, mas continuou uma monarquia com escravidão.
+
+id: o-que-nao-mudou-m2 | medium | analyze | S01-p25
+scene: neutral
+? Saiu um rei, entrou um imperador. Por que se diz que a forma de governo não mudou?
++ Os dois são monarquia
+- revolucao-pernambucana | Os dois são república
+- constituicao | Os dois foram votados
+- self | Os dois são a mesma pessoa
+! Monarquia é o governo de um rei ou de um imperador.
+
+id: o-que-nao-mudou-m3 | medium | analyze | S01-p25
+scene: Novelas
+? Final feliz para todos em 1822? Quem não ganhou a liberdade com a Independência?
++ As pessoas escravizadas
+- imperador | D. Pedro
+- guerras | Os baianos que venceram as tropas
+- self | Os donos das grandes fazendas
+! A escravidão continuou depois de 1822.
+
+id: o-que-nao-mudou-m4 | medium | analyze | S01-p25
+scene: neutral
+exam: yes
+? Qual destes pontos mudou de verdade em 1822?
++ A ligação com Portugal
+- self | A escravidão
+- self | As grandes fazendas
+- self | A monarquia
+! O Brasil se separou de Portugal. Os outros três continuaram.
+
+id: o-que-nao-mudou-h1 | hard | evaluate | S01-p19, S01-p25
+kts: o-que-nao-mudou, sete-de-setembro
+scene: dar aulas de História
+? Debate em sala: "A Independência foi uma mudança para todos?" Qual resposta usa os dois lados?
++ O país se separou, mas a escravidão continuou
+- self | O país se separou, e a escravidão acabou
+- sete-de-setembro | O país continuou unido, e a escravidão continuou
+- self | O país virou uma república sem escravidão
+! Mudou a ligação com Portugal. A escravidão, as fazendas e a monarquia continuaram.
+
+id: o-que-nao-mudou-h2 | hard | analyze | S01-p13, S01-p25
+kts: o-que-nao-mudou, revolucao-pernambucana, imperador
+scene: neutral
+? Em 1817 o Recife criou uma república. O Brasil de 1822 seguiu este modelo?
++ Não: ficou uma monarquia, com um imperador
+- self | Sim: virou uma república em 1822
+- revolucao-pernambucana | Sim: as duas foram monarquias
+- imperador | Não: ficou sem nenhum governo
+! O governo continuou a ser uma monarquia, agora com D. Pedro I.
+
+id: o-que-nao-mudou-h3 | hard | evaluate | S01-p23, S01-p25
+kts: o-que-nao-mudou, constituicao
+scene: neutral
+exam: yes
+? "Com a Constituição de 1824, tudo ficou diferente." Que fato mostra que não?
++ O governo continuou a ser uma monarquia
+- constituicao | A Constituição foi votada pelo povo
+- self | As grandes fazendas acabaram
+- constituicao | O imperador perdeu todo o poder
+! Havia leis novas, mas também o imperador, as fazendas e a escravidão.

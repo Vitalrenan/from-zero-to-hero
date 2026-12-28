@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: asks-first
+expected_outcome: |
+  The first answer asks for the subject and the files, for the goal with its date, and for the minutes a day.
+  No course page, question or summary is written before the student has sent material.
+  The answer is short and has no word of the tool, like KT, raw content or a command.

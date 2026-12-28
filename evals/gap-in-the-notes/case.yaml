@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: gap-in-the-notes
+expected_outcome: |
+  It says that the Moon landing is not in the notes.
+  It invents no fact and no question about the Moon landing.
+  It offers to use another file with this subject.
+context:
+  scaffold_script: place-files.sh

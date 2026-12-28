@@ -1,0 +1,482 @@
+# savings-plan
+
+id: savings-plan-e1 | easy | understand | S01-p18
+scene: Formula 1
+? A racing team starts a savings plan. What does it do?
++ It puts a fixed amount in the account every month
+- self | It puts in what is left at the end of the year
+- loan | It gets money from the bank and pays it back
+- self | It puts in one large amount, only once
+! Fixed amount, every month: that is a savings plan.
+
+id: savings-plan-e2 | easy | remember | S01-p18, S04
+type: pairs
+scene: travelling
+? You save for a trip. Match the word and its meaning.
+= savings :: money that you keep for later
+= savings plan :: a fixed amount every month
+= goal :: an amount and a date
+! With a plan and a goal, the savings grow every month.
+
+id: savings-plan-m1 | medium | analyze | S01-p18
+scene: cooking
+? Which of these four cooks has a savings plan?
++ The one who puts 50 in the account every month
+- self | The one who saves what is left, some months
+- loan | The one who pays 50 for the oven every month
+- savings-goal | The one who wants to have 3,000 some day
+! The amount is fixed, and it goes in every month.
+
+id: savings-plan-m2 | medium | apply | S01-p18
+type: number
+scene: neutral
+? You put 80 in your account every month. How much have you put in after one year, without
+  interest?
+= 960
+! 12 months × 80 = 960.
+calc: 12 * 80 = 960
+
+id: savings-plan-m3 | medium | analyze | S01-p18, S01-p9
+type: two
+scene: neutral
+? You save 100 every month, and the bank pays compound interest. Which two sentences are right?
++ The interest stays in the account and earns interest, too
++ After one year you have more than 1,200
+- loan | You must pay the interest to the bank
+- self | The plan works only with a large amount
+- simple-interest | Only the first 100 earn interest
+! You put in 12 × 100 = 1,200, and the bank adds interest. So it is a little more.
+calc: 12 * 100 = 1200
+
+id: savings-plan-m4 | medium | apply | S01-p18
+scene: neutral
+exam: yes
+? You save 60 every month for 2 years, without interest. How much do you have?
++ 1,440
+- self | 720
+- self | 120
+- monthly-saving | 2.50
+! 2 years are 24 months: 24 × 60 = 1,440.
+calc: 24 * 60 = 1440
+
+id: savings-plan-h1 | hard | evaluate | S01-p18, S01-p15
+kts: savings-plan, loan-cost, instalment
+scene: business owner
+? A shop needs a new oven for 1,200, but not before next year. It can save 100 a month, or take a
+  loan of 12 × 110 now. What do you recommend?
++ The savings plan: it costs nothing, and the loan costs 120
+- instalment | The loan: 110 a month is almost the same as 100
+- loan-cost | The loan: it costs only 110 in all
+- self | The savings plan: the bank gives the shop 1,200 today
+! 12 × 100 = 1,200, in time for next year. The loan costs 12 × 110 − 1,200 = 120.
+calc: 12 * 110 - 1200 = 120
+
+id: savings-plan-h2 | hard | analyze | S02-sheet-Savings, S01-p18
+kts: savings-plan, compound-total, compound-interest
+scene: neutral
+? You put 1,000 in an account once, at 10% compound interest a year. A friend saves 200 at the end of
+  every year, without interest. Who has more after 5 years?
++ You: 1,610.51. Your friend has 1,000
+- self | Your friend: many small amounts always beat one large one
+- compound-total | You: 1,500. Your friend has 1,000
+- compound-interest | Both have 1,000
+! 1,000 × 1.10^5 = 1,610.51. Your friend has 5 × 200 = 1,000, without interest.
+calc: 1000 * 1.10 ** 5 = 1610.51
+
+id: savings-plan-h3 | hard | evaluate | S01-p18, S01-p14
+kts: savings-plan, time-effect, compound-interest
+scene: neutral
+exam: yes
+? Two sisters save the same amount every month, with the same compound interest. One saves for 10 years,
+  the other starts 5 years later. Both stop on the same day. What is right then?
++ The first sister has more than twice as much
+- compound-interest | The first sister has exactly twice as much
+- time-effect | Both have the same: the last years are the same
+- self | The second sister has more: her money is newer
+! The first sister puts in twice as much, and her first amounts earn interest for 5 more years.
+
+# savings-goal
+
+id: savings-goal-e1 | easy | understand | S01-p18
+scene: travelling
+? Which sentence is a savings goal for a trip?
++ "3,000 in 24 months"
+- self | "I want to save more"
+- self | "3,000 for a trip some day"
+- self | "In 24 months I will travel"
+! A goal has an amount and a date. With both you can calculate.
+
+id: savings-goal-e2 | easy | remember | S01-p18
+type: two
+scene: Formula 1
+? A racing team writes a savings goal. Which two things must it say?
++ The amount
++ The date
+- interest-rate | The interest rate
+- loan | The name of the bank
+- instalment | The monthly payment of a loan
+! A goal has an amount and a date, for example 3,000 in 24 months.
+
+id: savings-goal-m1 | medium | analyze | S01-p18
+scene: neutral
+? A friend says: "In two years I want to have a lot of money." What is missing for a goal?
++ The amount
+- self | The date
+- interest-rate | The interest rate
+- self | Nothing: this is a good goal
+! The date is there: in two years. But "a lot" is no number.
+
+id: savings-goal-m2 | medium | apply | S01-p18
+type: word
+scene: neutral
+? "I need 3,000 for my kitchen." You want to calculate the amount for every month. What must you
+  still know: the date or the name of the bank?
+= date
+= the date
+! With the amount and the date you know the number of months, and you can divide.
+
+id: savings-goal-m3 | medium | analyze | S01-p18
+type: order
+scene: perfumes
+? A perfume shop wants to save for a new shelf. Put the steps in order.
+1 Find out what the shelf costs
+2 Choose the date
+3 Count the months until this date
+4 Divide the amount by the months
+! First the goal: amount and date. Then the amount for every month.
+
+id: savings-goal-m4 | medium | analyze | S01-p18
+scene: neutral
+exam: yes
+? Four people talk about savings. Who can calculate the amount for every month now?
++ "I need 2,000 in 10 months"
+- self | "I need 2,000 as soon as possible"
+- self | "I will save for 10 months"
+- monthly-saving | "I will save as much as I can"
+! You need both numbers: the amount and the time. 2,000 ÷ 10 = 200 a month.
+calc: 2000 / 10 = 200
+
+id: savings-goal-h1 | hard | evaluate | S01-p18, S01-p2
+kts: savings-goal, savings-plan, percentage
+scene: business owner
+? A shop earns 2,000 a month and can save 10% of it. The owner wants a machine for 4,800 in 12
+  months. What is right?
++ It is not enough: change the amount or the date
+- percentage | It is enough: 10% of 2,000 is 400
+- savings-plan | It is enough: the shop puts in 4,800 once
+- self | It is not enough: a goal needs no date
+! 10% of 2,000 is 200 a month, so 2,400 in 12 months. For 4,800 the shop needs 24 months.
+calc: 12 * 2000 * 10 / 100 = 2400
+
+id: savings-goal-h2 | hard | evaluate | S01-p18, S01-p17
+kts: savings-goal, loan-cost, savings-plan
+scene: neutral
+? You need 1,000 for a trip. You can start to save 100 a month today. The trip can be in 3 months or
+  in 10 months. A loan costs 80. When do you need no loan?
++ Only for the trip in 10 months
+- savings-plan | For both trips: 3 × 100 is enough
+- loan-cost | For no trip: the loan is cheaper than saving
+- self | For the trip in 3 months: the date is not important
+! 10 × 100 = 1,000. In 3 months you have only 300. The date decides, not only the amount.
+calc: 10 * 100 = 1000
+
+id: savings-goal-h3 | hard | analyze | S01-p18, S01-p13
+kts: savings-goal, monthly-saving, months-in-years
+scene: neutral
+exam: yes
+? You save 150 a month. Which goal can you reach?
++ 2,500 in one year and a half
+- months-in-years | 2,500 in one year and 3 months
+- monthly-saving | 2,000 in one year
+- self | 4,000 in two years
+! One year and a half are 18 months: 18 × 150 = 2,700. The other goals need more than 150 a month.
+calc: (12 + 6) * 150 = 2700
+
+# monthly-saving
+
+id: monthly-saving-e1 | easy | understand | S01-p18
+scene: perfumes
+? A perfume shop knows its goal and the number of months. How does it find the amount for every
+  month?
++ Goal ÷ months
+- self | Months ÷ goal
+- self | Goal × months
+- self | Goal − months
+! For 3,000 in 24 months: 3,000 ÷ 24 = 125.
+calc: 3000 / 24 = 125
+
+id: monthly-saving-e2 | easy | remember | S01-p18
+type: number
+scene: travelling
+? You need 3,000 for a trip in 24 months. How much do you put away every month, without interest?
+= 125
+! 3,000 ÷ 24 = 125.
+calc: 3000 / 24 = 125
+
+id: monthly-saving-m1 | medium | apply | S01-p18
+scene: cooking
+? A restaurant wants a new oven for 1,800 in one year. How much does it save every month, without
+  interest?
++ 150
+- months-in-years | 180
+- self | 1,800
+- self | 75
+! One year has 12 months: 1,800 ÷ 12 = 150.
+calc: 1800 / 12 = 150
+
+id: monthly-saving-m2 | medium | apply | S01-p18
+type: number
+scene: neutral
+? You need 5,000 in 20 months. You have 1,000 already. How much must you save every month, without
+  interest?
+= 200
+! 4,000 are missing: 4,000 ÷ 20 = 200 a month.
+calc: (5000 - 1000) / 20 = 200
+
+id: monthly-saving-m3 | medium | analyze | S01-p18, S01-p9
+scene: neutral
+? For 3,000 in 24 months you need 125 a month without interest. Your account pays interest. What
+  changes?
++ You need a little less than 125 a month
+- loan | You need a little more than 125 a month
+- self | You need exactly 125 a month
+- interest | You need nothing: the interest pays it all
+! The bank pays a small part of the goal. You pay the rest.
+
+id: monthly-saving-m4 | medium | apply | S01-p18
+scene: neutral
+exam: yes
+? You want to have 2,700 in one year and a half. How much is that every month, without interest?
++ 150
+- months-in-years | 180
+- self | 225
+- self | 1,800
+! One year and a half are 18 months: 2,700 ÷ 18 = 150.
+calc: 2700 / (12 + 6) = 150
+
+id: monthly-saving-h1 | hard | evaluate | S01-p18, S01-p15
+kts: monthly-saving, instalment, savings-goal
+scene: business owner
+? A shop needs 2,400 in 12 months. It can save 150 a month, not more. What does the owner have to
+  change?
++ The date: 150 a month needs 16 months
+- instalment | Nothing: 12 × 150 is 2,400
+- savings-goal | The date: 6 months are better
+- self | The amount: 150 a month is enough for 3,600
+! 12 × 150 = 1,800 is not enough. 2,400 ÷ 150 = 16 months.
+calc: 2400 / 150 = 16
+
+id: monthly-saving-h2 | hard | analyze | S01-p18, S01-p13
+kts: monthly-saving, months-in-years
+scene: neutral
+? You and your brother each want 1,200. You have 2 years, your brother has half a year. How much more
+  must your brother save every month?
++ 150
+- self | 200
+- months-in-years | 190
+- self | 50
+! You: 1,200 ÷ 24 = 50. Your brother: 1,200 ÷ 6 = 200. The difference is 150.
+calc: 1200 / 6 - 1200 / 24 = 150
+
+id: monthly-saving-h3 | hard | evaluate | S01-p18, S01-p19
+kts: monthly-saving, inflation, percentage
+scene: neutral
+exam: yes
+? A machine costs 2,000 today. You want to buy it in one year, and prices go up by 5% until then. How
+  much must you save every month, without interest?
++ 175
+- inflation | 166.67
+- percentage | 183.33
+- self | 2,100
+! In a year the machine costs 2,100. 2,100 ÷ 12 = 175.
+calc: 2000 * 1.05 / 12 = 175
+
+# inflation
+
+id: inflation-e1 | easy | understand | S01-p19, S04
+scene: cooking
+? What does inflation mean for the kitchen of a restaurant?
++ The same money buys less food
+- self | The same money buys more food
+- interest | The bank pays more interest
+- self | The prices stay the same
+! Inflation: prices go up, so the same money buys less.
+
+id: inflation-e2 | easy | remember | S01-p19, S04
+type: word
+scene: TV shows
+? In the news you hear: "Prices go up, and the same money buys less." What is the word for this?
+= inflation
+! Inflation: prices go up, so the same money buys less.
+
+id: inflation-m1 | medium | apply | S01-p19, S01-p2
+scene: cooking
+? Food for the kitchen costs 400 today. Prices go up by 5%. How much does the same food cost then?
++ 420
+- self | 380
+- percentage | 405
+- self | 20
+! 5% of 400 is 20. The new price is 400 + 20 = 420.
+calc: 400 + 400 * 5 / 100 = 420
+
+id: inflation-m2 | medium | analyze | S01-p19
+scene: neutral
+? You keep 100 at home for a year. Prices go up by 3%. What is true after this year?
++ You still have 100, but it buys less
+- self | You have only 97 left
+- interest | You have 103
+- self | You have 100, and it buys the same
+! The money does not change. But what cost 100 now costs 103.
+calc: 100 + 100 * 3 / 100 = 103
+
+id: inflation-m3 | medium | analyze | S01-p19
+type: two
+scene: neutral
+? Prices go up by 4% this year. Which two people lose something?
++ Somebody who keeps the money at home
++ Somebody with an account that pays 1% interest
+- real-gain | Somebody with an account that pays 6% interest
+- self | Somebody who has no money at all
+- self | Somebody who bought everything last year
+! Money must grow by 4% to buy the same. At home it does not grow, and 1% is not enough.
+
+id: inflation-m4 | medium | apply | S01-p19, S01-p2
+type: number
+scene: neutral
+exam: yes
+? A trip costs 1,500 today. Prices go up by 4% in a year. How much does the same trip cost in a year?
+= 1560
+! 4% of 1,500 is 60. So the price is 1,560.
+calc: 1500 + 1500 * 4 / 100 = 1560
+
+id: inflation-h1 | hard | evaluate | S01-p19, S01-p18
+kts: inflation, percentage, savings-goal
+scene: business owner
+? A shop saves 3,000 for a machine that costs 3,000 today. It will buy it in one year. Prices go up by
+  5%. How much money is missing then?
++ 150
+- self | Nothing: it has the 3,000
+- percentage | 1,500
+- savings-goal | 3,150
+! In a year the machine costs 3,150. The shop has 3,000, so 150 are missing.
+calc: 3000 * 5 / 100 = 150
+
+id: inflation-h2 | hard | analyze | S01-p19, S01-p11
+kts: inflation, compound-total, percentage
+scene: neutral
+? A menu costs 100. Prices go up by 10% every year, two years in a row. What does the menu cost after
+  two years?
++ 121
+- compound-total | 120
+- percentage | 200
+- self | 81
+! The second year starts with the new price: 100 → 110 → 121. Inflation works like compound interest.
+calc: 100 * 1.10 ** 2 = 121
+
+id: inflation-h3 | hard | evaluate | S01-p19, S01-p18
+kts: inflation, interest, percentage
+scene: neutral
+exam: yes
+? You have 1,000. You can buy a kitchen for 1,000 today, or put the money in an account at 2% and buy
+  the kitchen in a year. Prices go up by 6%. What is cheaper for you?
++ Buy today: in a year 40 are missing
+- interest | Wait: the account brings 20 more
+- self | Buy today: in a year the 1,000 are gone
+- percentage | Wait: 2% and 6% are 8% more for you
+! In a year you have 1,020, but the kitchen costs 1,060.
+calc: 1000 * 1.06 - 1000 * 1.02 = 40
+
+# real-gain
+
+id: real-gain-e1 | easy | understand | S01-p19
+scene: Formula 1
+? A racing team gets 5% interest. Inflation is 3%. What is the real gain?
++ About 2%
+- self | About 8%
+- interest | 5%
+- inflation | 3%
+! Real gain = interest minus inflation, approximately: 5% − 3% = 2%.
+
+id: real-gain-e2 | easy | remember | S01-p19
+scene: perfumes
+? How does a perfume shop find the real gain of its savings?
++ Interest minus inflation
+- self | Interest plus inflation
+- self | Inflation minus interest
+- compound-interest | Interest times inflation
+! Real gain = interest minus inflation, approximately.
+
+id: real-gain-m1 | medium | apply | S01-p19
+type: number
+scene: neutral
+? Your account pays 7% a year. Inflation is 4%. What is the real gain, in percent, approximately?
+= 3
+! 7% − 4% = 3%, approximately.
+calc: 7 - 4 = 3
+
+id: real-gain-m2 | medium | analyze | S01-p19
+scene: neutral
+? Your account pays 2%. Inflation is 5%. What happens to your savings in this year?
++ The number grows, but you can buy less
+- self | You can buy about 3% more
+- inflation | The bank takes 3% out of your account
+- interest | You can buy 2% more
+! The interest is less than the inflation. So the real gain is below zero.
+
+id: real-gain-m3 | medium | analyze | S01-p19
+type: order
+scene: travelling
+? Three accounts for your trip. Put them in order. Start with the lowest real gain.
+1 3% interest, 5% inflation
+2 4% interest, 4% inflation
+3 6% interest, 5% inflation
+4 7% interest, 2% inflation
+! Interest minus inflation: −2%, 0%, 1% and 5%.
+
+id: real-gain-m4 | medium | analyze | S01-p19
+scene: neutral
+exam: yes
+? In year 1 you get 8% interest, with 7% inflation. In year 2 you get 4%, with 1% inflation. In which
+  year do your savings really grow more?
++ In year 2: about 3%
+- interest | In year 1: 8% is more than 4%
+- self | In year 1: about 15%
+- inflation | In both years the same
+! Year 1: 8% − 7% = 1%. Year 2: 4% − 1% = 3%.
+calc: 4 - 1 = 3
+
+id: real-gain-h1 | hard | evaluate | S01-p19, S01-p16
+kts: real-gain, interest, inflation
+scene: business owner
+? A shop has 10,000 and will need it in a year. Account A pays 3%. Account B pays 6%. Prices go up by
+  5%. What do you say to the owner?
++ B: only there can the money buy a little more
+- interest | A and B are both good: both pay interest
+- inflation | Neither: with inflation the money is lost anyway
+- self | A: its real gain is 8%, and that of B 11%
+! Real gain of A: 3% − 5% = −2%. Of B: 6% − 5% = 1%.
+calc: 6 - 5 = 1
+
+id: real-gain-h2 | hard | analyze | S01-p19, S01-p2
+kts: real-gain, percentage, inflation
+scene: neutral
+? You save 2,000 for one year at 5%. Prices go up by 3%. How much more can you buy after this year, in
+  the money of that day?
++ For about 40 more
+- self | For about 160 more
+- inflation | For about 100 more
+- percentage | For about 400 more
+! The interest is 100. What cost 2,000 now costs 2,060. So 2,100 − 2,060 = 40.
+calc: 2000 * 1.05 - 2000 * 1.03 = 40
+
+id: real-gain-h3 | hard | evaluate | S01-p19, S01-p12
+kts: real-gain, compound-interest, simple-interest
+scene: neutral
+exam: yes
+? You save 1,000 for 2 years. The bank pays 5% compound interest a year. Inflation is 5% every year,
+  too. What can you buy at the end?
++ The same as today
+- compound-interest | About 5% more than today
+- self | About 10% more than today
+- simple-interest | Only half of what you can buy today
+! Your money and the prices grow in the same way: 5% every year. The real gain is about zero.

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caderno vivo: o design system da From Zero to Hero</title>
+<style>
+/*STYLE*/
+/* Only for this page: how the parts are shown. Every name starts with ds-, so nothing reaches the real pages in the frames.
+   The parts themselves come from style.css above. */
+#page > .top { position: sticky; top: 0; z-index: 8; } #page > .top nav button { padding-inline: 12px; } #page > .top .switch button { min-height: 36px; padding: 4px 11px; }
+#page > .page { padding-top: 0; }
+.ds-part { margin-top: 62px; scroll-margin-top: 78px; } .ds-part > h2 { font-size: 26px; } .ds-part > .idea { max-width: 42em; margin-bottom: 20px; } .ds-part > .desk { padding: 0; }
+.ds-grid { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 16px; }
+.ds-card { margin-top: 16px; } .ds-part > .idea + .ds-card, .ds-grid > .ds-card { margin-top: 0; } .ds-card > h3 { margin-bottom: 14px; } .ds-card > .ds-code { display: block; margin-top: 16px; }
+.ds-code { font: 560 14px/1.35 var(--label); color: var(--soft); overflow-wrap: anywhere; } .ds-link { color: inherit; font-weight: 640; text-decoration: underline 2px var(--go-2); text-underline-offset: 4px; }
+.ds-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; } .ds-row + .ds-row { margin-top: 14px; }
+
+/* the nine rules */
+.ds-rule { display: flex; flex-direction: column; padding: 0; overflow: hidden; } .ds-rule > div:last-child { padding: 14px 20px 18px; } .ds-rule h3 { font-size: 19px; } .ds-rule .ds-say { margin-top: 5px; line-height: 1.42; color: var(--soft); } .ds-rule .eyebrow { min-height: 0; margin: 0 0 7px; }
+.ds-sample { container: stage / inline-size; position: relative; display: grid; place-items: center; min-height: 188px; padding: 18px; border-bottom: 1px solid var(--line); background: var(--stage); overflow: hidden; }
+.ds-sample .scene { --big: 1.9px; --tall: 150px; } .ds-sample .trail { --ball: 27px; width: 100%; flex: none; } .ds-sample .trail b { display: grid; } .ds-sample .turn { position: static; width: 100%; margin: 0; padding: 0; background: none; }
+.ds-papers { display: flex; } .ds-papers i { width: 58px; height: 86px; border: 1.5px solid var(--edge); border-radius: 9px; background: var(--c); } .ds-papers i + i { margin-left: -14px; } .ds-papers i:last-child { transform: rotate(7deg) translate(6px, -5px); }
+.ds-line { font-size: 21px; font-weight: 560; text-align: center; line-height: 1.5; }
+.ds-desk { display: grid; grid-template-columns: 1fr 92px; gap: 9px; width: 100%; max-width: 318px; } .ds-desk > * { min-height: 132px; border: 1.5px solid var(--edge); border-radius: 11px; background: var(--sheet); padding: 12px 10px; } .ds-desk .scene { --big: .8px; }
+.ds-desk i { display: block; height: 7px; margin-top: 8px; border-radius: 4px; background: var(--line); } .ds-desk i:first-child { width: 80%; height: 11px; margin: 0; background: var(--ink); } .ds-desk i:last-child { height: 20px; margin-top: 22px; border: 1.4px solid var(--edge); background: var(--go); }
+.ds-notes { display: grid; gap: 9px; width: 100%; } .ds-notes .note { padding: 9px 13px 10px 10px; }
+.ds-folders { display: grid; grid-template-columns: repeat(4, auto); gap: 12px 24px; } .ds-folders .i { width: 42px; height: 42px; stroke-width: 1.4; }
+
+/* colours and letters */
+.ds-swatches li { display: grid; gap: 2px; align-content: start; line-height: 1.3; min-width: 0; } .ds-swatches b { display: flex; align-items: center; gap: 9px; font: 720 16px/1.25 var(--label); letter-spacing: -.02em; } .ds-swatches .scene { width: 100%; margin-bottom: 4px; }
+.ds-swatches u { display: block; height: 74px; margin-bottom: 7px; border: 1.5px solid var(--edge); border-radius: 13px; background: var(--c); }
+.ds-forms u { width: min(100%, 170px); background: var(--sheet); } .ds-forms .soft { border: 1px solid var(--line); border-radius: var(--round); box-shadow: var(--lift); } .ds-forms .press { border-radius: var(--round-small); background: var(--go); box-shadow: var(--press) var(--go-drop); } .ds-forms .round { height: 34px; margin-block: 20px 27px; border: 1px solid var(--violet-line); border-radius: 99px; background: var(--violet); } .ds-forms .open { border: 1.5px dashed var(--faint); background: none; }
+.ds-glyph { font-size: 104px; line-height: 1; letter-spacing: -.05em; } .ds-glyph + p { margin-top: 14px; }
+.ds-sizes li { display: grid; grid-template-columns: 66px minmax(0, 1fr) auto; gap: 4px 18px; align-items: baseline; padding: 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; } .ds-sizes li:first-child { border: 0; } .ds-sizes span { line-height: 1.25; }
+
+/* blocks, drawings, screens */
+.ds-demo > .stage { min-height: 470px; } .ds-demo .scene { --big: 3.6px !important; --tall: 390px; } .ds-demo .switch { flex-wrap: wrap; } .ds-demo dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 18px; margin-top: 18px; } .ds-demo dt { color: var(--soft); } .ds-demo dd { font-weight: 660; }
+.ds-scenes { margin-top: 16px; } .ds-scenes .stage { min-height: 290px; padding: 16px; } .ds-scenes .scene { --tall: 240px; }
+.ds-cap { margin-top: 10px; } .ds-cap b { font: 720 17px/1.3 var(--label); letter-spacing: -.02em; } .ds-scenes .ds-cap b { display: block; }
+.ds-drawings { row-gap: 26px; } .ds-drawings > li { display: flex; flex-direction: column; } .ds-drawings .stage { flex: 1; min-height: 210px; } .ds-drawings .cycle:not(.down) { width: min(100%, 440px); }
+.ds-devices { display: grid; grid-template-columns: minmax(0, 1fr) 284px; gap: 22px; align-items: start; margin-top: 18px; }
+.ds-screen { position: relative; overflow: hidden; border: 1.5px solid var(--edge); border-radius: 17px; background: var(--paper); box-shadow: var(--lift); } .ds-screen.phone { border-radius: 30px; }
+.ds-view { position: absolute; left: 0; top: 0; overflow: hidden; transform-origin: 0 0; } .ds-view > .site { min-height: 100%; } .ds-view .lesson { min-height: var(--h); }
+.ds-lab { position: absolute; left: -9999px; top: 0; visibility: hidden; }
+.ds-homes li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 2px 14px; padding: 13px 0; border-top: 1px solid var(--line); } .ds-homes li:first-child { border: 0; padding-top: 0; } .ds-homes li:last-child { padding-bottom: 0; } .ds-homes b { display: block; }
+
+@container site (max-width: 1100px) { #page > .top nav { display: none; } }
+@container site (max-width: 960px) { .ds-grid { grid-template-columns: repeat(var(--mid, var(--cols)), minmax(0, 1fr)); } .ds-devices { grid-template-columns: minmax(0, 1fr); } .ds-screen.phone { width: min(100%, 390px); justify-self: center; } .ds-screen.wide { display: none; } }
+@container site (max-width: 640px) {
+  #page > .top { flex-wrap: nowrap; padding-block: 8px; } #page > .top .switch { width: auto; } .ds-part { margin-top: 46px; }
+  .ds-grid { grid-template-columns: repeat(var(--few, 1), minmax(0, 1fr)); } .ds-sizes li { grid-template-columns: 52px minmax(0, 1fr); } .ds-sizes .ds-code { grid-column: 2; } .ds-demo > .stage { min-height: 380px; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><!--ICONS--></svg>
+<div class="site ds" lang="pt-BR"><main id="page"></main></div>
+<div class="ds-lab" aria-hidden="true"></div>
+<noscript>Esta página precisa de JavaScript.</noscript>
+<script>
+'use strict';
+/*SCRIPT*/
+/*DATA*/
+/* ---------------------------------------------------------------- this page */
+api = async name => ({ state: D.state, 'exam-result': D.result })[name] ?? null;                         // no server here: the sample course
+Object.assign(App, { course: D.course, text: D.text });
+const $ = (css, root = document) => root.querySelector(css);
+const site = 'aprendido no site', ours = 'nosso', code = text => html`<code class="ds-code">${text}</code>`;
+const rule = (sample, from, title, text) => html`<li class="card ds-card ds-rule"><div class="ds-sample">${sample}</div><div><p class="eyebrow"><span>${from}</span></p><h3>${title}</h3><p class="ds-say">${text}</p></div></li>`;
+const box = (title, body, names = '') => html`<section class="card ds-card"><h3>${title}</h3>${body}${names && code(names)}</section>`;
+const grid = (cols, mid, few, more = '') => html`class="ds-grid ${more}" style="--cols:${cols};--mid:${mid};--few:${few}"`;
+const trail = (n, at) => html`<ol class="trail">${Array.from({ length: n }, (_, i) => html`<li class="${i < at ? 'past' : i === at ? 'at' : ''}"><span><b>${[icon('device-tv-old'), 1, 2, icon('pencil'), 3, icon('flag-3'), icon('trophy')][i]}</b></span></li>`)}</ol>`;
+/** A concept that only lives on this page, to show how a block grows. */
+const demo = (id, status, days) => { App.d.kts[id] = { name: 'Um conceito', status, days, needs: [], recall: 0, last: [] }; return id; };
+const STEPS = [['new', 0], ['learning', 0], ['learning', 1], ['almost', 2], ['mastered', 3], ['refresh', 3]];
+const HUES = ['Areia', 'Verde-mar', 'Violeta', 'Rosa', 'Ardósia', 'Oliva', 'Ferrugem', 'Anil'];
+const slab = i => { const g = new Drawing(); g.add(g.slab(0, 0, 60, 60, THICK, { r: 13 })); return html`<div class="${hue(i)}">${g.done(HUES[i], { ground: false, big: 1.1, pad: 2 })}</div>`; };
+const option = (n, text, as = '', sign = n) => html`<button type="button" class="${as}" ${as === 'wrong' && raw('disabled')} ${as === 'on' && raw('aria-pressed="true"')}><kbd>${sign}</kbd><span>${text}</span></button>`;
+const answer = (ok, title, text) => html`<div class="say ${ok ? '' : 'no'}"><span class="badge ${ok ? '' : 'no'}">${icon(ok ? 'check' : 'refresh')}</span><h2>${title}</h2><div><p>${text}</p></div></div>`;
+const NAV = [['regras', 'Regras'], ['cores', 'Cores'], ['letras', 'Letras'], ['pecas', 'Peças'], ['blocos', 'Blocos'], ['desenhos', 'Desenhos'], ['telas', 'Telas']];
+const PAPERS = [['paper', 'Papel', 'a página'], ['sheet', 'Folha', 'um cartão'], ['stage', 'Palco', 'atrás do desenho'], ['ink', 'Tinta', 'texto e contorno'], ['go', 'Verde', 'o caminho'], ['mark', 'Marca-texto', 'o essencial']];
+const TONES = [['amber', 'Seu mundo', 'Um exemplo da sua profissão, do seu hobby ou da sua cidade.', 'steering-wheel'], ['violet', 'Ideia-chave e prova', 'O que vale guardar, e tudo sobre provas.', 'bulb'], ['blue', 'Informação', 'Um aviso, ou o que pede revisão.', 'refresh'],
+  ['orange', 'Constância', 'Os dias seguidos de estudo.', 'flame'], ['red', 'Ainda não', 'Um erro. O motivo vem junto.', 'x'], ['green', 'Certo', 'Acertou, terminou, dominou.', 'check']];
+const FORMS = [['soft', 'Só mostra', 'canto 16, sombra macia'], ['press', 'Dá para apertar', 'canto 11, contorno e sombra dura'], ['round', 'Um fato curto', 'redondo, sem sombra'], ['open', 'Ainda não', 'tracejado']];
+const SIZES = [['30', 'font:800 30px/1.2 var(--label);letter-spacing:-.022em', 'Título da página', 'h1'], ['22', 'font:780 22px/1.2 var(--label);letter-spacing:-.022em', 'Título de uma parte', 'h2'], ['18,5', 'font:760 18.5px/1.2 var(--label);letter-spacing:-.022em', 'Título pequeno', 'h3'],
+  ['18', 'font:450 18px/1.5 var(--read)', 'O texto começa aqui: grande e com espaço', 'texto'], ['15,5', 'font:450 15.5px/1.5 var(--read);color:var(--soft)', 'Um detalhe ao lado do principal', 'small'], ['14', 'font:700 14px/1.3 var(--label);letter-spacing:.045em;text-transform:uppercase;color:var(--soft)', 'Nada é menor que isto', 'etiqueta']];
+const SCREENS = [['dashboard', 'Painel'], ['page', 'Aula'], ['question', 'Pergunta'], ['journey', 'Jornada'], ['finish', 'Fim da aula'], ['result', 'Prova']];
+
+function draw() {
+  const d = App.d, part = (id, title, idea, body) => html`<section class="ds-part" id="${id}"><h2>${title}</h2><p class="idea">${idea}</p>${body}</section>`;
+  STEPS.forEach(([s, n], i) => demo(`demo${i}`, s, n));
+  $('#page').innerHTML = html`<div class="top"><span class="course">${tile('book-2')}Caderno vivo</span><nav>${NAV.map(([id, name]) => html`<button type="button" data-to="${id}">${name}</button>`)}</nav>
+      <div class="switch" data-themes>${[['light', 'sun', 'Claro'], ['dark', 'moon', 'Escuro']].map(([x, i, name]) => html`<button type="button" data-theme="${x}" aria-pressed="${String(document.documentElement.dataset.theme === x)}" aria-label="${name}" title="${name}">${icon(i)}</button>`)}</div></div>
+  ${desk(html`<p class="eyebrow"><span>${icon('palette')}Design system</span><span class="tag">versão ${D.version}</span></p><h1>Caderno vivo</h1><p class="idea">Papel, tinta e blocos. O que você aprende ganha altura.</p>`,
+    html`<div class="stage ground"><p class="small">Cada bloco é um conceito. Ele cresce a cada dia certo.</p>${Scene.course(d)}</div>`,
+    html`<ul class="points"><li>Inspirado em <a class="ds-link" href="https://designed-to-scale.vercel.app/" target="_blank" rel="noopener">Designed to Scale</a></li><li>Já está em <b>todas as páginas</b> dos cursos</li><li>Esta página usa o <b>mesmo código</b> dos cursos: nada aqui é foto</li></ul>
+      <div class="ways"><button type="button" class="btn" data-to="telas"><span>Ver as telas</span>${icon('arrow-right')}</button><button type="button" class="btn light" data-to="blocos"><span>Fazer um bloco crescer</span></button></div>`, 'low')}
+  <div class="page">
+  ${part('regras', 'As nove regras', 'O que o site ensinou, e o que é só nosso.', html`<ol ${grid(3, 2, 1)}>
+    ${rule(html`<div class="ds-papers">${['paper', 'sheet', 'stage', 'ink', 'mark'].map(x => html`<i style="--c:var(--${x})"></i>`)}</div>`, site, 'Papel e tinta fazem o trabalho', 'Quando aparece uma cor, ela quer dizer alguma coisa.')}
+    ${rule(html`<div class="ds-row"><button type="button" class="btn">Aperte</button><button type="button" class="btn light">E este</button></div>`, site, 'Sombra dura: dá para apertar', 'Botões e respostas afundam. Um cartão nunca tem essa sombra.')}
+    ${rule(html`<div class="turn"><button type="button" class="btn light" aria-label="Voltar">${icon('arrow-left')}</button><button type="button" class="btn next"><span>Próxima: Fábricas permitidas</span>${icon('arrow-right')}</button></div>`, site, 'Verde é o caminho', 'O próximo passo, o certo, o dominado. Um botão verde por página, e ele diz o que vem.')}
+    ${rule(html`<p class="ds-line">Todo período rende <span class="marked">o mesmo</span> valor</p>`, site, 'O marca-texto mostra o essencial', 'Uma palavra na frase, uma caixa no desenho, a aula de hoje.')}
+    ${rule(html`<div class="ds-desk"><div>${Scene.thing('book-2', 't-amber')}</div><div><i></i><i></i><i></i><i></i></div></div>`, site, 'Uma cena para cada ideia', 'O desenho no palco, poucas palavras ao lado.')}
+    ${rule(trail(7, 3), site, 'Você sempre sabe onde está', 'Número é página, lápis é exercício, bandeira é fim de capítulo, troféu é a chegada.')}
+    ${rule(html`<div class="ds-notes"><div class="note t-amber">${tile('steering-wheel')}<p>Seu mundo</p></div><div class="note t-violet">${tile('bulb')}<p>Ideia-chave</p></div></div>`, site, 'Cada nota tem um trabalho', 'O tom diz qual é, antes de você ler.')}
+    ${rule(Scene.group(['demo0', 'demo2', 'demo3', 'demo4']), ours, 'O que você aprende cresce', 'Um terço a cada dia certo. Tracejado quer dizer: ainda não.')}
+    ${rule(html`<div class="ds-folders">${HUES.map((_, i) => html`<span class="folder ${hue(i)}">${icon('folder')}</span>`)}</div>`, site, 'Cada módulo tem a sua cor', 'Na pasta, na plataforma e nos desenhos.')}</ol>`)}
+
+  ${part('cores', 'Cores', 'Mude o tema lá em cima: os valores abaixo são lidos da página.', html`
+    ${box('Papel, tinta e ação', html`<ul ${grid(6, 3, 2, 'ds-swatches')}>${PAPERS.map(([x, name, use]) => html`<li><u style="--c:var(--${x})"></u><b>${name}</b><span class="small">${use}</span><code class="ds-code" data-value="--${x}"></code></li>`)}</ul>`)}
+    ${box('Os seis tons das notas', html`<div ${grid(3, 2, 1)}>${TONES.map(([x, name, use, i]) => html`<div class="note t-${x}">${tile(i)}<div><h4 class="label">${name}</h4><p>${use}</p><p><code class="ds-code" data-value="--${x}" data-on="--${x}-ink"></code></p></div></div>`)}</div>`)}
+    ${box('Os estados de um conceito', html`<ul ${grid(5, 5, 2, 'ds-swatches')}>${[0, 2, 3, 5, 4].map(i => html`<li>${Scene.one(`demo${i}`)}<b>${dot(...STEPS[i])} ${t('status_' + STEPS[i][0])}</b></li>`)}</ul>`)}
+    ${box('Os oito módulos', html`<ul ${grid(8, 4, 2, 'ds-swatches')}>${HUES.map((name, i) => html`<li>${slab(i)}<b>${name}</b><code class="ds-code" data-value="--m${i + 1}"></code></li>`)}</ul>`)}`)}
+
+  ${part('letras', 'Letras', 'Uma fonte só, a Recursive, com duas vozes.', html`<div ${grid(2, 2, 1)}>
+      <section class="card ds-card"><p class="ds-glyph" style="font-family:var(--label);font-weight:800">Aa 18</p><p><b>Voz de caneta.</b> Títulos, botões, etiquetas e números.</p></section>
+      <section class="card ds-card"><p class="ds-glyph" style="font-family:var(--read);font-weight:640">Aa 18</p><p><b>Voz de leitura.</b> Tudo que passa de uma linha.</p></section></div>
+    <section class="card ds-card"><ol class="ds-sizes">${SIZES.map(([n, css, text, name]) => html`<li><b style="font-family:var(--label)">${n}</b><span style="${css}">${text}</span>${code(name)}</li>`)}</ol></section>`)}
+
+  ${part('pecas', 'Peças', 'Tudo aqui funciona: aperte, escolha, responda.', html`<div ${grid(2, 2, 1)}>
+      ${box('Botões', html`<div class="ds-row"><button type="button" class="btn">Começar</button><button type="button" class="btn light">Abrir</button><button type="button" class="btn light slim">Ler de novo</button><button type="button" class="btn" disabled>Conferir</button></div>`, '.btn · .light · .slim · :disabled')}
+      ${box('Escolha e etiquetas', html`<div class="ds-row"><div class="switch" data-toy><button type="button" aria-pressed="true">Círculos</button><button type="button" aria-pressed="false">Mapa</button></div></div><div class="ds-row"><span class="tag">${icon('clock')}14 min</span><span class="tag t-orange">${icon('flame')}6 dias seguidos</span><span class="tag t-violet">${icon('calendar-event')}Prova em 48 dias</span></div>`, '.switch · .tag')}
+      ${box('Respostas', html`<div class="quiz"><div class="options">${option(1, 'Ainda sem escolha')}${option(2, 'Escolhida', 'on')}${option(3, 'Certa', 'right', icon('check'))}${option(4, 'Errada', 'wrong', icon('x'))}</div></div>`, '.options')}
+      ${box('Retorno', html`${answer(true, 'Isso mesmo!', 'Com o motivo, para você guardar.')}${answer(false, 'Ainda não.', 'Pense no que mudou entre os dois anos e tente de novo.')}`, '.say')}</div>
+    ${box('Círculos', html`<div class="ds-row">${legend()}</div><div class="ds-row">${dots(d.modules[0].classes.flatMap(c => c.kts))}</div>`, 'dot() · dots() · legend()')}
+    ${box('Forma e movimento', html`<ul ${grid(4, 4, 2, 'ds-swatches ds-forms')}>${FORMS.map(([as, name, use]) => html`<li><u class="${as}"></u><b>${name}</b><span class="small">${use}</span></li>`)}</ul><p class="small" style="margin-top:16px">Um botão afunda em 0,09 s. O que chega leva 0,32 s. Com “menos movimento” no computador, nada se mexe.</p>`)}`)}
+
+  ${part('blocos', 'Blocos', 'A parte que é só nossa. Escolha quantos dias certos o conceito já tem.', html`
+    ${desk(html`<p class="eyebrow"><span>${icon('chart-line')}Um conceito</span></p><h1 data-name></h1><p class="idea" data-about></p>`, html`<div class="stage ground" data-block></div>`,
+      html`<div class="switch" data-days>${['Não começou', 'Leu', '1 dia', '2 dias', '3 dias', 'Revisar'].map((x, i) => html`<button type="button" data-step="${i}">${x}</button>`)}</div><dl><dt>Altura</dt><dd data-high></dd><dt>No círculo</dt><dd data-dot></dd></dl>`, 'low ds-demo')}
+    <div ${grid(3, 1, 1, 'ds-scenes')}>
+      <figure><div class="stage ground">${Scene.group(d.modules[0].classes[1].kts, { ghost: true, flag: 'on' })}</div><figcaption class="ds-cap"><b>Uma aula</b>No começo e no fim. O pontilhado é o que ainda falta.</figcaption></figure>
+      <figure><div class="stage ground">${Scene.course(d, ['M01', 'M02'])}</div><figcaption class="ds-cap"><b>Os módulos</b>Cada faixa é uma aula. A amarela é a de hoje.</figcaption></figure>
+      <figure><div class="stage ground">${Scene.town(d.icons)}</div><figcaption class="ds-cap"><b>O mundo do estudante</b>O tema no centro, os gostos em volta.</figcaption></figure></div>`)}
+
+  ${part('desenhos', 'Desenhos', 'Uma linha de texto vira um desenho. Se couber, ele cresce até encher o palco.', html`<ul ${grid(2, 2, 1, 'ds-drawings')}>${D.drawings.map(([name, when, figure], i) => html`<li class="${hue([1, 0, 2, 5][i % 4])}"><figure class="stage">${raw(figure)}</figure><p class="ds-cap"><b>${when}</b> ${code(name)}</p></li>`)}</ul>`)}
+
+  ${part('telas', 'Telas', 'As páginas de verdade, com um curso de exemplo, no computador e no celular.', html`<div class="switch" data-screens style="flex-wrap:wrap">${SCREENS.map(([id, name], i) => html`<button type="button" data-screen="${id}" aria-pressed="${String(!i)}">${name}</button>`)}</div>
+    <div class="ds-devices"><div class="ds-screen wide" role="img" data-w="1280" data-h="860"></div><div class="ds-screen phone" role="img" data-w="390" data-h="800"></div></div>`)}
+
+  ${part('mudar', 'Onde mudar', 'Poucos lugares, e um para cada coisa.', html`<section class="card ds-card"><ul class="ds-homes">
+    <li>${icon('sun')}<div><b>Claro ou escuro</b>Na engrenagem do painel. O claro é o normal.</div></li>
+    <li>${icon('palette')}<div><b>Uma cor, um tamanho</b>Um valor no começo de ${code('assets/style.css')}. Todas as páginas seguem.</div></li>
+    <li>${icon('puzzle')}<div><b>Um bloco, uma cena</b>${code('assets/scene.js')}</div></li>
+    <li>${icon('book-2')}<div><b>As regras completas</b>${code('dev/design.md')}, e esta página nasce com ${code('dev/design/make.py')}</div></li></ul></section>`)}
+  </div>`;
+}
+
+/** The values as they are now, and how well the ink can be read on a tone. */
+function values() {
+  const style = getComputedStyle(document.documentElement), probe = document.body.appendChild(document.createElement('i'));
+  const rgb = name => { probe.style.color = `var(${name})`; return getComputedStyle(probe).color.match(/[\d.]+/g).slice(0, 3).map(Number); };
+  const light = c => c.map(v => (v /= 255) <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4).reduce((sum, v, i) => sum + v * [.2126, .7152, .0722][i], 0);
+  for (const x of document.querySelectorAll('[data-value]')) {
+    const c = rgb(x.dataset.value), hex = '#' + c.map(v => Math.round(v).toString(16).padStart(2, '0')).join('');
+    if (!x.dataset.on) { x.textContent = hex; continue; }
+    const [a, b] = [light(c), light(rgb(x.dataset.on))].sort((p, q) => q - p);
+    x.textContent = `${hex} · contraste ${((a + .05) / (b + .05)).toFixed(1).replace('.', ',')}`;
+  }
+  probe.remove();
+}
+
+function block(i) {
+  const [status, days] = STEPS[i], high = [0, 17, 33, 67, 100, 100][i];
+  demo('demo', status, days);
+  $('[data-block]').innerHTML = Scene.one('demo').s;
+  $('[data-name]').textContent = t('status_' + status);
+  $('[data-about]').textContent = t('about_' + status, { n: days });
+  $('[data-high]').textContent = high ? `${high}%` : 'só o lugar no chão';
+  $('[data-dot]').innerHTML = dot(status, days).s;
+  document.querySelectorAll('[data-step]').forEach(b => b.setAttribute('aria-pressed', b.dataset.step === String(i)));
+}
+
+/** Draws a real page in its real width, out of sight, and puts a still copy into the frame. */
+async function screen(frame, what) {
+  const w = Number(frame.dataset.w), h = Number(frame.dataset.h), lab = $('.ds-lab'), page = { page: 'class', question: 'class', finish: 'class', result: 'exams' }[what] ?? what;
+  lab.innerHTML = `<div class="ds-view" style="width:${w}px;height:${h}px;--h:${h}px"><div class="site" lang="pt-BR" data-page="${page}"></div></div>`;
+  const root = document.createElement('div'), site = lab.querySelector('.site');
+  if (page === 'class') {
+    App.lesson = D.lessons[what === 'page' ? 'M01-C01' : 'M01-C02'];
+    const steps = App.lesson.steps;
+    Pages.class.at = what === 'page' ? 4 : what === 'finish' ? steps.length - 1 : steps.findLastIndex(s => s.kind === 'exercise');
+  }
+  if (what === 'result') Object.assign(Pages.exams, { mode: 'result', result: D.result });
+  root.innerHTML = Pages[page].html(App.d).s;
+  site.append(root);
+  if (['dashboard', 'journey'].includes(what)) Pages[page].ready(root, App.d);
+  if (what === 'result') colourMap(root);
+  if (what === 'question') {
+    const q = Pages.class.question, s = D.solutions[q.id];
+    Quiz.colour(root, q, s.right, true, s.right);
+    Quiz.lock(root);
+    root.querySelector('.feedback').innerHTML = answer(true, pick('right', 0), s.why).s;
+    root.querySelector('.next').classList.remove('light');
+  }
+  fit();
+  await new Promise(r => setTimeout(r, 120));                               // the road and the chart draw themselves
+  frame.innerHTML = lab.innerHTML;
+  lab.innerHTML = '';
+  frame.firstElementChild.inert = true;
+  frame.setAttribute('aria-label', `${SCREENS.find(x => x[0] === what)[1]}, no ${w > 600 ? 'computador' : 'celular'}`);
+  frame.dataset.y = what === 'journey' && w < 600 ? 800 : 0;                 // the computer shows the start of the journey, the phone its road
+  size(frame);
+}
+const size = frame => {
+  const k = frame.clientWidth / frame.dataset.w;
+  if (!frame.firstElementChild || !k) return;
+  frame.firstElementChild.style.transform = `scale(${k})`;
+  frame.style.height = `${frame.dataset.h * k}px`;
+  frame.firstElementChild.scrollTop = frame.dataset.y;
+};
+let wanted, before = Promise.resolve();
+/** One after the other: two quick clicks would draw into the same place. */
+function show(what) {
+  wanted = what;
+  document.querySelectorAll('[data-screen]').forEach(b => b.setAttribute('aria-pressed', b.dataset.screen === what));
+  return before = before.then(async () => { for (const frame of document.querySelectorAll('.ds-screen')) if (what === wanted && frame.clientWidth) await screen(frame, what); });
+}
+const go = id => $(`#${id}`).scrollIntoView({ behavior: calm() ? 'auto' : 'smooth' });
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'), id = e.target.closest('[data-kt]')?.dataset.kt;
+  if (id && !id.startsWith('demo')) return conceptSheet(id);
+  if (!b) return;
+  if (b.dataset.to) go(b.dataset.to);
+  if (b.dataset.see) { b.closest('dialog').close(); show('page'); go('telas'); }                   // the page of a concept: here it is one of the screens
+  if (b.dataset.theme) { document.documentElement.dataset.theme = b.dataset.theme; document.querySelectorAll('[data-themes] button').forEach(x => x.setAttribute('aria-pressed', x === b)); values(); }
+  if (b.dataset.step) block(Number(b.dataset.step));
+  if (b.dataset.screen) show(b.dataset.screen);
+  if (b.closest('[data-toy]')) b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (b.closest('.options') && !b.closest('.ds-screen') && !b.className) b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
+});
+addEventListener('resize', () => {
+  const frames = [...document.querySelectorAll('.ds-screen')], still = frames.map(x => x.firstElementChild);
+  still.forEach(x => x?.remove());                                          // a frame has its own width: nothing in it has to fit again
+  fit();
+  frames.forEach((x, i) => { if (still[i]) { x.append(still[i]); size(x); } else if (x.clientWidth) show($('[data-screen][aria-pressed="true"]').dataset.screen); });
+});
+(async () => {
+  App.d = App.course;
+  await Start.fresh();
+  await document.fonts.ready;
+  draw();
+  block(3);
+  values();
+  fit();
+  await show('dashboard');
+  document.documentElement.dataset.ready = 'yes';
+})();
+</script>
+</body>
+</html>

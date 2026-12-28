@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "name": "Independência do Brasil",
+  "language": "pt-BR",
+  "goal": "exam",
+  "exam_date": "2027-02-14",
+  "minutes_a_day": 20,
+  "port": 8772,
+  "approved": "2026-12-06"
+}

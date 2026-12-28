@@ -1,0 +1,33 @@
+# id | name | type | needs | vs | with
+# M01-C01
+bloqueio-continental | Bloqueio Continental | concept | | |
+decisao-de-partir | A decisão de partir | concept | bloqueio-continental | |
+chegada-1808 | A chegada em 1808 | fact | decisao-de-partir | |
+abertura-dos-portos | Abertura dos portos | fact | chegada-1808 | |
+papel-da-inglaterra | O papel da Inglaterra | concept | abertura-dos-portos | |
+# M01-C02
+rio-sede | O Rio, sede da corte | concept | chegada-1808 | |
+novas-instituicoes | Novas instituições | fact | rio-sede | |
+fim-da-proibicao | Fábricas permitidas | fact | chegada-1808 | |
+vida-no-rio | A vida no Rio muda | concept | rio-sede | |
+custo-da-corte | O custo da corte | concept | rio-sede | |
+# M01-C03
+reino-unido | Reino Unido em 1815 | fact | rio-sede | |
+d-joao | D. João VI | fact | reino-unido | d-pedro |
+revolucao-pernambucana | Revolução Pernambucana | fact | custo-da-corte | revolucao-do-porto |
+quase-um-pais | Quase um país | concept | reino-unido, abertura-dos-portos | |
+# M02-C01
+revolucao-do-porto | Revolução do Porto | fact | reino-unido | revolucao-pernambucana |
+volta-do-rei | A volta do rei | fact | revolucao-do-porto, d-joao | |
+d-pedro | D. Pedro, o regente | fact | volta-do-rei | d-joao |
+# M02-C02
+cortes-de-lisboa | As ordens de Lisboa | concept | d-pedro | |
+dia-do-fico | O Dia do Fico | fact | cortes-de-lisboa | sete-de-setembro |
+sete-de-setembro | 7 de setembro | fact | dia-do-fico | dia-do-fico |
+# M03-C01
+imperador | D. Pedro I, imperador | fact | sete-de-setembro | |
+guerras | Guerras de independência | concept | sete-de-setembro | |
+constituicao | Constituição de 1824 | fact | imperador | |
+# M03-C02
+reconhecimento | O reconhecimento em 1825 | fact | guerras | |
+o-que-nao-mudou | O que não mudou | concept | constituicao | |

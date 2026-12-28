@@ -1,0 +1,449 @@
+# sistole
+
+id: sistole-e1 | easy | understand | S01-p21
+scene: música
+? Un golpe fuerte en el ritmo: el corazón se contrae. ¿Cómo se llama este momento?
++ Sístole
+- diastole | Diástole
+- pulso | Pulso
+- frecuencia | Frecuencia
+! En la sístole, el músculo del corazón se contrae.
+
+id: sistole-e2 | easy | remember | S01-p21
+scene: fútbol
+? En un equipo, unos empiezan y otros terminan. ¿Qué se contrae primero en la sístole?
++ Las aurículas
+- self | Los ventrículos
+- self | Las cuatro cavidades a la vez
+- tabique | El tabique
+! Primero las aurículas, después los ventrículos.
+
+id: sistole-m1 | medium | apply | S01-p4, S01-p21
+scene: neutral
+? Los ventrículos se contraen. ¿Qué pasa con la sangre?
++ Sale del corazón
+- diastole | Llena los ventrículos
+- valvulas | Vuelve a las aurículas
+- self | Se queda donde está
+! Los ventrículos envían la sangre fuera del corazón.
+
+id: sistole-m2 | medium | analyze | S01-p21, S01-p4
+type: order
+scene: neutral
+? Ordena lo que pasa.
+1 Se contraen las aurículas
+2 La sangre pasa a los ventrículos
+3 Se contraen los ventrículos
+4 La sangre sale del corazón
+! El orden de la sístole es el camino de la sangre.
+
+id: sistole-m3 | medium | analyze | S01-p21
+type: two
+scene: enfermería
+? Explicas la sístole a un paciente. ¿Qué dos frases son correctas?
++ El músculo se contrae
++ Las aurículas empiezan
+- diastole | El músculo se relaja
+- diastole | Las cavidades se llenan
+- latido | Es un latido completo
+! Un latido completo es una sístole y una diástole.
+
+id: sistole-m4 | medium | analyze | S01-p21, S01-p4
+scene: neutral
+exam: yes
+? ¿Para qué sirve que las aurículas se contraigan antes que los ventrículos?
++ Para pasar la sangre a los ventrículos
+- ventriculos | Para enviar la sangre a los pulmones
+- diastole | Para llenarse ellas de sangre
+- self | Para nada: el orden no es importante
+! La aurícula pasa la sangre al ventrículo. Después el ventrículo la envía fuera.
+
+id: sistole-h1 | hard | evaluate | S01-p4, S01-p21
+kts: sistole, diastole, ventriculos
+scene: Series médicas
+? En una serie, los ventrículos de un paciente se contraen con poca fuerza. ¿Qué dice la doctora?
++ Sale menos sangre hacia los pulmones y el cuerpo
+- ventriculos | No importa: las aurículas envían la sangre al cuerpo
+- diastole | El corazón se llena mejor al contraerse
+- self | Sale más sangre hacia los pulmones y el cuerpo
+! En la sístole los ventrículos empujan la sangre fuera. Con poca fuerza sale menos.
+
+id: sistole-h2 | hard | analyze | S01-p9, S01-p23
+kts: sistole, valvulas-de-salida, valvula-mitral
+scene: neutral
+? El ventrículo izquierdo se contrae y la sangre sale. ¿Cómo están sus dos válvulas?
++ La aórtica abierta, la mitral cerrada
+- self | La aórtica cerrada, la mitral abierta
+- valvula-mitral | Las dos abiertas
+- valvulas-de-salida | La pulmonar abierta, la mitral cerrada
+! La sangre sale por la aórtica. La mitral se cierra para que no vuelva a la aurícula.
+
+id: sistole-h3 | hard | evaluate | S01-p21, S01-p22
+kts: sistole, diastole, auriculas
+scene: neutral
+exam: yes
+? Un compañero dice: «En la sístole se contrae todo el corazón al mismo tiempo». ¿Qué corriges?
++ Primero las aurículas, después los ventrículos
+- auriculas | Primero los ventrículos, después las aurículas
+- diastole | En la sístole el corazón se relaja
+- self | Nada: la frase es correcta
+! La sístole tiene un orden: aurículas, y después ventrículos.
+
+# diastole
+
+id: diastole-e1 | easy | understand | S01-p22
+scene: música
+? Después del golpe viene la pausa: el corazón se relaja. ¿Qué pasa con las cavidades?
++ Se llenan de sangre
+- sistole | Empujan la sangre fuera
+- self | Se quedan vacías
+- self | Se hacen más pequeñas
+! En la diástole el músculo se relaja, y las cavidades se llenan.
+
+id: diastole-e2 | easy | remember | S01-p22
+type: word
+scene: Series médicas
+? En una serie, la doctora dice: «Ahora el corazón se relaja». ¿Cómo se llama este momento?
+= diástole
+= la diástole
+! Sístole: contraer. Diástole: relajar.
+
+id: diastole-m1 | medium | apply | S01-p22
+scene: neutral
+? Las cavidades del corazón se están llenando. ¿Qué hace el músculo en ese momento?
++ Se relaja
+- sistole | Se contrae
+- latido | Se contrae y se relaja a la vez
+- self | Empuja la sangre hacia arriba
+! Llenarse y relajarse van juntos: es la diástole.
+
+id: diastole-m2 | medium | analyze | S01-p21, S01-p22, S01-p23
+type: pairs
+scene: neutral
+? Une cada palabra con lo que pasa.
+= sístole :: el músculo se contrae
+= diástole :: el músculo se relaja
+= latido :: las dos cosas, una vez
+! Un latido es una sístole y una diástole.
+
+id: diastole-m3 | medium | analyze | S01-p22
+scene: correr
+? Un corredor sabe que la pausa es importante. ¿Por qué necesita el corazón la diástole?
++ Para tener sangre nueva que empujar
+- sistole | Para enviar la sangre al cuerpo
+- pulso | Para que se note el pulso
+- self | Para no trabajar: en ella no pasa nada
+! En la diástole las cavidades se llenan. Sin ella no hay sangre para la próxima sístole.
+
+id: diastole-m4 | medium | analyze | S01-p22
+scene: neutral
+exam: yes
+? ¿Qué frase describe la diástole?
++ El corazón se relaja y se llena
+- sistole | El corazón se contrae y empuja
+- self | El corazón se relaja y se vacía
+- self | El corazón se contrae y se llena
+! Relajar y llenar: diástole. Contraer y empujar: sístole.
+
+id: diastole-h1 | hard | analyze | S01-p1, S01-p22
+kts: diastole, sistole, corazon
+scene: enfermería
+? Con tu puño explicas el corazón a un paciente: abres la mano y la cierras. ¿Qué muestra la mano que
+  se abre?
++ La diástole: el corazón se llena
+- sistole | La sístole: el corazón se llena
+- self | La diástole: el corazón empuja la sangre
+- corazon | El tamaño: el corazón es como dos manos
+! Abrir es relajar: entra la sangre. Cerrar es contraer: la sangre sale.
+
+id: diastole-h2 | hard | analyze | S01-p6, S01-p22
+kts: diastole, valvulas-de-salida, valvula-mitral
+scene: neutral
+? El ventrículo izquierdo se llena en la diástole. ¿Qué válvula tiene que estar abierta?
++ La mitral, a su entrada
+- valvulas-de-salida | La aórtica, a su entrada
+- self | Ninguna: en la diástole todo está cerrado
+- valvula-mitral | La tricúspide, a su entrada
+! La sangre llega de la aurícula izquierda por la mitral. La aórtica evita que vuelva la de la aorta.
+
+id: diastole-h3 | hard | evaluate | S01-p21, S01-p22, S01-p23
+kts: diastole, sistole, latido
+scene: neutral
+exam: yes
+? Imagina un corazón que se contrae dos veces sin relajarse entre las dos. ¿Qué problema hay?
++ En la segunda vez casi no tiene sangre nueva
+- sistole | En la segunda vez se llena demasiado
+- latido | Ninguno: así es un latido normal
+- self | En la segunda vez empuja el doble de sangre
+! El corazón se llena cuando se relaja. Sin diástole no hay sangre para empujar.
+
+# latido
+
+id: latido-e1 | easy | understand | S01-p23
+scene: Series médicas
+? La doctora escucha un «lub-dub». ¿Cuántos latidos son?
++ Uno
+- self | Dos
+- self | Cuatro
+- frecuencia | Sesenta
+! Dos sonidos, un latido.
+
+id: latido-e2 | easy | remember | S01-p23
+scene: música
+? El corazón tiene su ritmo: «lub-dub». ¿Qué produce estos sonidos?
++ Las válvulas que se cierran
+- self | Las válvulas que se abren
+- tabique | La sangre contra el tabique
+- intercambio | El aire de los pulmones
+! Cada sonido es un cierre de válvulas.
+
+id: latido-m1 | medium | apply | S01-p23
+scene: neutral
+? Oyes el primer sonido, «lub». ¿Qué válvulas se cierran?
++ La tricúspide y la mitral
+- self | La aórtica y la pulmonar
+- valvulas | Las cuatro a la vez
+- self | La mitral y la aórtica
+! «Lub»: tricúspide y mitral. «Dub»: aórtica y pulmonar.
+
+id: latido-m2 | medium | analyze | S01-p23
+type: two
+scene: neutral
+? Oyes «dub». ¿Qué dos válvulas se cierran?
++ La aórtica
++ La pulmonar
+- self | La tricúspide
+- self | La mitral
+- tabique | El tabique
+! El segundo sonido viene de las dos válvulas de salida.
+
+id: latido-m3 | medium | apply | S01-p23, S01-p25
+type: number
+scene: enfermería
+? Escuchas el corazón de un paciente: 70 veces «lub-dub» en un minuto. ¿Cuántos latidos son?
+= 70
+! Cada «lub-dub» es un latido. No se cuentan los dos sonidos.
+
+id: latido-m4 | medium | analyze | S01-p23
+scene: neutral
+exam: yes
+? ¿Qué forma un latido completo?
++ Una sístole y una diástole
+- sistole | Dos sístoles
+- diastole | Una diástole
+- self | Solo el sonido «lub»
+! El corazón se contrae y se relaja una vez.
+
+id: latido-h1 | hard | evaluate | S01-p9, S01-p23
+kts: latido, valvulas-de-salida, valvula-mitral
+scene: Series médicas
+? En una serie, la doctora oye bien el «lub», pero el «dub» suena raro. ¿Qué válvulas mira primero?
++ Las dos de salida: aórtica y pulmonar
+- self | Las dos de entrada: tricúspide y mitral
+- valvulas-de-salida | Las dos de salida: tricúspide y pulmonar
+- valvula-mitral | Las dos de salida: mitral y aórtica
+! El «dub» es el cierre de la aórtica y la pulmonar.
+
+id: latido-h2 | hard | analyze | S01-p21, S01-p22, S01-p23
+kts: latido, sistole, diastole
+scene: neutral
+? Un corazón late 60 veces en un minuto. ¿Cuántas sístoles y diástoles hay?
++ 60 sístoles y 60 diástoles
+- self | 30 sístoles y 30 diástoles
+- sistole | 120 sístoles y 60 diástoles
+- diastole | 60 sístoles y ninguna diástole
+! Cada latido tiene una sístole y una diástole.
+
+id: latido-h3 | hard | analyze | S01-p6, S01-p23
+kts: latido, valvulas, ventriculos
+scene: neutral
+exam: yes
+? Después del «lub», los ventrículos empujan la sangre. ¿Por qué no vuelve a las aurículas?
++ La tricúspide y la mitral ya están cerradas
+- self | La aórtica y la pulmonar ya están cerradas
+- valvulas | Las cuatro válvulas están abiertas
+- ventriculos | Los ventrículos solo reciben sangre
+! «Lub» es el cierre de las dos válvulas entre aurícula y ventrículo.
+
+# pulso
+
+id: pulso-e1 | easy | understand | S01-p24
+scene: enfermería
+? ¿Con qué dedos mides el pulso de un paciente?
++ Con el índice y el medio
+- self | Con el pulgar
+- self | Con el pulgar y el índice
+- self | Con los cinco dedos
+! Nunca con el pulgar: tiene su propio pulso.
+
+id: pulso-e2 | easy | remember | S01-p24
+scene: fútbol
+? Un jugador quiere medir su pulso. ¿Dónde lo hace?
++ En la muñeca o en el cuello
+- self | En el codo o en la rodilla
+- corazon | Solo en el centro del pecho
+- self | En la punta de los dedos
+! El pulso se mide en la muñeca o en el cuello.
+
+id: pulso-m1 | medium | analyze | S01-p24
+scene: neutral
+? El corazón está en el pecho. ¿Por qué notas el pulso en la muñeca?
++ Cada latido empuja la sangre en las arterias
+- venas-cavas | Cada latido trae la sangre por las cavas
+- self | La muñeca se contrae sola
+- diastole | El corazón se relaja en la muñeca
+! El empuje del latido se nota en las arterias.
+
+id: pulso-m2 | medium | analyze | S03-p3, S01-p24
+scene: Series médicas
+? En una serie, un médico mide el pulso con el pulgar. ¿Cuál es el problema?
++ Puede sentir su propio pulso
+- self | El pulgar no siente nada
+- self | El pulgar para la sangre
+- frecuencia | El resultado es siempre 60
+! El pulgar tiene su propio pulso, y te puedes confundir.
+
+id: pulso-m3 | medium | analyze | S01-p24, S03-p3
+type: two
+scene: neutral
+? ¿Quiénes miden bien el pulso?
++ Quien usa índice y medio en la muñeca
++ Quien usa índice y medio en el cuello
+- self | Quien usa el pulgar en la muñeca
+- self | Quien usa el pulgar en el cuello
+- frecuencia | Quien solo mira el reloj
+! El lugar puede ser la muñeca o el cuello. Los dedos son siempre el índice y el medio.
+
+id: pulso-m4 | medium | analyze | S01-p24
+scene: neutral
+exam: yes
+? Con dos dedos notas un empuje en la muñeca. ¿Qué lo produce?
++ Un latido del corazón
+- diastole | Una pausa del corazón
+- intercambio | El oxígeno que entra en la sangre
+- venas-cavas | La sangre que vuelve por las cavas
+! Cada latido empuja la sangre, y eso se nota en las arterias.
+
+id: pulso-h1 | hard | evaluate | S01-p24, S03-p3
+kts: pulso, frecuencia, latido
+scene: enfermería | 90
+? Dos personas miden al mismo paciente. Una usa el pulgar y dice 90. La otra usa índice y medio y dice
+  72. ¿Qué resultado usas?
++ 72: el pulgar tiene su propio pulso
+- self | 90: el pulgar siente mejor
+- frecuencia | Ninguno: en reposo son siempre 60
+- latido | 162: se suman los dos sonidos
+! Con el pulgar puedes contar también tu propio pulso.
+
+id: pulso-h2 | hard | analyze | S01-p14, S01-p24
+kts: pulso, aorta, sistole
+scene: neutral
+? ¿Qué explica el pulso en la muñeca?
++ El ventrículo izquierdo se contrae y empuja la sangre por la aorta
+- sistole | El ventrículo izquierdo se relaja y empuja la sangre por la aorta
+- aorta | El ventrículo derecho se contrae y empuja la sangre por la aorta
+- self | Las venas de la muñeca empujan la sangre hacia el corazón
+! La aorta reparte la sangre por el cuerpo. El empuje se nota en las arterias.
+
+id: pulso-h3 | hard | evaluate | S03-p1, S03-p3
+kts: pulso, frecuencia
+scene: neutral
+exam: yes
+? Un amigo acaba de correr. Quieres saber su pulso en reposo. ¿Qué haces?
++ Espero, y después mido con índice y medio
+- frecuencia | Mido ahora: el número no cambia
+- self | Espero, y después mido con el pulgar
+- frecuencia | Mido ahora, y multiplico por 2 sin contar
+! Justo después de correr no es el pulso en reposo. Y el pulgar te puede confundir.
+
+# frecuencia
+
+id: frecuencia-e1 | easy | understand | S03-p2
+scene: enfermería
+? Cuentas los latidos de una paciente durante 30 segundos. ¿Qué haces después?
++ Multiplico por 2
+- self | Divido entre 2
+- self | Multiplico por 30
+- self | Nada: ya es el resultado
+! Un minuto tiene 60 segundos, y contaste solo 30.
+
+id: frecuencia-e2 | easy | remember | S01-p25
+scene: correr
+? Tu reloj de correr muestra la frecuencia cardíaca. ¿Qué número es?
++ Los latidos por minuto
+- self | Los latidos por hora
+- self | Los pasos por minuto
+- latido | Los sonidos de cada latido
+! La frecuencia cardíaca es el número de latidos por minuto.
+
+id: frecuencia-m1 | medium | apply | S03-p2
+type: number
+scene: neutral
+? Cuentas 40 latidos en 30 segundos. ¿Cuántos son por minuto?
+= 80
+! 40 × 2 = 80 latidos por minuto.
+calc: 40 * 2 = 80
+
+id: frecuencia-m2 | medium | analyze | S01-p25
+scene: enfermería | 120
+? Un adulto en reposo tiene 120 latidos por minuto. ¿Qué dices?
++ Está por encima de 60 a 100
+- self | Está entre 60 y 100
+- self | Está por debajo de 60 a 100
+- pulso | En reposo no se puede medir
+! Un adulto en reposo tiene entre 60 y 100 latidos por minuto.
+
+id: frecuencia-m3 | medium | analyze | S03-p1, S03-p2
+type: order
+scene: neutral
+? Ordena los pasos para medir la frecuencia.
+1 La persona descansa sentada
+2 Pones el índice y el medio en la muñeca
+3 Cuentas los latidos durante 30 segundos
+4 Multiplicas por 2
+! Primero el reposo, después contar, al final calcular.
+
+id: frecuencia-m4 | medium | apply | S01-p25, S03-p2
+scene: neutral
+exam: yes
+? Un adulto en reposo tiene 36 latidos en 30 segundos. ¿Cuál es su frecuencia, y cómo es?
++ 72: está entre 60 y 100
+- self | 36: está por debajo de 60
+- self | 108: está por encima de 100
+- latido | 144: cada latido tiene dos sonidos
+! 36 × 2 = 72 latidos por minuto.
+calc: 36 * 2 = 72
+
+id: frecuencia-h1 | hard | evaluate | S01-p25, S03-p3
+kts: frecuencia, pulso, latido
+scene: correr
+? Lucía corre, para y mide su pulso: 140. Dice: «En reposo tengo 140». ¿Qué falla?
++ Midió justo después de correr
+- self | Nada: 140 es normal en reposo
+- pulso | Midió en la muñeca y no en el pecho
+- latido | Tiene que contar los dos sonidos: 280
+! En reposo Lucía tiene 70. El pulso en reposo se mide sentada o acostada, después de descansar.
+
+id: frecuencia-h2 | hard | analyze | S01-p25, S03-p2
+kts: frecuencia, latido
+scene: neutral
+? Cuentas solo 15 segundos y oyes 20 veces «lub-dub». ¿Cuál es la frecuencia por minuto?
++ 80
+- self | 40
+- latido | 160
+- self | 20
+! En un minuto hay cuatro veces 15 segundos: 4 × 20 = 80.
+calc: 60 / 15 * 20 = 80
+
+id: frecuencia-h3 | hard | evaluate | S01-p25, S03-p2
+kts: frecuencia, pulso
+scene: neutral
+exam: yes
+? Tres adultos en reposo, contados durante 30 segundos: A 25, B 45, C 55. ¿Quién está entre 60 y 100 por
+  minuto?
++ Solo B
+- self | A y B
+- self | Ninguno: todos están por debajo de 60
+- pulso | No se sabe: falta medir en el cuello
+! Por minuto: A 50, B 90, C 110.
+calc: 45 * 2 = 90

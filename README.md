@@ -1,0 +1,81 @@
+# From Zero to Hero
+
+**Turn your own files into a course, and see what you have really mastered.**
+
+A skill for [Claude Code](https://code.claude.com). Give it your slides, a PDF, notes or photos of a whiteboard, on any
+subject. It makes classes with diagrams, questions, exams and a dashboard that opens in your browser.
+
+![The dashboard: every block is a concept, and it grows with every right day](docs/dashboard.png)
+
+## Install
+
+In Claude Code:
+
+```
+/plugin marketplace add Vitalrenan/from-zero-to-hero
+/plugin install from-zero-to-hero@from-zero-to-hero
+```
+
+Then open a folder with your study files and write, for example:
+
+> Help me study these files
+
+or *"Ayúdame a estudiar para el examen"*, or *"Me ajude a estudar para a prova"*.
+
+## What you get
+
+1. **Two short forms.** What do you study, what for, and how much time do you have each day?
+2. **A syllabus.** You say yes, or what to change, before anything else is written.
+3. **Classes.** One idea on each page: a picture and few words. Some examples come from your job, your hobbies or your city.
+4. **Questions and exams.** They get harder as you get better. After an exam you see what to read again.
+5. **A review every day.** 10, 20 or 30 minutes, with what you are about to forget.
+
+A concept counts as mastered only after you were right on several different days.
+
+| A class | An exam result |
+|---|---|
+| ![A class page with a bar chart](docs/class.png) | ![The result of an exam, with the next steps](docs/exam.png) |
+
+After a module is ready, you study without Claude: open `Start studying` in the folder of your course. This needs no internet.
+
+## What you need
+
+- Claude Code on your computer. The skill opens a course in your browser, so it is not made for the chat on claude.ai
+- [Python](https://www.python.org/downloads/) 3.10 or newer
+- The Python packages `pypdfium2`, `Pillow` and `openpyxl`, if your files need them. Claude asks before it installs anything
+- Only for pictures from PowerPoint and for old Office files: Microsoft Office or LibreOffice (free)
+
+A course uses the language of your files: English, Spanish or Brazilian Portuguese.
+
+## Good to know
+
+- **Your files.** Claude reads them to write the course, so their content goes to Claude like everything else you show it.
+  The skill sends nothing to any other place. The course, your answers and your progress stay in your folder.
+- **Usage.** Writing a course is a lot of work for Claude and uses a good part of your plan. It is written module by module,
+  so you can start with the first one and stop at any time. Studying uses nothing.
+- **Mistakes.** Every page and question names the page of your file it comes from. Something looks wrong? Mark it in the
+  course, then ask Claude to correct it.
+- **Tested on Windows only.** Mac, Linux and LibreOffice should work, but nobody has tried them yet. Please open an issue
+  and say how it went.
+- **Files of others.** Slides and books often have a copyright. Do not share a course made from them.
+
+## Update and remove
+
+```
+/plugin marketplace update from-zero-to-hero
+/plugin uninstall from-zero-to-hero@from-zero-to-hero
+```
+
+Your courses and your progress are in your own folders. They stay in both cases.
+
+## For developers
+
+- `plugin/` is what gets installed. `python tests/run.py` runs all tests
+- [dev/README.md](dev/README.md) explains the tools, [CHANGES.md](CHANGES.md) what is new, [dev/design.md](dev/design.md) the look
+- New version: change the number in `plugin/.claude-plugin/plugin.json` and in `VERSION` in `mastery.py`
+
+## Licence and thanks
+
+[MIT](LICENSE). The font [Recursive](https://github.com/arrowtype/recursive) has the SIL Open Font License, the
+[Tabler icons](https://github.com/tabler/tabler-icons) the MIT licence. The look learned from the site
+[Designed to Scale](https://designed-to-scale.vercel.app).

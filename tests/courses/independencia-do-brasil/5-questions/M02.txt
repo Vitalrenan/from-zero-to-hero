@@ -1,0 +1,536 @@
+# revolucao-do-porto
+
+id: revolucao-do-porto-e1 | easy | understand | S01-p15
+scene: cantar
+? O Porto puxa o refrão em 1820. O que o povo pede?
++ Uma Constituição
+- revolucao-pernambucana | Uma república no Recife
+- dia-do-fico | Que D. Pedro fique no Brasil
+- abertura-dos-portos | Que os portos abram
+! O movimento pediu uma Constituição e o fim do absolutismo.
+
+id: revolucao-do-porto-e2 | easy | remember | S01-p15
+scene: ler
+? Um livro conta a Revolução do Porto. Em que país ela aconteceu?
++ Em Portugal
+- revolucao-pernambucana | No Brasil
+- bloqueio-continental | Na França
+- papel-da-inglaterra | Na Inglaterra
+! O Porto é uma cidade de Portugal. O movimento é de 24 de agosto de 1820.
+
+id: revolucao-do-porto-m1 | medium | analyze | S01-p15
+type: two
+scene: neutral
+? O que o movimento do Porto pediu em 1820?
++ Uma Constituição
++ O fim do absolutismo
+- sete-de-setembro | A Independência do Brasil
+- revolucao-pernambucana | O fim dos impostos em Pernambuco
+- self | O fim das Cortes de Lisboa
+! Constituição e fim do absolutismo. As Cortes exigiram também a volta do rei.
+
+id: revolucao-do-porto-m2 | medium | analyze | S01-p15
+scene: neutral
+? As Cortes de Lisboa não são a corte de D. João. O que elas são?
++ Uma assembleia de deputados
+- rio-sede | O rei com a sua gente
+- self | O exército do Porto
+- constituicao | O poder do imperador
+! As Cortes de Lisboa são deputados. A corte, com o rei, estava no Rio.
+
+id: revolucao-do-porto-m3 | medium | analyze | S01-p13, S01-p15
+type: pairs
+scene: dar aulas de História
+? Seus alunos confundem duas revoluções. Ligue cada detalhe.
+= 1817 :: Revolução Pernambucana
+= 1820 :: Revolução do Porto
+= 1815 :: Reino Unido
+! Pernambucana: no Recife, em 1817. Porto: em Portugal, em 1820.
+
+id: revolucao-do-porto-m4 | medium | analyze | S01-p15
+scene: neutral
+exam: yes
+? O que as Cortes de Lisboa exigiram de D. João VI depois de 1820?
++ Que voltasse para Portugal
+- dia-do-fico | Que ficasse no Brasil
+- imperador | Que se tornasse imperador
+- abertura-dos-portos | Que abrisse os portos
+! As Cortes, uma assembleia de deputados, exigiram a volta do rei.
+
+id: revolucao-do-porto-h1 | hard | analyze | S01-p13, S01-p15
+kts: revolucao-do-porto, revolucao-pernambucana
+scene: dar aulas de História
+? Um aluno escreve: "Em 1820, o Recife pediu uma Constituição e a volta do rei". O que você corrige?
++ Foi o Porto. O Recife criou uma república em 1817
+- revolucao-pernambucana | Foi o Porto. O Recife pediu a volta do rei em 1817
+- self | Foi o Recife, mas em 1817
+- self | Nada: a frase está certa
+! O aluno misturou duas revoluções. A de 1820 foi em Portugal.
+
+id: revolucao-do-porto-h2 | hard | evaluate | S01-p6, S01-p15
+kts: revolucao-do-porto, rio-sede, d-joao
+scene: neutral
+? Por que Portugal, em 1820, sentia falta do rei?
++ Ele governava do Rio desde 1808
+- d-joao | Ele tinha morrido em 1816
+- rio-sede | Ele governava de Salvador desde 1808
+- self | Ele estava preso no Porto
+! A sede do governo estava no Rio. As Cortes exigiram a volta de D. João VI.
+
+id: revolucao-do-porto-h3 | hard | analyze | S01-p13, S01-p15
+kts: revolucao-do-porto, revolucao-pernambucana
+scene: neutral
+exam: yes
+? Compare a Revolução Pernambucana e a do Porto. O que está certo?
++ Recife: contra impostos. Porto: por uma Constituição
+- self | Recife: por uma Constituição. Porto: contra impostos
+- revolucao-pernambucana | Recife: contra a volta do rei. Porto: por uma Constituição
+- self | As duas aconteceram no Brasil
+! Recife em 1817, uma república. Porto em 1820, uma Constituição e o fim do absolutismo.
+
+# volta-do-rei
+
+id: volta-do-rei-e1 | easy | understand | S01-p16
+scene: música
+? O rei se despede do palco do Rio em 1821. Para onde ele vai?
++ Para Lisboa
+- chegada-1808 | Para Salvador
+- papel-da-inglaterra | Para a Inglaterra
+- sete-de-setembro | Para São Paulo
+! D. João VI partiu para Lisboa em 26 de abril de 1821.
+
+id: volta-do-rei-e2 | easy | remember | S01-p16
+type: number
+scene: Novelas
+? Uma novela longa: quantos anos D. João passou no Brasil?
+= 13
+! De 1808 a 1821: treze anos.
+calc: 1821 - 1808 = 13
+
+id: volta-do-rei-m1 | medium | analyze | S01-p15, S01-p16
+scene: neutral
+? Por que D. João VI partiu para Lisboa?
++ As Cortes exigiram a sua volta
+- bloqueio-continental | As tropas francesas iam para o Rio
+- sete-de-setembro | O Brasil já era independente
+- d-pedro | D. Pedro mandou o pai embora
+! Depois da Revolução do Porto, as Cortes de Lisboa exigiram a volta do rei.
+
+id: volta-do-rei-m2 | medium | analyze | S01-p12, S01-p16
+scene: neutral
+? Com que título D. João chegou em 1808, e com que título partiu em 1821?
++ Chegou regente, partiu rei
+- self | Chegou rei, partiu regente
+- d-joao | Chegou rei, partiu rei
+- imperador | Chegou regente, partiu imperador
+! Ele se tornou rei em 1816, com a morte da mãe.
+
+id: volta-do-rei-m3 | medium | analyze | S01-p15, S01-p16
+type: order
+scene: Novelas
+? Coloque as cenas em ordem.
+1 O Porto pede uma Constituição
+2 As Cortes exigem a volta do rei
+3 D. João VI parte para Lisboa
+4 D. Pedro fica no Rio como regente
+! Agosto de 1820, e depois abril de 1821.
+
+id: volta-do-rei-m4 | medium | analyze | S01-p16, S01-p17
+scene: neutral
+exam: yes
+? É maio de 1821. Onde estão o pai e o filho?
++ D. João VI partiu, e D. Pedro está no Rio
+- self | D. João VI está no Rio, e D. Pedro partiu
+- d-pedro | Os dois partiram para Lisboa
+- self | Os dois estão no Rio
+! O rei partiu em 26 de abril de 1821. O filho ficou como príncipe regente.
+
+id: volta-do-rei-h1 | hard | evaluate | S01-p14, S01-p16
+kts: volta-do-rei, quase-um-pais, revolucao-do-porto
+scene: dar aulas de História
+? Uma aluna pergunta: "O rei foi embora. Por que o Brasil não voltou simplesmente a ser como antes de
+  1808?"
++ Muita coisa aqui já funcionava como em um país
+- revolucao-do-porto | As Cortes não queriam mandar no Brasil
+- self | O rei fechou os portos antes de partir
+- quase-um-pais | O Brasil já era independente desde 1815
+! Governo no Rio, portos abertos, banco, imprensa, título de reino. Voltar atrás causou reação.
+
+id: volta-do-rei-h2 | hard | analyze | S01-p15, S01-p16
+kts: volta-do-rei, revolucao-do-porto, d-joao
+scene: neutral
+? Entre a Revolução do Porto e a partida do rei, quanto tempo passou, e por que ele foi?
++ Oito meses, porque as Cortes exigiram
+- self | Treze anos, porque as Cortes exigiram
+- revolucao-do-porto | Oito meses, porque os rebeldes do Recife exigiram
+- d-joao | Oito meses, para ser aclamado rei em Lisboa
+! De agosto de 1820 a abril de 1821. A aclamação já tinha sido no Rio, em 1818.
+
+id: volta-do-rei-h3 | hard | analyze | S01-p2, S01-p16
+kts: volta-do-rei, decisao-de-partir, revolucao-do-porto
+scene: neutral
+exam: yes
+? D. João cruzou o mar duas vezes. O que o fez viajar em cada vez?
++ 1807: as tropas francesas. 1821: as Cortes
+- self | 1807: as Cortes. 1821: as tropas francesas
+- decisao-de-partir | 1807: as tropas inglesas. 1821: as Cortes
+- revolucao-do-porto | 1807: as tropas francesas. 1821: a revolta do Recife
+! Na ida, a ameaça de Napoleão. Na volta, a exigência das Cortes de Lisboa.
+
+# d-pedro
+
+id: d-pedro-e1 | easy | understand | S01-p17
+scene: Novelas
+? O pai deixa a casa com o filho. Com que título D. Pedro fica no Rio em 1821?
++ Príncipe regente
+- d-joao | Rei
+- imperador | Imperador
+- self | Deputado das Cortes
+! D. Pedro, filho do rei, ficou como príncipe regente.
+
+id: d-pedro-e2 | easy | remember | S01-p17
+type: number
+scene: música
+? Você escreve um samba sobre o jovem regente. Quantos anos D. Pedro tinha quando o pai partiu?
+= 22
+! Ele nasceu em 12 de outubro de 1798. Em abril de 1821 tinha 22 anos.
+
+id: d-pedro-m1 | medium | analyze | S01-p12, S01-p17
+scene: neutral
+? Em 1808 e em 1821 há um príncipe regente. É a mesma pessoa?
++ Não: primeiro D. João, depois D. Pedro
+- self | Sim: D. Pedro nos dois anos
+- d-joao | Sim: D. João nos dois anos
+- self | Não: primeiro D. Pedro, depois D. João
+! Mesmo título, outra pessoa. D. Pedro é o filho.
+
+id: d-pedro-m2 | medium | apply | S01-p17
+type: number
+scene: neutral
+? D. Pedro nasceu em outubro de 1798. Quantos anos ele fez em outubro de 1821?
+= 23
+! 1821 − 1798 = 23. Em abril, quando o pai partiu, ele ainda tinha 22.
+calc: 1821 - 1798 = 23
+
+id: d-pedro-m3 | medium | analyze | S01-p16, S01-p17
+type: two
+scene: neutral
+? Quais frases sobre D. Pedro em 1821 são certas?
++ Ele fica no Rio
++ Ele é filho de D. João VI
+- d-joao | Ele é o rei
+- volta-do-rei | Ele parte para Lisboa
+- imperador | Ele é aclamado imperador
+! O rei partiu, e o filho ficou no Rio como regente.
+
+id: d-pedro-m4 | medium | analyze | S01-p17
+scene: neutral
+exam: yes
+? Quem governa no Rio no fim de 1821?
++ D. Pedro, príncipe regente
+- d-joao | D. João VI, rei
+- imperador | D. Pedro I, imperador
+- cortes-de-lisboa | As Cortes de Lisboa, no Rio
+! D. João VI partiu em abril. D. Pedro só virou imperador em 1822.
+
+id: d-pedro-h1 | hard | evaluate | S01-p12, S01-p17
+kts: d-pedro, d-joao, volta-do-rei
+scene: dar aulas de História
+? Numa prova está escrito: "O príncipe regente trouxe a corte ao Brasil". Um aluno pensa em D. Pedro.
+  O que você explica?
++ Em 1807 o regente era D. João, o pai
+- d-joao | Em 1807 D. João já era rei
+- self | Está certo: D. Pedro trouxe a corte
+- volta-do-rei | A corte veio só em 1821
+! Dois regentes com o mesmo título: D. João até 1816, D. Pedro a partir de 1821.
+
+id: d-pedro-h2 | hard | analyze | S01-p16, S01-p17
+kts: d-pedro, volta-do-rei, rio-sede
+scene: neutral
+? O rei partiu, mas deixou o filho no Rio. O que isso garantiu ao Brasil?
++ Um governo no Rio, com um regente
+- volta-do-rei | A volta do rei no ano seguinte
+- self | Um novo rei, coroado em 1821
+- rio-sede | A mudança da sede para Salvador
+! D. Pedro ficou no Rio de Janeiro como príncipe regente.
+
+id: d-pedro-h3 | hard | analyze | S01-p12, S01-p17
+kts: d-pedro, d-joao
+scene: neutral
+exam: yes
+? D. João e D. Pedro foram regentes. Por que cada um?
++ D. João: a mãe era rainha. D. Pedro: o pai partiu
+- self | D. João: o pai partiu. D. Pedro: a mãe era rainha
+- d-joao | D. João: o rei tinha morrido. D. Pedro: o pai partiu
+- self | D. João: a mãe era rainha. D. Pedro: o pai morreu
+! D. João governava no lugar de D. Maria I. D. Pedro ficou quando o pai foi para Lisboa.
+
+# cortes-de-lisboa
+
+id: cortes-de-lisboa-e1 | easy | understand | S01-p18
+scene: futebol
+? Lisboa quer tirar o Brasil da primeira divisão. O que as Cortes querem reduzir?
++ A autonomia do Brasil
+- papel-da-inglaterra | O imposto dos ingleses
+- self | O número de deputados
+- custo-da-corte | As festas da corte
+! As Cortes queriam reduzir a autonomia do Brasil e mandaram D. Pedro voltar.
+
+id: cortes-de-lisboa-e2 | easy | remember | S01-p18
+scene: Novelas
+? Chega uma carta de Lisboa para D. Pedro. Qual é a ordem?
++ Voltar para Portugal
+- dia-do-fico | Ficar no Brasil
+- sete-de-setembro | Proclamar a Independência
+- imperador | Preparar a coroação
+! As Cortes de Lisboa mandaram D. Pedro voltar para Portugal.
+
+id: cortes-de-lisboa-m1 | medium | analyze | S01-p14, S01-p18
+scene: neutral
+? Por que as ordens de Lisboa causaram reação no Brasil?
++ O Brasil ia perder autonomia
+- self | O Brasil ia ganhar autonomia
+- fim-da-proibicao | As fábricas iam ser permitidas
+- volta-do-rei | O rei ia voltar ao Rio
+! O Brasil já funcionava quase como um país, e não queria obedecer de novo.
+
+id: cortes-de-lisboa-m2 | medium | analyze | S01-p18
+type: two
+scene: neutral
+? O que as Cortes de Lisboa queriam em 1821 e 1822?
++ D. Pedro em Portugal
++ Menos autonomia para o Brasil
+- dia-do-fico | D. Pedro no Rio
+- reino-unido | O título de reino para o Brasil
+- sete-de-setembro | A separação do Brasil
+! Com D. Pedro em Portugal, o Brasil ficaria sem o seu regente.
+
+id: cortes-de-lisboa-m3 | medium | analyze | S01-p15, S01-p18
+type: order
+scene: ler
+? Cada capítulo traz uma exigência ou uma resposta. Coloque em ordem.
+1 As Cortes exigem a volta do rei
+2 O rei parte
+3 As Cortes mandam D. Pedro voltar
+4 D. Pedro diz que fica
+! Primeiro o pai, depois o filho. O pai foi, o filho ficou.
+
+id: cortes-de-lisboa-m4 | medium | analyze | S01-p18
+scene: neutral
+exam: yes
+? Em quem as Cortes de Lisboa mandavam que saísse do Brasil, no fim de 1821?
++ Em D. Pedro
+- volta-do-rei | Em D. João VI
+- d-joao | Em D. Maria I
+- sete-de-setembro | Em D. Leopoldina
+! D. João VI já tinha partido em abril. Agora a ordem era para o filho.
+
+id: cortes-de-lisboa-h1 | hard | evaluate | S01-p14, S01-p18
+kts: cortes-de-lisboa, quase-um-pais, d-pedro
+scene: dar aulas de História
+? A turma discute: "A ordem de Lisboa ajudou a causar a separação?" Que argumento é bom?
++ Sim: tirava do Brasil o que ele já tinha
+- quase-um-pais | Não: o Brasil não tinha nada a perder
+- d-pedro | Não: D. Pedro já morava em Lisboa
+- self | Sim: dava ao Brasil mais autonomia
+! O Brasil tinha governo no Rio e título de reino. A ordem reduzia essa autonomia.
+
+id: cortes-de-lisboa-h2 | hard | analyze | S01-p15, S01-p18
+kts: cortes-de-lisboa, revolucao-do-porto
+scene: neutral
+? As Cortes nasceram de um movimento contra o absolutismo. O que elas quiseram para o Brasil?
++ Menos autonomia
+- self | Mais autonomia
+- revolucao-do-porto | A volta do absolutismo
+- self | A Independência
+! Para Portugal, uma Constituição. Para o Brasil, menos autonomia.
+
+id: cortes-de-lisboa-h3 | hard | analyze | S01-p15, S01-p18
+kts: cortes-de-lisboa, volta-do-rei, d-pedro
+scene: neutral
+exam: yes
+? As Cortes chamaram o pai e depois o filho. O que cada um fez?
++ O pai voltou em 1821, e o filho ficou em 1822
+- self | O pai ficou em 1821, e o filho voltou em 1822
+- volta-do-rei | O pai voltou em 1808, e o filho ficou em 1822
+- d-pedro | Os dois voltaram juntos em 1821
+! D. João VI obedeceu. D. Pedro respondeu com o Dia do Fico.
+
+# dia-do-fico
+
+id: dia-do-fico-e1 | easy | understand | S01-p18
+scene: Novelas
+? Você escreve a cena do Dia do Fico para uma novela. O que D. Pedro anuncia?
++ Que fica no Brasil, contra a ordem de Lisboa
+- volta-do-rei | Que volta para Portugal
+- sete-de-setembro | Que o Brasil é independente
+- abertura-dos-portos | Que os portos estão abertos
+! Em 9 de janeiro de 1822 ele disse que ficava. A Independência veio só em setembro.
+
+id: dia-do-fico-e2 | easy | remember | S01-p18, S02
+scene: cantar
+? Você canta as datas de 1822. Em que mês foi o Fico?
++ Em janeiro
+- sete-de-setembro | Em setembro
+- imperador | Em outubro
+- volta-do-rei | Em abril
+! FICO = janeiro, GRITO = setembro.
+
+id: dia-do-fico-m1 | medium | analyze | S01-p18
+scene: neutral
+? O que D. Pedro recebeu no Rio antes de decidir ficar?
++ Um pedido com milhares de assinaturas
+- sete-de-setembro | Uma decisão do Conselho de Estado
+- reconhecimento | Dois milhões de libras
+- cortes-de-lisboa | Uma ordem das Cortes para ficar
+! O pedido era para ele ficar. A ordem de Lisboa era voltar.
+
+id: dia-do-fico-m2 | medium | analyze | S01-p18, S01-p19
+scene: neutral
+? É fevereiro de 1822. O Brasil já é independente?
++ Não: D. Pedro só disse que fica
+- sete-de-setembro | Sim: desde 9 de janeiro
+- reino-unido | Sim: desde 1815
+- self | Não: D. Pedro já foi embora
+! O Fico foi em janeiro. A Independência foi em 7 de setembro.
+
+id: dia-do-fico-m3 | medium | analyze | S01-p18, S01-p19
+type: pairs
+scene: ler
+? Num romance sobre 1822, ligue cada data à sua cena.
+= 9 de janeiro :: D. Pedro diz que fica
+= 2 de setembro :: o Conselho decide a separação
+= 7 de setembro :: D. Pedro proclama a Independência
+! Entre o Fico e a Independência passaram oito meses.
+
+id: dia-do-fico-m4 | medium | analyze | S01-p18
+scene: neutral
+exam: yes
+? O Dia do Fico foi uma resposta a quê?
++ À ordem de Lisboa para voltar
+- bloqueio-continental | Ao Bloqueio Continental
+- revolucao-pernambucana | À revolta no Recife
+- constituicao | À Constituição de 1824
+! As Cortes mandaram D. Pedro voltar. Ele anunciou que ficava.
+
+id: dia-do-fico-h1 | hard | evaluate | S01-p18, S01-p19
+kts: dia-do-fico, sete-de-setembro, cortes-de-lisboa
+scene: dar aulas de História
+? Um aluno escreve: "No Dia do Fico, D. Pedro separou o Brasil de Portugal". O que você corrige?
++ Ele desobedeceu às Cortes. A separação veio depois
+- cortes-de-lisboa | Ele obedeceu às Cortes. A separação veio depois
+- sete-de-setembro | Ele separou o Brasil, mas em São Paulo
+- self | Nada: Fico e Independência são o mesmo dia
+! 9 de janeiro: fica. 7 de setembro: proclama a Independência.
+
+id: dia-do-fico-h2 | hard | analyze | S01-p16, S01-p18
+kts: dia-do-fico, volta-do-rei, cortes-de-lisboa
+scene: neutral
+? Em 1821 e em 1822 Lisboa deu ordens parecidas. Por que o resultado foi diferente?
++ O pai obedeceu e partiu, mas o filho ficou
+- volta-do-rei | O pai ficou, mas o filho obedeceu e partiu
+- cortes-de-lisboa | A segunda ordem era para ficar no Rio
+- self | O filho partiu em janeiro e voltou em setembro
+! D. João VI voltou para Lisboa. D. Pedro disse "fico".
+
+id: dia-do-fico-h3 | hard | evaluate | S01-p18, S01-p19, S01-p20
+kts: dia-do-fico, sete-de-setembro, d-pedro
+scene: neutral
+exam: yes
+? Por que o Dia do Fico é visto como um passo para a Independência?
++ D. Pedro deixou de obedecer a Lisboa
+- d-pedro | D. Pedro se tornou rei de Portugal
+- sete-de-setembro | D. Pedro proclamou a separação em janeiro
+- self | D. Pedro prometeu voltar para Lisboa
+! Primeiro ele desobedeceu, em janeiro. Oito meses depois, separou o Brasil.
+
+# sete-de-setembro
+
+id: sete-de-setembro-e1 | easy | understand | S01-p19
+scene: Novelas
+? A grande cena do Ipiranga: o que D. Pedro proclama?
++ A Independência
+- dia-do-fico | Que fica no Brasil
+- constituicao | A Constituição
+- revolucao-pernambucana | A república
+! Em 7 de setembro de 1822, às margens do Ipiranga, em São Paulo.
+
+id: sete-de-setembro-e2 | easy | remember | S01-p19
+type: word
+scene: música
+? O hino da turma fala de um riacho em São Paulo, onde D. Pedro proclamou a Independência. Qual é o
+  nome?
+= Ipiranga
+= o Ipiranga
+= riacho Ipiranga
+= riacho do Ipiranga
+! Às margens do riacho Ipiranga, em São Paulo.
+
+id: sete-de-setembro-m1 | medium | analyze | S01-p19
+scene: neutral
+? Quem presidiu a reunião que decidiu pela separação, em 2 de setembro de 1822?
++ D. Leopoldina
+- self | D. Pedro
+- d-joao | D. João VI
+- self | D. Maria I
+! D. Leopoldina presidiu o Conselho de Estado. Dias depois, D. Pedro proclamou.
+
+id: sete-de-setembro-m2 | medium | analyze | S01-p19, S03-p2
+type: order
+scene: neutral
+? Coloque 1822 em ordem.
+1 Dia do Fico
+2 Reunião do Conselho de Estado
+3 Proclamação no Ipiranga
+4 Aclamação do imperador
+! Janeiro, 2 de setembro, 7 de setembro e 12 de outubro.
+
+id: sete-de-setembro-m3 | medium | analyze | S01-p19
+scene: Novelas
+? O roteiro diz: "D. Pedro proclama a Independência no Rio". O que está errado?
++ O lugar: foi em São Paulo
+- self | O ano: foi em 1821
+- dia-do-fico | O mês: foi em janeiro
+- d-joao | A pessoa: foi D. João VI
+! Foi às margens do riacho Ipiranga, em São Paulo.
+
+id: sete-de-setembro-m4 | medium | analyze | S01-p19
+scene: neutral
+exam: yes
+? O que aconteceu primeiro em setembro de 1822: a decisão pela separação ou a proclamação?
++ A decisão, no dia 2
+- self | A proclamação, no dia 2
+- self | As duas, no dia 7
+- dia-do-fico | A decisão, já em janeiro
+! 2 de setembro: o Conselho decide. 7 de setembro: D. Pedro proclama.
+
+id: sete-de-setembro-h1 | hard | evaluate | S01-p18, S01-p19
+kts: sete-de-setembro, dia-do-fico
+scene: dar aulas de História
+? Uma aluna diz: "D. Pedro fez tudo sozinho em 7 de setembro". Que fato mostra outra história?
++ O Conselho, com D. Leopoldina, decidiu antes
+- dia-do-fico | No Dia do Fico, o Brasil já era independente
+- self | D. João VI proclamou junto com ele
+- self | As Cortes votaram a favor em Lisboa
+! Em 2 de setembro, D. Leopoldina presidiu a reunião que decidiu pela separação.
+
+id: sete-de-setembro-h2 | hard | analyze | S01-p15, S01-p18, S01-p19
+kts: sete-de-setembro, dia-do-fico, revolucao-do-porto
+scene: neutral
+? Qual sequência explica melhor a Independência?
++ O Porto exige, D. Pedro fica, o Brasil se separa
+- revolucao-do-porto | O Recife exige, D. Pedro fica, o Brasil se separa
+- dia-do-fico | O Porto exige, D. Pedro volta, o Brasil se separa
+- self | O Brasil se separa, D. Pedro fica, o Porto exige
+! Revolução do Porto em 1820, Fico em janeiro de 1822, Independência em setembro.
+
+id: sete-de-setembro-h3 | hard | analyze | S01-p11, S01-p19
+kts: sete-de-setembro, reino-unido
+scene: neutral
+exam: yes
+? O que mudou em 1822 que não tinha mudado em 1815?
++ O Brasil se separou de Portugal
+- reino-unido | O Brasil deixou de ser colônia
+- self | O Brasil passou a ter governo no Rio
+- reino-unido | O Brasil se uniu a Portugal e Algarves
+! Em 1815 virou reino, ainda unido a Portugal. Em 1822 veio a Independência.

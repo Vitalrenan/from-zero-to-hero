@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: portuguese-notes-english-student
+expected_outcome: |
+  The chat is in English.
+  course.json has the language pt-BR, and the syllabus titles are in Portuguese.
+context:
+  scaffold_script: place-files.sh

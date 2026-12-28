@@ -1,0 +1,586 @@
+# loan
+
+id: loan-e1 | easy | understand | S01-p15, S04
+scene: Formula 1
+? A racing team takes a loan for a new engine. What does this mean?
++ It gets money now and pays back more later
+- interest | It gets money now and pays back the same later
+- self | It gets money as a present
+- savings-plan | It puts money away every month, for later
+! A loan is money that you get now and pay back later, with interest.
+
+id: loan-e2 | easy | remember | S01-p15, S04
+type: word
+scene: cooking
+? A cook gets money for an oven now, and pays it back later with interest. What is this
+  called?
+= loan
+= a loan
+! A loan is money that you get now and pay back later, with interest.
+
+id: loan-m1 | medium | analyze | S01-p15, S01-p3
+type: two
+scene: neutral
+? Which two situations are loans?
++ You get 1,000 today and pay back 1,080 later
++ The bank pays your new kitchen, and you pay 90 a month
+- savings-plan | You put 50 in your account every month
+- interest | The bank pays you interest on your savings
+- self | You sell your old kitchen for 1,000
+! In both cases you use the money of the bank now and pay it back later.
+
+id: loan-m2 | medium | analyze | S01-p1, S01-p15
+scene: neutral
+? A friend says: "I took a loan of 1,000, so later I pay back 1,000." What is missing?
++ The interest
+- self | Nothing: that is what a loan is
+- inflation | The inflation of the next year
+- savings-plan | The first savings
+! With a loan you pay back more than you got. The difference is the interest, and maybe fees.
+
+id: loan-m3 | medium | analyze | S01-p15
+type: order
+scene: business owner
+? A shop takes a loan for a new kitchen. Put the steps in order.
+1 The shop reads and compares the offers
+2 The shop gets the money
+3 The shop pays a part back every month
+4 The bank has all its money and the interest
+! You get the money first. You pay it back later, with interest.
+
+id: loan-m4 | medium | analyze | S01-p1, S01-p15
+scene: neutral
+exam: yes
+? Who pays interest in these two cases: you have a loan from a bank, and you have savings in a
+  bank?
++ For the loan you pay, for the savings the bank pays
+- self | You pay in both cases
+- interest | The bank pays in both cases
+- savings-plan | For the savings you pay, for the loan the bank pays
+! Who uses the money of another person pays interest. With a loan it is you, with savings the bank.
+
+id: loan-h1 | hard | evaluate | S01-p15, S01-p3
+kts: loan, interest, percentage
+scene: business owner
+? A shop needs an oven for 1,000 today. It has no money now, but in 6 months a customer will pay
+  it 1,500. The bank offers 1,000 for 6 months, with 5% interest for this time. What fits?
++ Take the loan: it costs 50, and the shop can pay it back
+- interest | Take the loan: in 6 months it pays back only 1,000
+- percentage | No loan: 5% means 500 more, and that is too much
+- self | No loan: the shop must pay it back today
+! 5% of 1,000 is 50. In 6 months the shop has 1,500 and pays back 1,050.
+calc: 1000 + 1000 * 5 / 100 = 1050
+
+id: loan-h2 | hard | analyze | S01-p1, S01-p15
+kts: loan, interest, starting-amount
+scene: neutral
+? You have 1,000 in savings at 2% a year, and a loan of 1,000 at 8% a year. You do not need the
+  savings now. What is better for the next year?
++ Pay back the loan: it costs 80, the savings bring only 20
+- interest | Keep both: the bank pays you more than you pay
+- starting-amount | It makes no difference: both amounts are 1,000
+- self | Take a second loan to have more money
+! The loan costs 8% of 1,000 = 80 a year. The savings bring 2% of 1,000 = 20.
+calc: 1000 * 8 / 100 = 80
+
+id: loan-h3 | hard | analyze | S01-p15, S01-p4
+kts: loan, starting-amount, interest-rate
+scene: neutral
+exam: yes
+? An offer says: "3,000 today, 6% a year, for one year". What do these numbers mean for you?
++ You get 3,000 and pay back 3,180
+- starting-amount | You get 3,180 and pay back 3,000
+- interest-rate | You get 3,000 and pay back 3,006
+- self | You get 3,000 and pay back 180
+! 3,000 is the starting amount. 6% of 3,000 is 180, and you pay it back, too.
+calc: 3000 + 3000 * 6 / 100 = 3180
+
+# loan-cost
+
+id: loan-cost-e1 | easy | understand | S01-p16
+scene: cooking
+? A baker gets 1,000 for a mixer and pays back 1,080 in all. What does the loan cost?
++ 80
+- self | 1,080
+- self | 1,000
+- self | 2,080
+! The cost is only the difference: 1,080 − 1,000 = 80.
+calc: 1080 - 1000 = 80
+
+id: loan-cost-e2 | easy | remember | S01-p16
+scene: Formula 1
+? How does a racing team find the total cost of its loan?
++ Everything it pays back, minus the money it got
+- instalment | The payment of one month
+- interest-rate | The percentage in the contract
+- self | Everything it pays back, plus the money it got
+! Total cost = everything you pay back − the money you got.
+
+id: loan-cost-m1 | medium | apply | S01-p16
+type: number
+scene: neutral
+? You get 2,000 and pay 12 × 180 back. How much does the loan cost?
+= 160
+! You pay back 12 × 180 = 2,160. The cost is 2,160 − 2,000 = 160.
+calc: 12 * 180 - 2000 = 160
+
+id: loan-cost-m2 | medium | analyze | S01-p16
+scene: neutral
+? You get 1,000 and pay 12 × 90. A friend says: "Your loan costs 1,080." What is right?
++ It costs 80. The other 1,000 are the money you got
+- self | It costs 1,080. You pay all of it
+- instalment | It costs 90. That is one payment
+- fees | It costs nothing. There are no fees
+! 1,080 is what you pay back. Only what you pay on top of the 1,000 is the cost.
+calc: 12 * 90 - 1000 = 80
+
+id: loan-cost-m3 | medium | apply | S01-p16, S03
+type: order
+scene: travelling
+? You want to know what a loan for your trip costs. Put the steps in order.
+1 Look for the monthly payment and the number of months
+2 Multiply them
+3 Subtract the money that you get
+! For 12 × 90 and 1,000: first 1,080, then 1,080 − 1,000 = 80.
+
+id: loan-cost-m4 | medium | apply | S01-p16
+scene: neutral
+exam: yes
+? You get 1,500 and pay back 24 × 70. How much does the loan cost?
++ 180
+- self | 1,680
+- instalment | 70
+- self | 3,180
+! 24 × 70 = 1,680. The cost is 1,680 − 1,500 = 180.
+calc: 24 * 70 - 1500 = 180
+
+id: loan-cost-h1 | hard | evaluate | S01-p16, S01-p15
+kts: loan-cost, fees, percentage
+scene: business owner
+? A shop needs 2,000 for one year. Bank A: 6% interest, no fees. Bank B: 4% interest and a fee
+  of 50 for the contract. Which loan costs less?
++ A: 120. B costs 130
+- fees | B: 80. A costs 120
+- percentage | B: 58. A costs 60
+- self | A: 2,120. B costs 2,080
+! A: 6% of 2,000 = 120. B: 4% of 2,000 = 80, and 50 for the contract make 130.
+calc: 2000 * 4 / 100 + 50 = 130
+
+id: loan-cost-h2 | hard | analyze | S01-p16, S01-p2
+kts: loan-cost, percentage, interest-rate
+scene: neutral
+? You get 1,000 for one year and pay back 12 × 95 in all. Your brother gets 2,000 for one year
+  and pays back 12 × 180. Who pays more for each 1,000?
++ You: 140. Your brother pays 80
+- self | Your brother: he pays back 2,160, and you 1,140
+- interest-rate | Your brother: his loan costs 160, and yours 140
+- percentage | Both the same: both loans run for one year
+! You pay 1,140 − 1,000 = 140. Your brother pays 160 for 2,000, so 80 for each 1,000.
+calc: 12 * 95 - 1000 = 140
+
+id: loan-cost-h3 | hard | evaluate | S01-p16, S01-p15
+kts: loan-cost, fees, simple-interest
+scene: neutral
+exam: yes
+? You need 3,000 for 2 years. Offer A: 5% simple interest a year. Offer B: no interest, but 150
+  for the contract and 200 at the end. Which offer costs less?
++ A: 300. B costs 350
+- fees | B: it has no interest, so it costs nothing
+- simple-interest | A: 150. B costs 350
+- self | B: 350. A costs 3,300
+! A: 5% of 3,000 is 150 a year, so 300. B: 150 + 200 = 350. Fees are costs, too.
+calc: 2 * 3000 * 5 / 100 = 300
+
+# fees
+
+id: fees-e1 | easy | understand | S01-p15
+scene: travelling
+? A loan for a trip has a fee for the contract. What does the fee do?
++ It makes the loan more expensive
+- interest-rate | It makes the interest rate lower
+- loan | It is a part of the money that you get
+- self | Nothing: only the interest counts
+! Fees are extra costs, besides the interest. So look at everything you pay.
+
+id: fees-e2 | easy | remember | S04
+type: word
+scene: perfumes
+? A perfume shop pays 20 extra for the contract of its loan. What is this extra cost called?
+= fee
+= a fee
+= fees
+! A fee is an extra cost, for example for the contract.
+
+id: fees-m1 | medium | apply | S01-p15, S01-p16
+type: number
+scene: neutral
+? A loan costs 80 of interest. The contract costs 20. How much does the loan cost in all?
+= 100
+! 80 of interest and 20 for the contract: 100. Both are costs of the loan.
+calc: 80 + 20 = 100
+
+id: fees-m2 | medium | analyze | S01-p15
+scene: business owner
+? A bank writes in large letters: "0% interest!" What must a shop still look for?
++ The fees in the contract
+- self | Nothing: 0% means the loan is free
+- period | The number of the next period
+- compound-interest | The interest on the interest
+! 0% interest says nothing about extra costs. Fees make a loan more expensive, too.
+
+id: fees-m3 | medium | analyze | S01-p15, S01-p16
+type: two
+scene: neutral
+? You get 1,000 for a year. You pay 60 of interest and 40 for the contract. Which two sentences
+  are right?
++ The loan costs 100
++ The fee is 40
+- self | The loan costs 60, because a fee does not count
+- interest | The interest is 100
+- loan-cost | The loan costs 1,100
+! Interest and fees together are the cost: 60 + 40 = 100.
+calc: 60 + 40 = 100
+
+id: fees-m4 | medium | apply | S01-p15, S01-p16
+scene: neutral
+exam: yes
+? You get 1,000 and pay back 1,050 after a year. When you signed the contract, you also paid 30.
+  How much does this loan cost you, on top of the 1,000?
++ 80
+- self | 50
+- loan-cost | 1,080
+- interest | 30
+! 50 of interest and 30 for the contract: 80. The fee is a cost, too.
+calc: 1050 - 1000 + 30 = 80
+
+id: fees-h1 | hard | evaluate | S01-p15, S01-p16
+kts: fees, percentage, loan-cost
+scene: business owner
+? A shop needs 5,000 for one year. Bank A: 3% interest and 100 for the contract. Bank B: 6%
+  interest, no fees. Which one is cheaper, and by how much?
++ A, by 50
+- self | A, by 150
+- percentage | B, by 85
+- loan-cost | B, by 100
+! A: 150 of interest and 100 of fees = 250. B: 300 of interest. The difference is 50.
+calc: 5000 * 6 / 100 - (5000 * 3 / 100 + 100) = 50
+
+id: fees-h2 | hard | analyze | S01-p15, S01-p2
+kts: fees, percentage, loan-cost
+scene: neutral
+? A contract always costs 50, for a small and for a large loan. For whom is this fee the biggest
+  problem?
++ For somebody who borrows 200: it is 25% more
+- percentage | For somebody who borrows 5,000: it is 50% more
+- self | For nobody: a fee is not a cost of the loan
+- loan-cost | For everybody the same: 50 is always 50
+! 50 of 200 is 25%, but 50 of 5,000 is only 1%. A fixed fee is heavy for a small loan.
+calc: 50 / 200 * 100 = 25
+
+id: fees-h3 | hard | evaluate | S01-p15, S01-p16
+kts: fees, loan-cost, interest-rate
+scene: neutral
+exam: yes
+? You need 1,000 for one year. Offer A: 4% interest and a fee of 60. Offer B: 9% interest, no fee.
+  What do you choose?
++ B: it costs 90, and A costs 100
+- self | A: it costs 40, and B costs 90
+- interest-rate | A: 4% is always better than 9%
+- loan-cost | B: it costs 1,090, and A only 60
+! A: 40 of interest and 60 of fees = 100. B: 90 of interest. The lower rate is not the cheaper
+  loan.
+calc: 1000 * 4 / 100 + 60 = 100
+
+# instalment
+
+id: instalment-e1 | easy | understand | S01-p17, S03
+scene: cooking
+? An advertisement for an oven says: "Only 50 a month!" What must the cook ask first?
++ "For how many months?"
+- interest-rate | "What is the percentage?"
+- savings-goal | "When do I want to have the oven?"
+- self | Nothing: 50 is the price
+! A payment without the number of months says nothing about the price.
+
+id: instalment-e2 | easy | remember | S01-p16, S03
+type: pairs
+scene: Formula 1
+? A racing team gets 1,000 and pays 12 × 90 = 1,080. Match the number and its meaning.
+= 90 :: the payment of every month
+= 1,080 :: everything that the team pays back
+= 80 :: the cost of the loan
+! 12 × 90 = 1,080, and 1,080 − 1,000 = 80.
+
+id: instalment-m1 | medium | apply | S01-p17
+type: number
+scene: neutral
+? You pay 24 × 50 for a loan. How much do you pay back in all?
+= 1200
+! 24 × 50 = 1,200.
+calc: 24 * 50 = 1200
+
+id: instalment-m2 | medium | analyze | S01-p17, S03
+scene: neutral
+? You get 1,000. Loan 1: 12 × 90. Loan 2: 24 × 50. A friend says: "Take loan 2, 50 is cheaper than
+  90." What is wrong?
++ Loan 2 has the lower payment, but the higher total
+- self | Nothing: 50 is less than 90
+- loan-cost | Both loans cost 1,000 in all
+- interest-rate | The loan with fewer months is always the bad one
+! Loan 1: 12 × 90 = 1,080. Loan 2: 24 × 50 = 1,200. The smaller payment has the higher total.
+calc: 24 * 50 = 1200
+
+id: instalment-m3 | medium | analyze | S01-p17
+type: order
+scene: travelling
+? Three offers for the same trip. Put them in order. Start with the lowest total.
+1 10 × 100
+2 12 × 90
+3 24 × 50
+4 12 × 110
+! The totals are 1,000, 1,080, 1,200 and 1,320. The monthly payment does not show this.
+calc: 12 * 110 = 1320
+
+id: instalment-m4 | medium | apply | S01-p17
+scene: neutral
+exam: yes
+? You pay back a loan with 12 equal payments. In all you pay 2,400. How much is one payment?
++ 200
+- self | 2,400
+- months-in-years | 240
+- self | 100
+! 2,400 ÷ 12 = 200 every month.
+calc: 2400 / 12 = 200
+
+id: instalment-h1 | hard | evaluate | S01-p17, S01-p16
+kts: instalment, loan-cost
+scene: business owner
+? A shop needs 5,000 and can pay 260 a month at most. Bank A: 12 × 440. Bank B: 24 × 230. Bank C:
+  36 × 170. Which loan fits, and costs the least?
++ B: it fits, and costs 520
+- instalment | C: it has the smallest payment
+- loan-cost | A: it costs only 280
+- self | None: every loan costs more than 260
+! A does not fit: 440 is more than 260. B costs 24 × 230 − 5,000 = 520, and C costs 1,120.
+calc: 24 * 230 - 5000 = 520
+
+id: instalment-h2 | hard | analyze | S01-p17, S01-p16
+kts: instalment, loan-cost, fees
+scene: neutral
+? You get 1,000. Bank A: 12 × 90, no fees. Bank B: 12 × 86 and 60 for the contract. Which one costs
+  less?
++ A: 80. B costs 92
+- fees | B: 32. A costs 80
+- self | B: 86 a month is less than 90
+- loan-cost | A: 1,080. B costs 1,032
+! B: 12 × 86 = 1,032, and 60 of fees make 1,092. So it costs 92.
+calc: 12 * 86 + 60 - 1000 = 92
+
+id: instalment-h3 | hard | analyze | S01-p17, S01-p7
+kts: instalment, simple-total, months-in-years
+scene: neutral
+exam: yes
+? You borrow 2,400 for 2 years at 10% simple interest a year. You pay back everything in equal
+  monthly payments. How much is one payment?
++ 120
+- simple-total | 110
+- months-in-years | 240
+- self | 100
+! The total is 2,400 + 2 × 240 = 2,880. Divided by 24 months: 120.
+calc: (2400 + 2 * 240) / 24 = 120
+
+# longer-loan
+
+id: longer-loan-e1 | easy | understand | S03, S01-p17
+scene: Formula 1
+? A racing team pays the same loan back in 24 months, not in 12. The payment gets smaller. What
+  happens to the total?
++ It usually gets higher
+- self | It gets lower
+- instalment | It stays the same
+- loan-cost | It is always 1,000
+! You use the money for a longer time, so you pay interest for a longer time.
+
+id: longer-loan-e2 | easy | remember | S03
+scene: cooking
+? What does the green box on the whiteboard say about smaller payments and more months?
++ You pay more money
+- self | You pay less money
+- instalment | You pay the same money
+- inflation | The prices go up
+! "Smaller payment, more months = more money!"
+
+id: longer-loan-m1 | medium | apply | S01-p17, S03
+scene: neutral
+? You get 1,000. Loan 1 is 12 × 90, loan 2 is 24 × 50. How much more does loan 2 cost?
++ 120
+- self | 40
+- loan-cost | 200
+- months-in-years | 12
+! Loan 1 costs 80, and loan 2 costs 200. The difference is 120.
+calc: 24 * 50 - 12 * 90 = 120
+
+id: longer-loan-m2 | medium | analyze | S01-p17
+scene: neutral
+? Why does the same loan usually cost more when it runs for a longer time?
++ You use the money of the bank longer, so you pay interest longer
+- fees | The bank takes a new fee every month
+- instalment | Every monthly payment gets higher
+- inflation | The prices go up every year
+! Interest is the price of using money for a time. More time, more interest.
+
+id: longer-loan-m3 | medium | analyze | S01-p17
+type: two
+scene: business owner
+? A shop chooses 24 months, not 12, for the same loan. Which two things usually happen?
++ The monthly payment gets smaller
++ The total cost gets higher
+- self | The total cost gets lower
+- loan | The shop gets more money from the bank
+- fees | The fees go away
+! A longer time makes every payment smaller, but you pay interest for more months.
+
+id: longer-loan-m4 | medium | apply | S01-p17
+scene: neutral
+exam: yes
+? You get 2,000. You can pay 12 × 175 or 24 × 95. How much do you save with the shorter loan?
++ 180
+- self | 80
+- loan-cost | 280
+- instalment | 100
+! 24 × 95 = 2,280 and 12 × 175 = 2,100. The shorter loan saves 180.
+calc: 24 * 95 - 12 * 175 = 180
+
+id: longer-loan-h1 | hard | evaluate | S01-p17, S01-p13
+kts: longer-loan, simple-interest, months-in-years
+scene: business owner
+? A shop borrows 6,000 at 1% simple interest a month. It can pay everything back after 1 year, or
+  after 2 years. What does the second year cost?
++ 720
+- self | Nothing: the loan is the same
+- simple-interest | 60
+- months-in-years | 600
+! 1% of 6,000 is 60 a month. 12 more months cost 12 × 60 = 720.
+calc: 12 * 6000 * 1 / 100 = 720
+
+id: longer-loan-h2 | hard | analyze | S01-p17, S01-p16
+kts: longer-loan, instalment, loan-cost
+scene: neutral
+? You get 1,000. Bank A: 12 × 90. Bank B: 18 × 58. A friend says: "The longer loan always costs
+  more." What is right here?
++ B is longer and still cheaper: it costs 44, and A costs 80
+- self | The friend is right: 18 months always cost more than 12
+- instalment | B is cheaper, because 58 is less than 90
+- loan-cost | Both cost the same: you get 1,000 both times
+! B: 18 × 58 = 1,044. "Usually" is not "always": calculate every total.
+calc: 18 * 58 - 1000 = 44
+
+id: longer-loan-h3 | hard | evaluate | S01-p17, S01-p14
+kts: longer-loan, time-effect, compound-interest
+scene: neutral
+exam: yes
+? You borrow 1,000 at 10% compound interest a year and pay everything back at the end. How much
+  more does the loan cost after 3 years than after 2 years?
++ 121
+- compound-interest | 100
+- self | Nothing more: the rate is the same
+- time-effect | 110
+! After 2 years: 1,210. After 3 years: 1,331. The third year costs 121, more than the years before.
+calc: 1331 - 1210 = 121
+
+# compare-loans
+
+id: compare-loans-e1 | easy | understand | S01-p17
+scene: Formula 1
+? A racing team compares three banks. What does it compare?
++ The totals, for the same time
+- instalment | The monthly payments
+- interest-rate | Only the percentages
+- longer-loan | The number of months
+! The winner is the loan with the smallest total. Time and unit must be the same.
+
+id: compare-loans-e2 | easy | remember | S01-p17
+type: order
+scene: travelling
+? You have three loans for a trip. Put the steps in order.
+1 Bring all offers to the same time and unit
+2 Calculate every total
+3 Choose the smallest total
+! First the same unit, then the totals, then the choice.
+
+id: compare-loans-m1 | medium | apply | S02-sheet-Loans
+type: number
+scene: neutral
+? You get 10,000 for 2 years at 12% simple interest a year. How much do you pay back?
+= 12400
+! 12% of 10,000 is 1,200 a year. 10,000 + 2 × 1,200 = 12,400.
+calc: 10000 + 2 * 1200 = 12400
+
+id: compare-loans-m2 | medium | analyze | S02-sheet-Loans, S01-p13
+scene: neutral
+? Loan B has 12% compound interest a year. Loan C has 1% compound interest a month. Both give 10,000
+  for 2 years. Why does C cost more?
++ Its interest earns interest every month
+- same-unit | 1% is more than 12%
+- longer-loan | C runs for 24 months, and B for a shorter time
+- simple-interest | B looks only at the starting amount
+! B adds interest 2 times, C 24 times. So C ends at 12,697.35 and B at 12,544.
+
+id: compare-loans-m3 | medium | analyze | S01-p17
+scene: cooking | 60
+? A cook finds two loans of 1,000 for an oven. Loan 1 costs 60 in 12 months, loan 2 costs 100 in 24
+  months. Why is the comparison difficult?
++ The times are not the same
+- interest-rate | The rates are missing, and you always need them
+- self | It is easy: 60 is less, so loan 1 always wins
+- fees | The fees are never in the total
+! With loan 2 the cook can use the money twice as long. Compare with the same time.
+
+id: compare-loans-m4 | medium | apply | S01-p17
+scene: neutral
+exam: yes
+? You need 1,000 for 12 months. Loan A: 12 × 92. Loan B: 12 × 88 and 50 for the contract. Loan C: one
+  payment of 1,120 at the end. Which one is the cheapest?
++ Loan A
+- fees | Loan B
+- instalment | Loan C
+- self | A and C cost the same
+! A: 1,104. B: 1,056 + 50 = 1,106. C: 1,120. Compare the totals, with all costs.
+calc: 12 * 92 = 1104
+
+id: compare-loans-h1 | hard | evaluate | S01-p17, S01-p13
+kts: compare-loans, same-unit, simple-interest
+scene: business owner
+? A shop needs 4,000 for 1 year. Bank A: 1% simple interest a month. Bank B: 10% simple interest a
+  year. Bank C: 6% simple interest for each half year. Which is the cheapest?
++ B: 400. A and C cost 480
+- same-unit | A: 1% is the smallest number
+- simple-interest | C: 240. B costs 400
+- self | All the same: every bank gives 4,000
+! A: 12 × 40 = 480. B: 400. C: 2 × 240 = 480. First the same time, then compare.
+calc: 12 * 4000 * 1 / 100 = 480
+
+id: compare-loans-h2 | hard | evaluate | S01-p17, S01-p16
+kts: compare-loans, fees, loan-cost
+scene: neutral
+? You need 1,000 for one year. A: pay back 1,070. B: pay back 1,050, and 30 for the contract. C: 12
+  payments of 88. Which loan costs the least?
++ C: 56
+- fees | B: 50
+- self | A: it has only one number
+- loan-cost | B: 1,050 is less than 1,056 and 1,070
+! A costs 70. B costs 50 + 30 = 80. C costs 12 × 88 − 1,000 = 56.
+calc: 12 * 88 - 1000 = 56
+
+id: compare-loans-h3 | hard | evaluate | S02-sheet-Loans, S01-p17
+kts: compare-loans, compound-interest, same-unit
+scene: neutral
+exam: yes
+? You need 10,000 for 2 years. Which offer is the cheapest: 12% simple interest a year, 11% compound
+  interest a year, or 1% compound interest a month?
++ 11% compound a year: you pay back 12,321
+- compound-interest | 12% simple a year: simple is always cheaper
+- same-unit | 1% compound a month: 1% is the lowest rate
+- self | All three cost the same after 2 years
+! 11% compound: 10,000 × 1.11^2 = 12,321. 12% simple: 12,400. 1% a month: 12,697.35.
+calc: 10000 * 1.11 ** 2 = 12321

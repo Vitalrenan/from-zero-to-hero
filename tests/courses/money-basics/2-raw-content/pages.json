@@ -1,0 +1,6 @@
+{"about": "Made by `extract`. Do not change it.", "sources": {
+"S01": {"file": "money-basics.pdf", "fingerprint": "7a064946b14ebbfb", "unit": "page", "language": "en", "pdf": "1-sources/money-basics.pdf", "marks": {"p1": "26b0c444736a", "p2": "9b31faa2739b", "p3": "f8d2599b0c45", "p4": "38c33da0bd9f", "p5": "2406bc2efaa1", "p6": "c83581e8546e", "p7": "abb15b335f7a", "p8": "6786f16e1c0e", "p9": "f97ada399c94", "p10": "fd88ebf2ff8f", "p11": "df2a09dc8182", "p12": "d7a756b65121", "p13": "f12abda20b65", "p14": "b299f8cd7416", "p15": "6892dabbe574", "p16": "c0e2e4ec54af", "p17": "e900bca6392d", "p18": "951358be1ab1", "p19": "3b41a449badd"}},
+"S02": {"file": "savings.xlsx", "fingerprint": "3932fa46c5927d62", "unit": "sheet", "language": "en", "marks": {"sheet-Savings": "de82f3ee9574", "sheet-Loans": "2ef612c27495"}},
+"S03": {"file": "whiteboard.jpg", "fingerprint": "568c37213d60b8d8", "unit": "photo", "language": "en", "marks": {"": "5435541aa109"}},
+"S04": {"file": "words.txt", "fingerprint": "d83d8161b41a9489", "unit": "", "language": "en", "marks": {"": "052a37c5e2a0"}}
+}}

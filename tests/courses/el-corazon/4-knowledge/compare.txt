@@ -1,0 +1,51 @@
+lado-derecho vs lado-izquierdo | S01-p2, S01-p3
+same: Los dos reciben sangre y la envían
+differs: Recibe de | el cuerpo | los pulmones
+differs: Oxígeno | poco | mucho
+differs: Envía a | los pulmones | todo el cuerpo
+remember: Derecho: hacia los pulmones. Izquierdo: hacia el cuerpo
+
+auriculas vs ventriculos | S01-p4
+same: Hay una de cada en cada lado
+differs: Lugar | arriba | abajo
+differs: Tarea | reciben la sangre | la envían fuera
+remember: Arriba se recibe, abajo se envía
+
+valvula-tricuspide vs valvula-mitral | S01-p7, S01-p8
+same: Están entre una aurícula y un ventrículo
+differs: Lado | derecho | izquierdo
+differs: Valvas | tres | dos
+remember: TRIcúspide = TRES valvas
+
+venas-cavas vs venas-pulmonares | S01-p11, S01-p13
+same: Son venas: vuelven al corazón
+differs: Vienen de | el cuerpo | los pulmones
+differs: Oxígeno | poco | mucho
+differs: Llegan a | la aurícula derecha | la aurícula izquierda
+remember: El nombre pulmonares dice de dónde vienen
+
+arteria-pulmonar vs aorta | S01-p12, S01-p14
+same: Son arterias: se alejan del corazón
+differs: Sale de | el ventrículo derecho | el ventrículo izquierdo
+differs: Va a | los pulmones | todo el cuerpo
+differs: Oxígeno | poco | mucho
+remember: Arteria quiere decir que se aleja, no que lleva mucho oxígeno
+
+sangre-pobre vs sangre-rica | S01-p15, S01-p18
+same: Es la misma sangre en otro momento
+differs: Viene de | el cuerpo | los pulmones
+differs: Entra en | la aurícula derecha | la aurícula izquierda
+remember: El cuerpo usa el oxígeno, los pulmones lo dan
+
+circulacion-pulmonar vs circulacion-mayor | S01-p16, S01-p19
+same: Van de un ventrículo a una aurícula
+differs: Destino | los pulmones | todo el cuerpo
+differs: Ida y vuelta | arteria y venas pulmonares | aorta y venas cavas
+differs: Oxígeno | la sangre lo gana | la sangre lo deja
+remember: Pulmonar: a los pulmones. Mayor: a todo el cuerpo
+
+sistole vs diastole | S01-p21, S01-p22
+same: Las dos forman un latido
+differs: El músculo | se contrae | se relaja
+differs: La sangre | sale | entra
+remember: Sístole empuja, diástole llena

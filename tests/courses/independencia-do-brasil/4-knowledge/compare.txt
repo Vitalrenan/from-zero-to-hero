@@ -1,0 +1,19 @@
+d-joao vs d-pedro | S01-p12, S01-p17
+same: Os dois foram príncipes regentes no Rio
+differs: Quem é | o pai | o filho
+differs: Depois virou | rei, em 1816 | imperador, em 1822
+differs: Em 1821 | volta para Lisboa | fica no Rio
+remember: João veio com a corte, Pedro ficou
+
+revolucao-pernambucana vs revolucao-do-porto | S01-p13, S01-p15
+same: Dois movimentos contra o governo da época
+differs: Onde | no Recife | em Portugal
+differs: Quando | 1817 | 1820
+differs: O que queria | uma república, sem os impostos da corte | uma Constituição
+remember: Porto fica em Portugal
+
+dia-do-fico vs sete-de-setembro | S01-p18, S01-p19
+same: D. Pedro, em 1822, contra Lisboa
+differs: Mês | janeiro | setembro
+differs: O que ele diz | que fica no Brasil | que o Brasil é independente
+remember: FICO = janeiro, GRITO = setembro

@@ -1,0 +1,5 @@
+{"about": "Made by `extract`. Do not change it.", "sources": {
+"S01": {"file": "apostila.pdf", "fingerprint": "4b49e255d2065d0e", "unit": "page", "language": "pt-BR", "pdf": "1-sources/apostila.pdf", "marks": {"p1": "6705f113050c", "p2": "f82936122500", "p3": "34606afdfea7", "p4": "1ee0572e4773", "p5": "7f30badcbd87", "p6": "784883f936cc", "p7": "f09b0a24760f", "p8": "49a098a9dccb", "p9": "7dcc329124e5", "p10": "d5eefeae10fd", "p11": "09705fb18f46", "p12": "a71f5632f3c5", "p13": "68f76ac96f78", "p14": "3abd7ea6af8e", "p15": "c64894e9b69f", "p16": "65b1220966cc", "p17": "04d12c362359", "p18": "2c64786eeb78", "p19": "e55d38ba74c7", "p20": "340e3bcb3cc4", "p21": "1bb66c702890", "p22": "e770d2539e8b", "p23": "34d4d801fa9f", "p24": "ae0100512f00", "p25": "a641c0674b0b"}},
+"S02": {"file": "caderno.jpg", "fingerprint": "caf4ef6fc20562b1", "unit": "photo", "language": "pt-BR", "marks": {"": "ad502cd05644"}},
+"S03": {"file": "datas.docx", "fingerprint": "78dd773bc3ff330b", "unit": "part", "language": "pt-BR", "marks": {"p1": "deab9378a3d2", "p2": "793970f75711"}}
+}}

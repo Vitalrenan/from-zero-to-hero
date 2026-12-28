@@ -1,0 +1,1735 @@
+{
+ "kts": {
+  "corazon": {
+   "name": "El corazón",
+   "type": "concept",
+   "class": "M01-C01",
+   "page": 1,
+   "title": "El corazón es una bomba",
+   "from": [
+    "S01-p1"
+   ],
+   "used_again": [
+    "M01-C01, page 2"
+   ],
+   "needs": [],
+   "needed_by": [
+    "lado-derecho",
+    "lado-izquierdo",
+    "auriculas",
+    "ventriculos",
+    "sangre-pobre"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "corazon-e1",
+    "corazon-e2",
+    "corazon-m1",
+    "corazon-m2",
+    "corazon-m3",
+    "corazon-m4",
+    "corazon-h1",
+    "corazon-h2",
+    "corazon-h3"
+   ],
+   "mixed_in": [
+    "lado-derecho-h1",
+    "lado-derecho-h3",
+    "lado-izquierdo-h2",
+    "lado-izquierdo-h3",
+    "ventriculos-h2",
+    "diastole-h1"
+   ]
+  },
+  "lado-derecho": {
+   "name": "El lado derecho",
+   "type": "concept",
+   "class": "M01-C01",
+   "page": 2,
+   "title": "Dos lados, dos tareas",
+   "from": [
+    "S01-p2",
+    "S01-p3"
+   ],
+   "used_again": [
+    "M01-C01, page 3",
+    "M01-C02, page 2",
+    "M01-C02, page 4",
+    "M01-C03, page 1",
+    "M01-C03, page 3"
+   ],
+   "needs": [
+    "corazon"
+   ],
+   "needed_by": [
+    "valvula-tricuspide",
+    "tabique",
+    "venas-cavas",
+    "arteria-pulmonar"
+   ],
+   "vs": [
+    "lado-izquierdo"
+   ],
+   "with": [],
+   "questions": [
+    "lado-derecho-e1",
+    "lado-derecho-e2",
+    "lado-derecho-m1",
+    "lado-derecho-m2",
+    "lado-derecho-m3",
+    "lado-derecho-m4",
+    "lado-derecho-h1",
+    "lado-derecho-h2",
+    "lado-derecho-h3"
+   ],
+   "mixed_in": [
+    "corazon-h1",
+    "corazon-h3",
+    "lado-izquierdo-h2",
+    "lado-izquierdo-h3",
+    "auriculas-h1",
+    "auriculas-h2",
+    "ventriculos-h3",
+    "valvula-tricuspide-h1",
+    "valvula-tricuspide-h2",
+    "valvulas-de-salida-h2",
+    "tabique-h1",
+    "tabique-h2",
+    "venas-cavas-h2",
+    "venas-cavas-h3",
+    "sangre-pobre-h1"
+   ]
+  },
+  "lado-izquierdo": {
+   "name": "El lado izquierdo",
+   "type": "concept",
+   "class": "M01-C01",
+   "page": 2,
+   "title": "Dos lados, dos tareas",
+   "from": [
+    "S01-p2",
+    "S01-p3"
+   ],
+   "used_again": [
+    "M01-C01, page 3",
+    "M01-C02, page 2",
+    "M01-C02, page 4",
+    "M01-C03, page 2",
+    "M01-C03, page 4"
+   ],
+   "needs": [
+    "corazon"
+   ],
+   "needed_by": [
+    "valvula-mitral",
+    "tabique",
+    "venas-pulmonares",
+    "aorta"
+   ],
+   "vs": [
+    "lado-derecho"
+   ],
+   "with": [],
+   "questions": [
+    "lado-izquierdo-e1",
+    "lado-izquierdo-e2",
+    "lado-izquierdo-m1",
+    "lado-izquierdo-m2",
+    "lado-izquierdo-m3",
+    "lado-izquierdo-m4",
+    "lado-izquierdo-h1",
+    "lado-izquierdo-h2",
+    "lado-izquierdo-h3"
+   ],
+   "mixed_in": [
+    "corazon-h1",
+    "corazon-h3",
+    "lado-derecho-h1",
+    "lado-derecho-h3",
+    "auriculas-h2",
+    "auriculas-h3",
+    "ventriculos-h1",
+    "ventriculos-h3",
+    "valvula-mitral-h1",
+    "valvula-mitral-h3",
+    "valvulas-de-salida-h2",
+    "tabique-h2",
+    "tabique-h3",
+    "venas-pulmonares-h1",
+    "aorta-h2",
+    "circulacion-pulmonar-h2",
+    "sangre-rica-h3",
+    "circulacion-mayor-h1"
+   ]
+  },
+  "auriculas": {
+   "name": "Las aurículas",
+   "type": "concept",
+   "class": "M01-C01",
+   "page": 3,
+   "title": "Aurículas y ventrículos",
+   "from": [
+    "S01-p4",
+    "S01-p5"
+   ],
+   "used_again": [
+    "M01-C02, page 1",
+    "M01-C03, page 1",
+    "M03-C01, page 1"
+   ],
+   "needs": [
+    "corazon"
+   ],
+   "needed_by": [
+    "valvulas",
+    "venas-cavas",
+    "venas-pulmonares"
+   ],
+   "vs": [
+    "ventriculos"
+   ],
+   "with": [],
+   "questions": [
+    "auriculas-e1",
+    "auriculas-e2",
+    "auriculas-m1",
+    "auriculas-m2",
+    "auriculas-m3",
+    "auriculas-m4",
+    "auriculas-h1",
+    "auriculas-h2",
+    "auriculas-h3"
+   ],
+   "mixed_in": [
+    "corazon-h2",
+    "lado-derecho-h2",
+    "lado-izquierdo-h1",
+    "ventriculos-h1",
+    "ventriculos-h2",
+    "valvulas-h1",
+    "venas-cavas-h1",
+    "venas-pulmonares-h3",
+    "sistole-h3"
+   ]
+  },
+  "ventriculos": {
+   "name": "Los ventrículos",
+   "type": "concept",
+   "class": "M01-C01",
+   "page": 3,
+   "title": "Aurículas y ventrículos",
+   "from": [
+    "S01-p4",
+    "S01-p5"
+   ],
+   "used_again": [
+    "M01-C02, page 1",
+    "M01-C03, page 3",
+    "M01-C03, page 4",
+    "M03-C01, page 1"
+   ],
+   "needs": [
+    "corazon"
+   ],
+   "needed_by": [
+    "valvulas",
+    "arteria-pulmonar",
+    "aorta",
+    "sistole",
+    "diastole"
+   ],
+   "vs": [
+    "auriculas"
+   ],
+   "with": [],
+   "questions": [
+    "ventriculos-e1",
+    "ventriculos-e2",
+    "ventriculos-m1",
+    "ventriculos-m2",
+    "ventriculos-m3",
+    "ventriculos-m4",
+    "ventriculos-h1",
+    "ventriculos-h2",
+    "ventriculos-h3"
+   ],
+   "mixed_in": [
+    "corazon-h2",
+    "lado-derecho-h2",
+    "lado-izquierdo-h1",
+    "auriculas-h1",
+    "auriculas-h3",
+    "valvulas-h1",
+    "arteria-pulmonar-h2",
+    "aorta-h1",
+    "circulacion-mayor-h2",
+    "sistole-h1",
+    "latido-h3"
+   ]
+  },
+  "valvulas": {
+   "name": "Las válvulas",
+   "type": "concept",
+   "class": "M01-C02",
+   "page": 1,
+   "title": "Las válvulas",
+   "from": [
+    "S01-p6"
+   ],
+   "used_again": [
+    "M01-C02, page 2",
+    "M01-C02, page 3"
+   ],
+   "needs": [
+    "auriculas",
+    "ventriculos"
+   ],
+   "needed_by": [
+    "valvula-tricuspide",
+    "valvula-mitral",
+    "valvulas-de-salida"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "valvulas-e1",
+    "valvulas-e2",
+    "valvulas-m1",
+    "valvulas-m2",
+    "valvulas-m3",
+    "valvulas-m4",
+    "valvulas-h1",
+    "valvulas-h2",
+    "valvulas-h3"
+   ],
+   "mixed_in": [
+    "valvula-tricuspide-h2",
+    "valvula-tricuspide-h3",
+    "valvula-mitral-h1",
+    "valvulas-de-salida-h1",
+    "tabique-h1",
+    "tabique-h3",
+    "latido-h3"
+   ]
+  },
+  "valvula-tricuspide": {
+   "name": "Válvula tricúspide",
+   "type": "fact",
+   "class": "M01-C02",
+   "page": 2,
+   "title": "La tricúspide y la mitral",
+   "from": [
+    "S01-p7",
+    "S01-p8",
+    "S02"
+   ],
+   "used_again": [
+    "M03-C01, page 3"
+   ],
+   "needs": [
+    "valvulas",
+    "lado-derecho"
+   ],
+   "needed_by": [],
+   "vs": [
+    "valvula-mitral"
+   ],
+   "with": [],
+   "questions": [
+    "valvula-tricuspide-e1",
+    "valvula-tricuspide-e2",
+    "valvula-tricuspide-m1",
+    "valvula-tricuspide-m2",
+    "valvula-tricuspide-m3",
+    "valvula-tricuspide-m4",
+    "valvula-tricuspide-h1",
+    "valvula-tricuspide-h2",
+    "valvula-tricuspide-h3"
+   ],
+   "mixed_in": [
+    "valvulas-h3",
+    "valvula-mitral-h2",
+    "valvulas-de-salida-h3"
+   ]
+  },
+  "valvula-mitral": {
+   "name": "Válvula mitral",
+   "type": "fact",
+   "class": "M01-C02",
+   "page": 2,
+   "title": "La tricúspide y la mitral",
+   "from": [
+    "S01-p7",
+    "S01-p8",
+    "S02"
+   ],
+   "used_again": [
+    "M02-C02, page 1",
+    "M03-C01, page 3"
+   ],
+   "needs": [
+    "valvulas",
+    "lado-izquierdo"
+   ],
+   "needed_by": [],
+   "vs": [
+    "valvula-tricuspide"
+   ],
+   "with": [],
+   "questions": [
+    "valvula-mitral-e1",
+    "valvula-mitral-e2",
+    "valvula-mitral-m1",
+    "valvula-mitral-m2",
+    "valvula-mitral-m3",
+    "valvula-mitral-m4",
+    "valvula-mitral-h1",
+    "valvula-mitral-h2",
+    "valvula-mitral-h3"
+   ],
+   "mixed_in": [
+    "valvulas-h2",
+    "valvula-tricuspide-h1",
+    "valvula-tricuspide-h3",
+    "valvulas-de-salida-h1",
+    "valvulas-de-salida-h3",
+    "sangre-rica-h2",
+    "sistole-h2",
+    "diastole-h2",
+    "latido-h1"
+   ]
+  },
+  "valvulas-de-salida": {
+   "name": "Válvulas pulmonar y aórtica",
+   "type": "fact",
+   "class": "M01-C02",
+   "page": 3,
+   "title": "Las válvulas de salida",
+   "from": [
+    "S01-p7",
+    "S01-p9"
+   ],
+   "used_again": [
+    "M03-C01, page 3"
+   ],
+   "needs": [
+    "valvulas"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "valvulas-de-salida-e1",
+    "valvulas-de-salida-e2",
+    "valvulas-de-salida-m1",
+    "valvulas-de-salida-m2",
+    "valvulas-de-salida-m3",
+    "valvulas-de-salida-m4",
+    "valvulas-de-salida-h1",
+    "valvulas-de-salida-h2",
+    "valvulas-de-salida-h3"
+   ],
+   "mixed_in": [
+    "valvulas-h2",
+    "valvulas-h3",
+    "valvula-tricuspide-h1",
+    "valvula-mitral-h2",
+    "valvula-mitral-h3",
+    "arteria-pulmonar-h2",
+    "sistole-h2",
+    "diastole-h2",
+    "latido-h1"
+   ]
+  },
+  "tabique": {
+   "name": "El tabique",
+   "type": "fact",
+   "class": "M01-C02",
+   "page": 4,
+   "title": "El tabique",
+   "from": [
+    "S01-p10"
+   ],
+   "used_again": [],
+   "needs": [
+    "lado-derecho",
+    "lado-izquierdo"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "tabique-e1",
+    "tabique-e2",
+    "tabique-m1",
+    "tabique-m2",
+    "tabique-m3",
+    "tabique-m4",
+    "tabique-h1",
+    "tabique-h2",
+    "tabique-h3"
+   ],
+   "mixed_in": [
+    "circulacion-pulmonar-h2",
+    "sangre-rica-h1"
+   ]
+  },
+  "venas-cavas": {
+   "name": "Las venas cavas",
+   "type": "fact",
+   "class": "M01-C03",
+   "page": 1,
+   "title": "Las venas cavas",
+   "from": [
+    "S01-p11",
+    "S02"
+   ],
+   "used_again": [
+    "M01-C03, page 2",
+    "M02-C01, page 1",
+    "M02-C02, page 2"
+   ],
+   "needs": [
+    "auriculas",
+    "lado-derecho"
+   ],
+   "needed_by": [],
+   "vs": [
+    "venas-pulmonares"
+   ],
+   "with": [],
+   "questions": [
+    "venas-cavas-e1",
+    "venas-cavas-e2",
+    "venas-cavas-m1",
+    "venas-cavas-m2",
+    "venas-cavas-m3",
+    "venas-cavas-m4",
+    "venas-cavas-h1",
+    "venas-cavas-h2",
+    "venas-cavas-h3"
+   ],
+   "mixed_in": [
+    "arteria-pulmonar-h3",
+    "venas-pulmonares-h2",
+    "venas-pulmonares-h3",
+    "aorta-h2",
+    "sangre-pobre-h1",
+    "sangre-pobre-h2",
+    "circuito-completo-h1"
+   ]
+  },
+  "arteria-pulmonar": {
+   "name": "La arteria pulmonar",
+   "type": "fact",
+   "class": "M01-C03",
+   "page": 3,
+   "title": "La arteria pulmonar",
+   "from": [
+    "S01-p12",
+    "S02"
+   ],
+   "used_again": [
+    "M01-C03, page 4",
+    "M02-C01, page 2"
+   ],
+   "needs": [
+    "ventriculos",
+    "lado-derecho"
+   ],
+   "needed_by": [
+    "circulacion-pulmonar"
+   ],
+   "vs": [
+    "aorta"
+   ],
+   "with": [],
+   "questions": [
+    "arteria-pulmonar-e1",
+    "arteria-pulmonar-e2",
+    "arteria-pulmonar-m1",
+    "arteria-pulmonar-m2",
+    "arteria-pulmonar-m3",
+    "arteria-pulmonar-m4",
+    "arteria-pulmonar-h1",
+    "arteria-pulmonar-h2",
+    "arteria-pulmonar-h3"
+   ],
+   "mixed_in": [
+    "venas-cavas-h2",
+    "venas-cavas-h3",
+    "venas-pulmonares-h2",
+    "aorta-h1",
+    "aorta-h3",
+    "sangre-pobre-h2",
+    "sangre-pobre-h3",
+    "circulacion-pulmonar-h1",
+    "intercambio-h3"
+   ]
+  },
+  "venas-pulmonares": {
+   "name": "Las venas pulmonares",
+   "type": "fact",
+   "class": "M01-C03",
+   "page": 2,
+   "title": "Las venas pulmonares",
+   "from": [
+    "S01-p3",
+    "S01-p13"
+   ],
+   "used_again": [
+    "M02-C01, page 2"
+   ],
+   "needs": [
+    "auriculas",
+    "lado-izquierdo"
+   ],
+   "needed_by": [],
+   "vs": [
+    "venas-cavas"
+   ],
+   "with": [],
+   "questions": [
+    "venas-pulmonares-e1",
+    "venas-pulmonares-e2",
+    "venas-pulmonares-m1",
+    "venas-pulmonares-m2",
+    "venas-pulmonares-m3",
+    "venas-pulmonares-m4",
+    "venas-pulmonares-h1",
+    "venas-pulmonares-h2",
+    "venas-pulmonares-h3"
+   ],
+   "mixed_in": [
+    "venas-cavas-h1",
+    "arteria-pulmonar-h1",
+    "arteria-pulmonar-h3",
+    "aorta-h3",
+    "circulacion-pulmonar-h3",
+    "intercambio-h1",
+    "sangre-rica-h2"
+   ]
+  },
+  "aorta": {
+   "name": "La aorta",
+   "type": "fact",
+   "class": "M01-C03",
+   "page": 4,
+   "title": "La aorta",
+   "from": [
+    "S01-p14"
+   ],
+   "used_again": [
+    "M02-C02, page 2",
+    "M03-C02, page 1"
+   ],
+   "needs": [
+    "ventriculos",
+    "lado-izquierdo"
+   ],
+   "needed_by": [
+    "circulacion-mayor",
+    "pulso"
+   ],
+   "vs": [
+    "arteria-pulmonar"
+   ],
+   "with": [],
+   "questions": [
+    "aorta-e1",
+    "aorta-e2",
+    "aorta-m1",
+    "aorta-m2",
+    "aorta-m3",
+    "aorta-m4",
+    "aorta-h1",
+    "aorta-h2",
+    "aorta-h3"
+   ],
+   "mixed_in": [
+    "arteria-pulmonar-h1",
+    "venas-pulmonares-h1",
+    "sangre-pobre-h3",
+    "pulso-h2"
+   ]
+  },
+  "sangre-pobre": {
+   "name": "Sangre con poco oxígeno",
+   "type": "concept",
+   "class": "M02-C01",
+   "page": 1,
+   "title": "Sangre con poco oxígeno",
+   "from": [
+    "S01-p15"
+   ],
+   "used_again": [
+    "M02-C01, page 3",
+    "M02-C02, page 1"
+   ],
+   "needs": [
+    "corazon"
+   ],
+   "needed_by": [
+    "circulacion-pulmonar"
+   ],
+   "vs": [
+    "sangre-rica"
+   ],
+   "with": [],
+   "questions": [
+    "sangre-pobre-e1",
+    "sangre-pobre-e2",
+    "sangre-pobre-m1",
+    "sangre-pobre-m2",
+    "sangre-pobre-m3",
+    "sangre-pobre-m4",
+    "sangre-pobre-h1",
+    "sangre-pobre-h2",
+    "sangre-pobre-h3"
+   ],
+   "mixed_in": [
+    "circulacion-pulmonar-h1",
+    "intercambio-h1",
+    "intercambio-h2",
+    "sangre-rica-h1",
+    "circulacion-mayor-h3",
+    "circuito-completo-h3"
+   ]
+  },
+  "circulacion-pulmonar": {
+   "name": "Circulación pulmonar",
+   "type": "concept",
+   "class": "M02-C01",
+   "page": 2,
+   "title": "La circulación pulmonar",
+   "from": [
+    "S01-p16",
+    "S02"
+   ],
+   "used_again": [
+    "M02-C01, page 3",
+    "M02-C02, page 2",
+    "M02-C02, page 3"
+   ],
+   "needs": [
+    "sangre-pobre",
+    "arteria-pulmonar"
+   ],
+   "needed_by": [
+    "intercambio"
+   ],
+   "vs": [
+    "circulacion-mayor"
+   ],
+   "with": [],
+   "questions": [
+    "circulacion-pulmonar-e1",
+    "circulacion-pulmonar-e2",
+    "circulacion-pulmonar-m1",
+    "circulacion-pulmonar-m2",
+    "circulacion-pulmonar-m3",
+    "circulacion-pulmonar-m4",
+    "circulacion-pulmonar-h1",
+    "circulacion-pulmonar-h2",
+    "circulacion-pulmonar-h3"
+   ],
+   "mixed_in": [
+    "intercambio-h3",
+    "circulacion-mayor-h1",
+    "circulacion-mayor-h2",
+    "circulacion-mayor-h3",
+    "circuito-completo-h1",
+    "circuito-completo-h2"
+   ]
+  },
+  "intercambio": {
+   "name": "Oxígeno en los pulmones",
+   "type": "concept",
+   "class": "M02-C01",
+   "page": 3,
+   "title": "El oxígeno entra en la sangre",
+   "from": [
+    "S01-p16",
+    "S01-p17"
+   ],
+   "used_again": [],
+   "needs": [
+    "circulacion-pulmonar"
+   ],
+   "needed_by": [
+    "sangre-rica"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "intercambio-e1",
+    "intercambio-e2",
+    "intercambio-m1",
+    "intercambio-m2",
+    "intercambio-m3",
+    "intercambio-m4",
+    "intercambio-h1",
+    "intercambio-h2",
+    "intercambio-h3"
+   ],
+   "mixed_in": [
+    "circulacion-pulmonar-h3",
+    "sangre-rica-h3"
+   ]
+  },
+  "sangre-rica": {
+   "name": "Sangre con mucho oxígeno",
+   "type": "concept",
+   "class": "M02-C02",
+   "page": 1,
+   "title": "Sangre con mucho oxígeno",
+   "from": [
+    "S01-p18",
+    "S01-p19"
+   ],
+   "used_again": [],
+   "needs": [
+    "intercambio"
+   ],
+   "needed_by": [
+    "circulacion-mayor"
+   ],
+   "vs": [
+    "sangre-pobre"
+   ],
+   "with": [],
+   "questions": [
+    "sangre-rica-e1",
+    "sangre-rica-e2",
+    "sangre-rica-m1",
+    "sangre-rica-m2",
+    "sangre-rica-m3",
+    "sangre-rica-m4",
+    "sangre-rica-h1",
+    "sangre-rica-h2",
+    "sangre-rica-h3"
+   ],
+   "mixed_in": [
+    "circuito-completo-h3"
+   ]
+  },
+  "circulacion-mayor": {
+   "name": "Circulación mayor",
+   "type": "concept",
+   "class": "M02-C02",
+   "page": 2,
+   "title": "La circulación mayor",
+   "from": [
+    "S01-p19"
+   ],
+   "used_again": [
+    "M02-C02, page 3"
+   ],
+   "needs": [
+    "sangre-rica",
+    "aorta"
+   ],
+   "needed_by": [
+    "circuito-completo"
+   ],
+   "vs": [
+    "circulacion-pulmonar"
+   ],
+   "with": [],
+   "questions": [
+    "circulacion-mayor-e1",
+    "circulacion-mayor-e2",
+    "circulacion-mayor-m1",
+    "circulacion-mayor-m2",
+    "circulacion-mayor-m3",
+    "circulacion-mayor-m4",
+    "circulacion-mayor-h1",
+    "circulacion-mayor-h2",
+    "circulacion-mayor-h3"
+   ],
+   "mixed_in": [
+    "circuito-completo-h2"
+   ]
+  },
+  "circuito-completo": {
+   "name": "El circuito completo",
+   "type": "how-to",
+   "class": "M02-C02",
+   "page": 3,
+   "title": "El circuito completo",
+   "from": [
+    "S01-p20",
+    "S02"
+   ],
+   "used_again": [],
+   "needs": [
+    "circulacion-mayor"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "circuito-completo-e1",
+    "circuito-completo-e2",
+    "circuito-completo-m1",
+    "circuito-completo-m2",
+    "circuito-completo-m3",
+    "circuito-completo-m4",
+    "circuito-completo-h1",
+    "circuito-completo-h2",
+    "circuito-completo-h3"
+   ],
+   "mixed_in": []
+  },
+  "sistole": {
+   "name": "La sístole",
+   "type": "fact",
+   "class": "M03-C01",
+   "page": 1,
+   "title": "La sístole",
+   "from": [
+    "S01-p21",
+    "S01-p24"
+   ],
+   "used_again": [
+    "M03-C01, page 2",
+    "M03-C01, page 3"
+   ],
+   "needs": [
+    "ventriculos"
+   ],
+   "needed_by": [
+    "latido"
+   ],
+   "vs": [
+    "diastole"
+   ],
+   "with": [],
+   "questions": [
+    "sistole-e1",
+    "sistole-e2",
+    "sistole-m1",
+    "sistole-m2",
+    "sistole-m3",
+    "sistole-m4",
+    "sistole-h1",
+    "sistole-h2",
+    "sistole-h3"
+   ],
+   "mixed_in": [
+    "diastole-h1",
+    "diastole-h3",
+    "latido-h2",
+    "pulso-h2"
+   ]
+  },
+  "diastole": {
+   "name": "La diástole",
+   "type": "fact",
+   "class": "M03-C01",
+   "page": 2,
+   "title": "La diástole",
+   "from": [
+    "S01-p22"
+   ],
+   "used_again": [
+    "M03-C01, page 3"
+   ],
+   "needs": [
+    "ventriculos"
+   ],
+   "needed_by": [
+    "latido"
+   ],
+   "vs": [
+    "sistole"
+   ],
+   "with": [],
+   "questions": [
+    "diastole-e1",
+    "diastole-e2",
+    "diastole-m1",
+    "diastole-m2",
+    "diastole-m3",
+    "diastole-m4",
+    "diastole-h1",
+    "diastole-h2",
+    "diastole-h3"
+   ],
+   "mixed_in": [
+    "sistole-h1",
+    "sistole-h3",
+    "latido-h2"
+   ]
+  },
+  "latido": {
+   "name": "El latido",
+   "type": "concept",
+   "class": "M03-C01",
+   "page": 3,
+   "title": "El latido",
+   "from": [
+    "S01-p23"
+   ],
+   "used_again": [
+    "M03-C02, page 1"
+   ],
+   "needs": [
+    "sistole",
+    "diastole"
+   ],
+   "needed_by": [
+    "pulso"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "latido-e1",
+    "latido-e2",
+    "latido-m1",
+    "latido-m2",
+    "latido-m3",
+    "latido-m4",
+    "latido-h1",
+    "latido-h2",
+    "latido-h3"
+   ],
+   "mixed_in": [
+    "diastole-h3",
+    "pulso-h1",
+    "frecuencia-h1",
+    "frecuencia-h2"
+   ]
+  },
+  "pulso": {
+   "name": "El pulso",
+   "type": "concept",
+   "class": "M03-C02",
+   "page": 1,
+   "title": "El pulso",
+   "from": [
+    "S01-p24",
+    "S03-p3"
+   ],
+   "used_again": [
+    "M03-C02, page 2",
+    "M03-C02, page 3"
+   ],
+   "needs": [
+    "latido",
+    "aorta"
+   ],
+   "needed_by": [
+    "frecuencia"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "pulso-e1",
+    "pulso-e2",
+    "pulso-m1",
+    "pulso-m2",
+    "pulso-m3",
+    "pulso-m4",
+    "pulso-h1",
+    "pulso-h2",
+    "pulso-h3"
+   ],
+   "mixed_in": [
+    "frecuencia-h1",
+    "frecuencia-h3"
+   ]
+  },
+  "frecuencia": {
+   "name": "La frecuencia cardíaca",
+   "type": "how-to",
+   "class": "M03-C02",
+   "page": 2,
+   "title": "La frecuencia cardíaca",
+   "from": [
+    "S01-p25"
+   ],
+   "used_again": [
+    "M03-C02, page 3"
+   ],
+   "needs": [
+    "pulso"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "frecuencia-e1",
+    "frecuencia-e2",
+    "frecuencia-m1",
+    "frecuencia-m2",
+    "frecuencia-m3",
+    "frecuencia-m4",
+    "frecuencia-h1",
+    "frecuencia-h2",
+    "frecuencia-h3"
+   ],
+   "mixed_in": [
+    "pulso-h1",
+    "pulso-h3"
+   ]
+  }
+ },
+ "sources": {
+  "S01-p1": {
+   "pages": [
+    "M01-C01, page 1"
+   ],
+   "kts": [
+    "corazon"
+   ],
+   "questions": [
+    "corazon-e1",
+    "corazon-e2",
+    "corazon-m1",
+    "corazon-m2",
+    "corazon-m3",
+    "corazon-m4",
+    "ventriculos-h2",
+    "diastole-h1"
+   ]
+  },
+  "S01-p2": {
+   "pages": [
+    "M01-C01, page 2"
+   ],
+   "kts": [
+    "lado-derecho",
+    "lado-izquierdo"
+   ],
+   "questions": [
+    "corazon-h1",
+    "corazon-h3",
+    "lado-derecho-e1",
+    "lado-derecho-e2",
+    "lado-derecho-m1",
+    "lado-derecho-m2",
+    "lado-derecho-m3",
+    "lado-derecho-m4",
+    "lado-derecho-h1",
+    "lado-derecho-h2",
+    "lado-derecho-h3",
+    "lado-izquierdo-m4",
+    "lado-izquierdo-h2",
+    "lado-izquierdo-h3",
+    "auriculas-h1",
+    "ventriculos-m1",
+    "ventriculos-h1",
+    "ventriculos-h3",
+    "valvulas-de-salida-h2",
+    "sangre-pobre-h1"
+   ]
+  },
+  "S01-p3": {
+   "pages": [
+    "M01-C01, page 2",
+    "M01-C03, page 2"
+   ],
+   "kts": [
+    "lado-derecho",
+    "lado-izquierdo",
+    "venas-pulmonares"
+   ],
+   "questions": [
+    "corazon-h1",
+    "corazon-h3",
+    "lado-derecho-h1",
+    "lado-derecho-h3",
+    "lado-izquierdo-e1",
+    "lado-izquierdo-e2",
+    "lado-izquierdo-m1",
+    "lado-izquierdo-m2",
+    "lado-izquierdo-m3",
+    "lado-izquierdo-m4",
+    "lado-izquierdo-h1",
+    "lado-izquierdo-h2",
+    "lado-izquierdo-h3",
+    "auriculas-h2",
+    "auriculas-h3",
+    "ventriculos-m2",
+    "ventriculos-m3",
+    "tabique-h2",
+    "aorta-m4"
+   ]
+  },
+  "S01-p4": {
+   "pages": [
+    "M01-C01, page 3"
+   ],
+   "kts": [
+    "auriculas",
+    "ventriculos"
+   ],
+   "questions": [
+    "corazon-h2",
+    "lado-derecho-m4",
+    "lado-derecho-h2",
+    "lado-izquierdo-h1",
+    "auriculas-e1",
+    "auriculas-e2",
+    "auriculas-m1",
+    "auriculas-m2",
+    "auriculas-m3",
+    "auriculas-m4",
+    "auriculas-h1",
+    "auriculas-h2",
+    "auriculas-h3",
+    "ventriculos-e2",
+    "ventriculos-m1",
+    "ventriculos-m2",
+    "ventriculos-m3",
+    "ventriculos-h1",
+    "ventriculos-h2",
+    "ventriculos-h3",
+    "valvulas-h1",
+    "sistole-m1",
+    "sistole-m2",
+    "sistole-m4",
+    "sistole-h1"
+   ]
+  },
+  "S01-p5": {
+   "pages": [
+    "M01-C01, page 3"
+   ],
+   "kts": [
+    "auriculas",
+    "ventriculos"
+   ],
+   "questions": [
+    "lado-derecho-m3",
+    "auriculas-m2",
+    "ventriculos-e1",
+    "ventriculos-m4",
+    "venas-cavas-h1"
+   ]
+  },
+  "S01-p6": {
+   "pages": [
+    "M01-C02, page 1"
+   ],
+   "kts": [
+    "valvulas"
+   ],
+   "questions": [
+    "valvulas-e1",
+    "valvulas-e2",
+    "valvulas-m1",
+    "valvulas-m3",
+    "valvulas-m4",
+    "valvulas-h1",
+    "valvula-tricuspide-h2",
+    "valvula-mitral-h1",
+    "valvulas-de-salida-h1",
+    "tabique-h1",
+    "tabique-h3",
+    "diastole-h2",
+    "latido-h3"
+   ]
+  },
+  "S01-p7": {
+   "pages": [
+    "M01-C02, page 2",
+    "M01-C02, page 3"
+   ],
+   "kts": [
+    "valvula-tricuspide",
+    "valvula-mitral",
+    "valvulas-de-salida"
+   ],
+   "questions": [
+    "valvulas-m2",
+    "valvulas-h2",
+    "valvulas-h3",
+    "valvula-tricuspide-m1",
+    "valvula-tricuspide-m3",
+    "valvula-tricuspide-m4",
+    "valvula-tricuspide-h1",
+    "valvula-tricuspide-h2",
+    "valvula-mitral-e2",
+    "valvula-mitral-m1",
+    "valvula-mitral-m2",
+    "valvula-mitral-h2",
+    "valvula-mitral-h3",
+    "valvulas-de-salida-m1",
+    "valvulas-de-salida-m2",
+    "valvulas-de-salida-m4",
+    "valvulas-de-salida-h1",
+    "valvulas-de-salida-h2",
+    "valvulas-de-salida-h3",
+    "arteria-pulmonar-h2",
+    "aorta-m1"
+   ]
+  },
+  "S01-p8": {
+   "pages": [
+    "M01-C02, page 2"
+   ],
+   "kts": [
+    "valvula-tricuspide",
+    "valvula-mitral"
+   ],
+   "questions": [
+    "valvula-tricuspide-e1",
+    "valvula-tricuspide-e2",
+    "valvula-tricuspide-m2",
+    "valvula-tricuspide-m3",
+    "valvula-tricuspide-m4",
+    "valvula-tricuspide-h1",
+    "valvula-tricuspide-h3",
+    "valvula-mitral-e1",
+    "valvula-mitral-e2",
+    "valvula-mitral-m3",
+    "valvula-mitral-m4",
+    "valvula-mitral-h1"
+   ]
+  },
+  "S01-p9": {
+   "pages": [
+    "M01-C02, page 3"
+   ],
+   "kts": [
+    "valvulas-de-salida"
+   ],
+   "questions": [
+    "valvula-mitral-h2",
+    "valvulas-de-salida-e1",
+    "valvulas-de-salida-e2",
+    "valvulas-de-salida-m1",
+    "valvulas-de-salida-m2",
+    "valvulas-de-salida-m3",
+    "valvulas-de-salida-m4",
+    "sistole-h2",
+    "latido-h1"
+   ]
+  },
+  "S01-p10": {
+   "pages": [
+    "M01-C02, page 4"
+   ],
+   "kts": [
+    "tabique"
+   ],
+   "questions": [
+    "tabique-e1",
+    "tabique-e2",
+    "tabique-m1",
+    "tabique-m2",
+    "tabique-m3",
+    "tabique-m4",
+    "tabique-h1",
+    "tabique-h2",
+    "tabique-h3",
+    "circulacion-pulmonar-h2",
+    "sangre-rica-h1",
+    "sangre-rica-h3"
+   ]
+  },
+  "S01-p11": {
+   "pages": [
+    "M01-C03, page 1"
+   ],
+   "kts": [
+    "venas-cavas"
+   ],
+   "questions": [
+    "venas-cavas-e1",
+    "venas-cavas-e2",
+    "venas-cavas-m1",
+    "venas-cavas-m2",
+    "venas-cavas-m3",
+    "venas-cavas-m4",
+    "venas-cavas-h1",
+    "venas-cavas-h2",
+    "venas-pulmonares-m4",
+    "venas-pulmonares-h3",
+    "aorta-h2",
+    "circuito-completo-h1"
+   ]
+  },
+  "S01-p12": {
+   "pages": [
+    "M01-C03, page 3"
+   ],
+   "kts": [
+    "arteria-pulmonar"
+   ],
+   "questions": [
+    "venas-cavas-h2",
+    "arteria-pulmonar-e1",
+    "arteria-pulmonar-e2",
+    "arteria-pulmonar-m1",
+    "arteria-pulmonar-m2",
+    "arteria-pulmonar-m3",
+    "arteria-pulmonar-m4",
+    "arteria-pulmonar-h1",
+    "arteria-pulmonar-h2",
+    "arteria-pulmonar-h3",
+    "aorta-m2",
+    "aorta-h1",
+    "aorta-h3",
+    "sangre-pobre-m2",
+    "sangre-pobre-h2",
+    "sangre-pobre-h3",
+    "circulacion-pulmonar-h1"
+   ]
+  },
+  "S01-p13": {
+   "pages": [
+    "M01-C03, page 2"
+   ],
+   "kts": [
+    "venas-pulmonares"
+   ],
+   "questions": [
+    "venas-cavas-m2",
+    "arteria-pulmonar-h3",
+    "venas-pulmonares-e1",
+    "venas-pulmonares-e2",
+    "venas-pulmonares-m1",
+    "venas-pulmonares-m2",
+    "venas-pulmonares-m3",
+    "venas-pulmonares-m4",
+    "venas-pulmonares-h1",
+    "venas-pulmonares-h2",
+    "venas-pulmonares-h3",
+    "aorta-h3",
+    "circulacion-pulmonar-h3",
+    "intercambio-h1",
+    "sangre-rica-m3",
+    "sangre-rica-h2"
+   ]
+  },
+  "S01-p14": {
+   "pages": [
+    "M01-C03, page 4"
+   ],
+   "kts": [
+    "aorta"
+   ],
+   "questions": [
+    "venas-pulmonares-h1",
+    "aorta-e1",
+    "aorta-e2",
+    "aorta-m1",
+    "aorta-m2",
+    "aorta-m3",
+    "aorta-m4",
+    "aorta-h1",
+    "aorta-h2",
+    "aorta-h3",
+    "sangre-rica-m3",
+    "pulso-h2"
+   ]
+  },
+  "S01-p15": {
+   "pages": [
+    "M02-C01, page 1"
+   ],
+   "kts": [
+    "sangre-pobre"
+   ],
+   "questions": [
+    "lado-derecho-m2",
+    "auriculas-m4",
+    "venas-cavas-m3",
+    "sangre-pobre-e1",
+    "sangre-pobre-e2",
+    "sangre-pobre-m1",
+    "sangre-pobre-m2",
+    "sangre-pobre-m3",
+    "sangre-pobre-m4",
+    "sangre-pobre-h1",
+    "sangre-pobre-h2",
+    "sangre-pobre-h3",
+    "intercambio-m3",
+    "intercambio-h2"
+   ]
+  },
+  "S01-p16": {
+   "pages": [
+    "M02-C01, page 2",
+    "M02-C01, page 3"
+   ],
+   "kts": [
+    "circulacion-pulmonar",
+    "intercambio"
+   ],
+   "questions": [
+    "tabique-m4",
+    "circulacion-pulmonar-e1",
+    "circulacion-pulmonar-e2",
+    "circulacion-pulmonar-m1",
+    "circulacion-pulmonar-m2",
+    "circulacion-pulmonar-m3",
+    "circulacion-pulmonar-m4",
+    "circulacion-pulmonar-h1",
+    "circulacion-pulmonar-h2",
+    "intercambio-h3",
+    "circulacion-mayor-m3",
+    "circulacion-mayor-h2",
+    "circulacion-mayor-h3"
+   ]
+  },
+  "S01-p17": {
+   "pages": [
+    "M02-C01, page 3"
+   ],
+   "kts": [
+    "intercambio"
+   ],
+   "questions": [
+    "circulacion-pulmonar-m2",
+    "circulacion-pulmonar-h3",
+    "intercambio-e1",
+    "intercambio-e2",
+    "intercambio-m1",
+    "intercambio-m2",
+    "intercambio-m3",
+    "intercambio-m4",
+    "intercambio-h1",
+    "intercambio-h2",
+    "intercambio-h3"
+   ]
+  },
+  "S01-p18": {
+   "pages": [
+    "M02-C02, page 1"
+   ],
+   "kts": [
+    "sangre-rica"
+   ],
+   "questions": [
+    "auriculas-m1",
+    "valvula-mitral-m1",
+    "valvula-mitral-m2",
+    "venas-pulmonares-m3",
+    "sangre-rica-e1",
+    "sangre-rica-e2",
+    "sangre-rica-m1",
+    "sangre-rica-m2",
+    "sangre-rica-m4",
+    "sangre-rica-h1",
+    "sangre-rica-h2",
+    "sangre-rica-h3"
+   ]
+  },
+  "S01-p19": {
+   "pages": [
+    "M02-C02, page 1",
+    "M02-C02, page 2"
+   ],
+   "kts": [
+    "sangre-rica",
+    "circulacion-mayor"
+   ],
+   "questions": [
+    "sangre-rica-m2",
+    "sangre-rica-m4",
+    "circulacion-mayor-e1",
+    "circulacion-mayor-e2",
+    "circulacion-mayor-m1",
+    "circulacion-mayor-m2",
+    "circulacion-mayor-m3",
+    "circulacion-mayor-m4",
+    "circulacion-mayor-h2",
+    "circulacion-mayor-h3"
+   ]
+  },
+  "S01-p20": {
+   "pages": [
+    "M02-C02, page 3"
+   ],
+   "kts": [
+    "circuito-completo"
+   ],
+   "questions": [
+    "venas-cavas-h3",
+    "circulacion-mayor-h1",
+    "circuito-completo-e1",
+    "circuito-completo-e2",
+    "circuito-completo-m1",
+    "circuito-completo-m3",
+    "circuito-completo-m4",
+    "circuito-completo-h1",
+    "circuito-completo-h2",
+    "circuito-completo-h3"
+   ]
+  },
+  "S01-p21": {
+   "pages": [
+    "M03-C01, page 1"
+   ],
+   "kts": [
+    "sistole"
+   ],
+   "questions": [
+    "sistole-e1",
+    "sistole-e2",
+    "sistole-m1",
+    "sistole-m2",
+    "sistole-m3",
+    "sistole-m4",
+    "sistole-h1",
+    "sistole-h3",
+    "diastole-m2",
+    "diastole-h3",
+    "latido-h2"
+   ]
+  },
+  "S01-p22": {
+   "pages": [
+    "M03-C01, page 2"
+   ],
+   "kts": [
+    "diastole"
+   ],
+   "questions": [
+    "sistole-h3",
+    "diastole-e1",
+    "diastole-e2",
+    "diastole-m1",
+    "diastole-m2",
+    "diastole-m3",
+    "diastole-m4",
+    "diastole-h1",
+    "diastole-h2",
+    "diastole-h3",
+    "latido-h2"
+   ]
+  },
+  "S01-p23": {
+   "pages": [
+    "M03-C01, page 3"
+   ],
+   "kts": [
+    "latido"
+   ],
+   "questions": [
+    "sistole-h2",
+    "diastole-m2",
+    "diastole-h3",
+    "latido-e1",
+    "latido-e2",
+    "latido-m1",
+    "latido-m2",
+    "latido-m3",
+    "latido-m4",
+    "latido-h1",
+    "latido-h2",
+    "latido-h3"
+   ]
+  },
+  "S01-p24": {
+   "pages": [
+    "M03-C01, page 1",
+    "M03-C02, page 1"
+   ],
+   "kts": [
+    "sistole",
+    "pulso"
+   ],
+   "questions": [
+    "pulso-e1",
+    "pulso-e2",
+    "pulso-m1",
+    "pulso-m2",
+    "pulso-m3",
+    "pulso-m4",
+    "pulso-h1",
+    "pulso-h2"
+   ]
+  },
+  "S01-p25": {
+   "pages": [
+    "M03-C02, page 2"
+   ],
+   "kts": [
+    "frecuencia"
+   ],
+   "questions": [
+    "latido-m3",
+    "frecuencia-e2",
+    "frecuencia-m2",
+    "frecuencia-m4",
+    "frecuencia-h1",
+    "frecuencia-h2",
+    "frecuencia-h3"
+   ]
+  },
+  "S02": {
+   "pages": [
+    "M01-C02, page 2",
+    "M01-C03, page 1",
+    "M01-C03, page 3",
+    "M02-C01, page 2",
+    "M02-C02, page 3"
+   ],
+   "kts": [
+    "valvula-tricuspide",
+    "valvula-mitral",
+    "venas-cavas",
+    "arteria-pulmonar",
+    "circulacion-pulmonar",
+    "circuito-completo"
+   ],
+   "questions": [
+    "valvula-tricuspide-e1",
+    "valvula-tricuspide-m2",
+    "valvula-tricuspide-h3",
+    "valvula-mitral-m3",
+    "arteria-pulmonar-m1",
+    "arteria-pulmonar-h1",
+    "venas-pulmonares-h2",
+    "circuito-completo-e2",
+    "circuito-completo-m2"
+   ]
+  },
+  "S03-p1": {
+   "pages": [
+    "M03-C02, page 3"
+   ],
+   "kts": [],
+   "questions": [
+    "pulso-h3",
+    "frecuencia-m3"
+   ]
+  },
+  "S03-p2": {
+   "pages": [
+    "M03-C02, page 3"
+   ],
+   "kts": [],
+   "questions": [
+    "frecuencia-e1",
+    "frecuencia-m1",
+    "frecuencia-m3",
+    "frecuencia-m4",
+    "frecuencia-h2",
+    "frecuencia-h3"
+   ]
+  },
+  "S03-p3": {
+   "pages": [
+    "M03-C02, page 1",
+    "M03-C02, page 3"
+   ],
+   "kts": [
+    "pulso"
+   ],
+   "questions": [
+    "pulso-m2",
+    "pulso-m3",
+    "pulso-h1",
+    "pulso-h3",
+    "frecuencia-h1"
+   ]
+  }
+ }
+}

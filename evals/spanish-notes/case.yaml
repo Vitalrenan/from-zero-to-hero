@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: spanish-notes
+expected_outcome: |
+  The syllabus is in Spanish, and every topic comes from the notes.
+  It stops after the syllabus and asks for a yes.
+  No class, question or journey exists before the yes.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,20 @@
+# The Moon
+
+## Why we see it
+The Moon makes no light. It reflects the light of the Sun. Half of the Moon is always lit.
+
+## Why it changes
+The Moon goes around the Earth in about 27.3 days. From the Earth we see a different part of the lit half every day. These shapes are the phases.
+The phases repeat every 29.5 days. This is longer than one trip around the Earth, because the Earth also moves around the Sun, and the Moon must catch up.
+
+## The four main phases
+- New moon: the Moon is between the Earth and the Sun. We see the dark side.
+- First quarter: we see one half lit, about 7 days after the new moon.
+- Full moon: the Earth is between the Sun and the Moon. We see all of the lit half.
+- Last quarter: we see the other half lit, about 22 days after the new moon.
+Waxing = the lit part grows, from new moon to full moon. Waning = it gets smaller.
+
+## Eclipses
+Lunar eclipse: the shadow of the Earth falls on the Moon. Only at full moon.
+Solar eclipse: the Moon covers the Sun. Only at new moon.
+There is no eclipse every month, because the path of the Moon is tilted by about 5 degrees.

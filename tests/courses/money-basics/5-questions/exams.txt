@@ -1,0 +1,3 @@
+# M01-exam1 | module | M01 | 2026-12-27
+part: percentage-m4, interest-m4, interest-rate-m4, simple-interest-m4, simple-total-m4, compound-interest-m4, same-unit-m4, monthly-rate-m4, time-effect-m4
+part: compound-total-m4, period-m4, months-in-years-m4, starting-amount-m4, same-unit-h3, compound-total-h3, simple-or-compound-m4, simple-total-h3

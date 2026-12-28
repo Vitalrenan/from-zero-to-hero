@@ -1,0 +1,11 @@
+simple-interest vs compound-interest | S01-p6, S01-p12
+same: Both pay a percentage for time
+differs: Paid on | the starting amount | the starting amount and the earlier interest
+differs: 1,000 at 10%, 3 years | 1,300 | 1,331
+remember: "Interest on interest" is always compound
+
+simple-total vs compound-total | S01-p7, S01-p11
+same: Both give the money at the end
+differs: What you do | add the same interest for every period | multiply by (1 + rate) for every period
+differs: 1,000 at 10%, 3 years | 1,000 + 3 × 100 = 1,300 | 1,000 × 1.10^3 = 1,331
+remember: Simple adds, compound multiplies

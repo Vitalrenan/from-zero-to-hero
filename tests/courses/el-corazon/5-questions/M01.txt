@@ -1,0 +1,1281 @@
+# corazon
+
+id: corazon-e1 | easy | understand | S01-p1
+scene: cocinar
+? En una cocina, una bomba mueve el agua. ¿Qué mueve la bomba del corazón?
++ La sangre
+- self | El aire
+- intercambio | El oxígeno, sin sangre
+- self | La comida
+! El corazón es un músculo hueco. Funciona como una bomba e impulsa la sangre por todo el cuerpo.
+
+id: corazon-e2 | easy | remember | S01-p1
+scene: fútbol
+? El corazón no es tan grande como un balón de fútbol. ¿Qué tamaño tiene?
++ Como un puño
+- self | Como una cabeza
+- self | Como un dedo
+- self | Como un pie
+! El corazón es más o menos como tu puño.
+
+id: corazon-m1 | medium | apply | S01-p1
+scene: enfermería
+? Una paciente señala el lado izquierdo de su pecho y dice: «Todo mi corazón está aquí». ¿Qué le
+  explicas?
++ Está en el centro. Solo la punta mira a la izquierda
+- self | Está en el centro. Solo la punta mira a la derecha
+- self | Tiene razón: está todo en el lado izquierdo
+- lado-izquierdo | Tiene razón: el lado derecho está vacío
+! El corazón está en el centro del pecho. La punta mira hacia la izquierda.
+
+id: corazon-m2 | medium | analyze | S01-p1
+type: two
+scene: neutral
+? ¿Qué dos frases sobre el corazón son correctas?
++ Es un músculo hueco
++ Impulsa la sangre por todo el cuerpo
+- intercambio | Pone el oxígeno en la sangre
+- aorta | Es la arteria principal del cuerpo
+- self | Está en el lado derecho del pecho
+! Es un músculo y una bomba. El oxígeno entra en la sangre en los pulmones, no en el corazón.
+
+id: corazon-m3 | medium | analyze | S01-p1
+scene: neutral
+? ¿Por qué es importante que el corazón sea hueco?
++ Así entra la sangre, y él la empuja
+- self | Así pesa menos en el pecho
+- intercambio | Así entra el aire de los pulmones
+- tabique | Así se mezcla toda la sangre
+! Una bomba necesita espacio dentro: recibe la sangre y la impulsa.
+
+id: corazon-m4 | medium | apply | S01-p1
+scene: neutral
+exam: yes
+? Dibujas el corazón dentro de una persona. ¿Cómo tiene que ser el dibujo?
++ En el centro, como un puño, con la punta hacia la izquierda
+- self | En el centro, como un puño, con la punta hacia la derecha
+- self | A la izquierda, como una cabeza, con la punta hacia el centro
+- self | En el centro, como una cabeza, con la punta hacia abajo
+! Lugar: el centro del pecho. Tamaño: como un puño. La punta mira hacia la izquierda.
+
+id: corazon-h1 | hard | evaluate | S01-p2, S01-p3
+kts: corazon, lado-derecho, lado-izquierdo
+scene: Series médicas
+? En una serie, un médico dice: «El corazón es una bomba, y envía toda la sangre directamente al
+  cuerpo». ¿Qué falta en esta frase?
++ El lado derecho la envía a los pulmones
+- lado-izquierdo | El lado izquierdo la envía a los pulmones
+- lado-derecho | El lado derecho solo recibe, no envía
+- self | Nada: así trabaja una bomba
+! Es una bomba con dos lados. El derecho envía a los pulmones, el izquierdo a todo el cuerpo.
+
+id: corazon-h2 | hard | analyze | S01-p4
+kts: corazon, auriculas, ventriculos
+scene: neutral
+? Una bomba recibe y empuja. ¿Qué partes del corazón hacen cada trabajo?
++ Las aurículas reciben, y los ventrículos envían fuera
+- auriculas | Las aurículas envían fuera, y los ventrículos reciben
+- ventriculos | Los ventrículos hacen los dos trabajos, sin aurículas
+- self | Todo el corazón recibe y empuja, sin partes
+! Las aurículas están arriba y reciben la sangre. Los ventrículos están abajo y la envían.
+
+id: corazon-h3 | hard | evaluate | S01-p2, S01-p3
+kts: corazon, lado-derecho, lado-izquierdo
+scene: neutral
+exam: yes
+? Un libro dice: «El corazón es dos bombas en una». ¿Por qué tiene sentido?
++ Un lado envía a los pulmones, y el otro al cuerpo
+- lado-derecho | Un lado envía la sangre, y el otro solo la recibe
+- lado-izquierdo | Los dos lados envían la sangre al mismo lugar
+- self | El corazón tiene el tamaño de dos puños
+! Cada lado recibe la sangre de un lugar y la envía a otro. Son dos trabajos al mismo tiempo.
+
+# lado-derecho
+
+id: lado-derecho-e1 | easy | understand | S01-p2
+scene: Series médicas
+? En una serie, la doctora habla del lado derecho del corazón. ¿De dónde recibe la sangre?
++ Del cuerpo
+- lado-izquierdo | De los pulmones
+- tabique | Del lado izquierdo
+- aorta | De la aorta
+! El lado derecho recibe la sangre que vuelve del cuerpo y la envía a los pulmones.
+
+id: lado-derecho-e2 | easy | remember | S01-p2
+scene: correr
+? Después de correr, la sangre vuelve al lado derecho del corazón. ¿Cuánto oxígeno lleva?
++ Poco
+- lado-izquierdo | Mucho
+- self | Más que antes
+- self | Lo mismo que al salir
+! El cuerpo ya usó el oxígeno. Por eso la sangre vuelve con poco.
+
+id: lado-derecho-m1 | medium | apply | S01-p2
+scene: neutral
+? La sangre sale del lado derecho del corazón. ¿Adónde va?
++ A los pulmones
+- lado-izquierdo | A todo el cuerpo
+- tabique | Al lado izquierdo, por la pared
+- self | A las piernas
+! El lado derecho envía la sangre a los pulmones. El izquierdo la envía al cuerpo.
+
+id: lado-derecho-m2 | medium | analyze | S01-p2, S01-p15
+type: order
+scene: neutral
+? Ordena el camino de la sangre.
+1 El cuerpo usa el oxígeno
+2 La sangre llega al lado derecho
+3 El lado derecho la empuja
+4 La sangre llega a los pulmones
+! Primero vuelve del cuerpo con poco oxígeno. Después va a los pulmones.
+
+id: lado-derecho-m3 | medium | apply | S01-p2, S01-p5
+type: picture
+picture: S01-p5
+scene: enfermería
+? Enseñas este dibujo a un paciente. El lado con los números 1 y 2 es azul. ¿Por qué?
++ Su sangre tiene poco oxígeno
+- lado-izquierdo | Su sangre viene de los pulmones
+- self | Su sangre va a todo el cuerpo
+- corazon | No tiene sangre
+! 1 y 2 son el lado derecho. Recibe la sangre del cuerpo, con poco oxígeno.
+
+id: lado-derecho-m4 | medium | analyze | S01-p2, S01-p4
+scene: neutral
+exam: yes
+? Una cavidad recibe sangre con poco oxígeno. Otra la envía a los pulmones. ¿Dónde están las dos?
++ En el lado derecho
+- lado-izquierdo | En el lado izquierdo
+- auriculas | Arriba, una en cada lado
+- ventriculos | Abajo, una en cada lado
+! El lado derecho recibe del cuerpo y envía a los pulmones. Tiene una aurícula y un ventrículo.
+
+id: lado-derecho-h1 | hard | evaluate | S01-p2, S01-p3
+kts: lado-derecho, lado-izquierdo, corazon
+scene: enfermería
+? Un paciente pregunta: «¿Por qué el corazón no envía al cuerpo la sangre que llega al lado
+  derecho?» ¿Qué le contestas?
++ Tiene poco oxígeno: primero va a los pulmones
+- self | Viene de los pulmones, y vuelve allí
+- lado-izquierdo | El lado izquierdo no puede enviar sangre
+- corazon | El corazón le pone antes el oxígeno
+! La sangre del lado derecho viene del cuerpo. En los pulmones recibe oxígeno nuevo.
+
+id: lado-derecho-h2 | hard | analyze | S01-p2, S01-p4
+kts: lado-derecho, auriculas, ventriculos
+scene: neutral
+? ¿Qué frase describe bien las dos cavidades del lado derecho?
++ La aurícula recibe del cuerpo, y el ventrículo envía a los pulmones
+- auriculas | La aurícula envía a los pulmones, y el ventrículo recibe del cuerpo
+- self | La aurícula recibe de los pulmones, y el ventrículo envía al cuerpo
+- ventriculos | La aurícula y el ventrículo reciben la sangre del cuerpo
+! Arriba se recibe, abajo se envía. En el lado derecho: del cuerpo a los pulmones.
+
+id: lado-derecho-h3 | hard | evaluate | S01-p2, S01-p3
+kts: lado-derecho, lado-izquierdo, corazon
+scene: neutral
+exam: yes
+? En un dibujo, rojo es mucho oxígeno y azul es poco. Alguien pinta de rojo el lado derecho y de
+  azul el izquierdo. ¿Qué dices?
++ Está al revés: el derecho recibe del cuerpo
+- self | Está bien: el derecho recibe de los pulmones
+- lado-izquierdo | Está bien: el izquierdo recibe del cuerpo
+- corazon | Los dos son rojos: el corazón da el oxígeno
+! La sangre del cuerpo tiene poco oxígeno y llega al lado derecho. Ese lado es azul.
+
+# lado-izquierdo
+
+id: lado-izquierdo-e1 | easy | understand | S01-p3
+scene: correr
+? Corres, y tus piernas necesitan oxígeno. ¿Qué lado del corazón les envía la sangre?
++ El izquierdo
+- lado-derecho | El derecho
+- self | Los dos a la vez
+- corazon | Ninguno
+! El lado izquierdo envía la sangre a todo el cuerpo.
+
+id: lado-izquierdo-e2 | easy | remember | S01-p3
+scene: Series médicas
+? En una serie, una imagen muestra el lado izquierdo del corazón. ¿De dónde recibe la sangre?
++ De los pulmones
+- lado-derecho | Del cuerpo
+- aorta | De la aorta
+- tabique | Del lado derecho, por la pared
+! El lado izquierdo recibe la sangre que vuelve de los pulmones.
+
+id: lado-izquierdo-m1 | medium | apply | S01-p3
+scene: neutral
+? ¿Qué sangre encuentras en el lado izquierdo del corazón?
++ La que viene de los pulmones, con mucho oxígeno
+- lado-derecho | La que viene del cuerpo, con poco oxígeno
+- self | La que viene del cuerpo, con mucho oxígeno
+- self | La que viene de los pulmones, con poco oxígeno
+! En los pulmones la sangre recibe oxígeno. Después llega al lado izquierdo.
+
+id: lado-izquierdo-m2 | medium | analyze | S01-p3
+type: two
+scene: neutral
+? ¿Qué dos frases sobre el lado izquierdo son correctas?
++ Envía la sangre a todo el cuerpo
++ Su sangre tiene mucho oxígeno
+- lado-derecho | Recibe la sangre del cuerpo
+- lado-derecho | Envía la sangre a los pulmones
+- self | Recibe la sangre, pero no la envía
+! Recibe de los pulmones y envía a todo el cuerpo.
+
+id: lado-izquierdo-m3 | medium | apply | S01-p3
+scene: enfermería
+? Un paciente pregunta: «¿Qué parte del corazón lleva el oxígeno a mis manos?» ¿Qué contestas?
++ El lado izquierdo: envía la sangre a todo el cuerpo
+- lado-derecho | El lado derecho: envía la sangre a todo el cuerpo
+- self | Ninguna: el oxígeno llega de los pulmones a las manos
+- corazon | Los dos lados: cada uno a una mano
+! Las manos son una parte del cuerpo. El lado izquierdo les envía la sangre con mucho oxígeno.
+
+id: lado-izquierdo-m4 | medium | analyze | S01-p2, S01-p3
+scene: neutral
+exam: yes
+? La sangre pasa por el lado derecho y más tarde por el izquierdo. ¿Qué es diferente en el lado
+  izquierdo?
++ Lleva más oxígeno
+- self | Lleva menos oxígeno
+- corazon | Nada: el corazón es uno solo
+- lado-derecho | Va a los pulmones
+! Entre los dos lados están los pulmones. Allí la sangre recibe oxígeno.
+
+id: lado-izquierdo-h1 | hard | analyze | S01-p3, S01-p4
+kts: lado-izquierdo, auriculas, ventriculos
+scene: Series médicas
+? En una serie, la doctora sigue la sangre en una pantalla: «Ahora está en la aurícula izquierda».
+  ¿Qué viene después?
++ El ventrículo izquierdo, y después el cuerpo
+- auriculas | Directamente el cuerpo, desde la aurícula
+- ventriculos | El ventrículo derecho, y después el cuerpo
+- self | El ventrículo izquierdo, y después los pulmones
+! La aurícula recibe, el ventrículo del mismo lado envía. El lado izquierdo envía al cuerpo.
+
+id: lado-izquierdo-h2 | hard | evaluate | S01-p2, S01-p3
+kts: lado-izquierdo, lado-derecho, corazon
+scene: neutral
+? Un amigo dice: «Solo el lado izquierdo es importante, porque envía la sangre al cuerpo». ¿Qué le
+  contestas?
++ Sin el lado derecho, la sangre no llega a los pulmones
+- self | Tienes razón: el lado izquierdo trabaja solo
+- lado-derecho | El lado derecho también la envía al cuerpo
+- corazon | El corazón solo tiene un lado
+! El lado izquierdo recibe la sangre de los pulmones. Y allí la envía el lado derecho.
+
+id: lado-izquierdo-h3 | hard | analyze | S01-p2, S01-p3
+kts: lado-izquierdo, lado-derecho, corazon
+scene: neutral
+exam: yes
+? Tienes sangre de los dos lados del corazón. La muestra A tiene poco oxígeno, la muestra B tiene
+  mucho. ¿De qué lado viene cada una?
++ A del derecho, B del izquierdo
+- self | A del izquierdo, B del derecho
+- lado-derecho | Las dos del lado derecho
+- corazon | No se sabe: la sangre es igual en los dos
+! Derecho: viene del cuerpo, poco oxígeno. Izquierdo: viene de los pulmones, mucho oxígeno.
+
+# auriculas
+
+id: auriculas-e1 | easy | understand | S01-p4
+scene: Series médicas
+? En urgencias, una sala recibe a los pacientes. ¿Qué cavidades del corazón reciben la sangre?
++ Las aurículas
+- ventriculos | Los ventrículos
+- lado-derecho | Las dos del lado derecho
+- lado-izquierdo | Las dos del lado izquierdo
+! Las aurículas reciben la sangre. Los ventrículos la envían.
+
+id: auriculas-e2 | easy | remember | S01-p4
+scene: música
+? En una canción aprendes las partes del corazón. ¿Dónde están las aurículas?
++ Arriba
+- ventriculos | Abajo
+- self | En la punta
+- self | Fuera del corazón
+! Las aurículas son las dos cavidades de arriba. Los ventrículos están abajo.
+
+id: auriculas-m1 | medium | apply | S01-p4, S01-p18
+scene: neutral
+? La sangre vuelve de los pulmones al corazón. ¿En qué cavidad entra primero?
++ En la aurícula izquierda
+- lado-derecho | En la aurícula derecha
+- ventriculos | En el ventrículo izquierdo
+- ventriculos | En el ventrículo derecho
+! Las aurículas reciben. La de la izquierda recibe la sangre de los pulmones.
+
+id: auriculas-m2 | medium | analyze | S01-p4, S01-p5
+type: picture
+picture: S01-p5
+scene: neutral
+? Mira el dibujo. ¿Por qué dos números entra la sangre en el corazón?
++ 1 y 3
+- ventriculos | 2 y 4
+- lado-derecho | 1 y 2
+- lado-izquierdo | 3 y 4
+! 1 y 3 son las aurículas. Están arriba y reciben la sangre de las venas.
+
+id: auriculas-m3 | medium | analyze | S01-p4
+type: number
+scene: neutral
+? Cada lado del corazón tiene una aurícula y un ventrículo. ¿Cuántas cavidades reciben la sangre de
+  las venas?
+= 2
+! Son las dos aurículas, una en cada lado. Los ventrículos la reciben de ellas.
+
+id: auriculas-m4 | medium | apply | S01-p4, S01-p15
+scene: neutral
+exam: yes
+? La sangre vuelve del cuerpo con poco oxígeno. ¿En qué cavidad entra?
++ En la aurícula derecha
+- lado-izquierdo | En la aurícula izquierda
+- ventriculos | En el ventrículo derecho
+- ventriculos | En el ventrículo izquierdo
+! Las aurículas reciben. La derecha recibe la sangre del cuerpo.
+
+id: auriculas-h1 | hard | evaluate | S01-p4, S01-p2
+kts: auriculas, ventriculos, lado-derecho
+scene: enfermería
+? Una estudiante de enfermería dice: «La aurícula derecha envía la sangre a los pulmones». ¿Qué
+  corriges?
++ Ella recibe. El que envía es el ventrículo derecho
+- ventriculos | Ella recibe. El que envía es el ventrículo izquierdo
+- lado-derecho | Ella envía la sangre a todo el cuerpo
+- self | Nada: las aurículas envían la sangre
+! La aurícula derecha recibe la sangre del cuerpo. El ventrículo derecho la envía a los pulmones.
+
+id: auriculas-h2 | hard | analyze | S01-p4, S01-p3
+kts: auriculas, lado-derecho, lado-izquierdo
+scene: neutral
+? ¿En qué se diferencia la sangre de las dos aurículas?
++ A la derecha llega del cuerpo, y a la izquierda de los pulmones
+- lado-derecho | A la derecha llega de los pulmones, y a la izquierda del cuerpo
+- lado-izquierdo | A las dos llega del cuerpo, con poco oxígeno
+- self | En nada: las aurículas no reciben sangre
+! Las dos reciben, pero de lugares diferentes. Por eso cambia el oxígeno.
+
+id: auriculas-h3 | hard | analyze | S01-p4, S01-p3
+kts: auriculas, ventriculos, lado-izquierdo
+scene: neutral
+exam: yes
+? Una cavidad está arriba, y su sangre tiene mucho oxígeno. ¿Cuál es, y qué hace?
++ La aurícula izquierda: recibe la sangre de los pulmones
+- lado-izquierdo | La aurícula derecha: recibe la sangre de los pulmones
+- ventriculos | El ventrículo izquierdo: envía la sangre al cuerpo
+- self | La aurícula izquierda: envía la sangre al cuerpo
+! Arriba están las aurículas, y reciben. Mucho oxígeno: es el lado izquierdo.
+
+# ventriculos
+
+id: ventriculos-e1 | easy | understand | S01-p5
+scene: Series médicas
+? En una serie, la doctora señala la cavidad que envía la sangre a todo el cuerpo. ¿Cuál es?
++ El ventrículo izquierdo
+- lado-derecho | El ventrículo derecho
+- auriculas | La aurícula izquierda
+- auriculas | La aurícula derecha
+! El ventrículo izquierdo envía la sangre a todo el cuerpo. El derecho la envía a los pulmones.
+
+id: ventriculos-e2 | easy | remember | S01-p4
+scene: fútbol
+? En un equipo de fútbol, cada jugador tiene su tarea. ¿Cuál es la tarea de los ventrículos?
++ Enviar la sangre fuera del corazón
+- auriculas | Recibir la sangre de las venas
+- valvulas | Abrirse y cerrarse como puertas
+- tabique | Separar los dos lados
+! Los ventrículos son las dos cavidades de abajo. Envían la sangre fuera del corazón.
+
+id: ventriculos-m1 | medium | apply | S01-p4, S01-p2
+scene: neutral
+? La sangre está en el ventrículo derecho. ¿Cuál es su próximo lugar fuera del corazón?
++ Los pulmones
+- lado-izquierdo | Todo el cuerpo
+- auriculas | La aurícula derecha
+- tabique | El ventrículo izquierdo
+! El ventrículo derecho envía la sangre a los pulmones, para recibir oxígeno.
+
+id: ventriculos-m2 | medium | analyze | S01-p4, S01-p3
+type: two
+scene: neutral
+? ¿Qué dos frases sobre los ventrículos son correctas?
++ Están abajo
++ El izquierdo envía la sangre al cuerpo
+- auriculas | Reciben la sangre de las venas
+- lado-derecho | El derecho envía la sangre al cuerpo
+- self | El corazón tiene cuatro ventrículos
+! Hay dos ventrículos, abajo. El derecho envía a los pulmones, el izquierdo al cuerpo.
+
+id: ventriculos-m3 | medium | analyze | S01-p4, S01-p3
+scene: correr
+? Corres. Una cavidad envía la sangre con mucho oxígeno a tus piernas. ¿Cuál es, y dónde está?
++ El ventrículo izquierdo, abajo
+- auriculas | La aurícula izquierda, arriba
+- lado-derecho | El ventrículo derecho, abajo
+- self | El ventrículo izquierdo, arriba
+! Los ventrículos están abajo y envían. El izquierdo tiene la sangre con mucho oxígeno.
+
+id: ventriculos-m4 | medium | apply | S01-p5
+scene: neutral
+exam: yes
+? La sangre sale del corazón hacia los pulmones y hacia el cuerpo. ¿Qué cavidades la empujan?
++ Los dos ventrículos
+- auriculas | Las dos aurículas
+- lado-derecho | Solo el lado derecho
+- lado-izquierdo | Solo el lado izquierdo
+! Los ventrículos envían: el derecho a los pulmones, el izquierdo al cuerpo.
+
+id: ventriculos-h1 | hard | evaluate | S01-p4, S01-p2
+kts: ventriculos, auriculas, lado-izquierdo
+scene: Series médicas
+? En una serie, la doctora dice: «A los pulmones de este paciente llega muy poca sangre». ¿Qué
+  cavidad mira primero?
++ El ventrículo derecho
+- lado-izquierdo | El ventrículo izquierdo
+- auriculas | La aurícula derecha
+- self | La aurícula izquierda
+! El ventrículo derecho envía la sangre a los pulmones. El izquierdo la envía al cuerpo.
+
+id: ventriculos-h2 | hard | analyze | S01-p4, S01-p1
+kts: ventriculos, auriculas, corazon
+scene: neutral
+? ¿Por qué la fuerza de la bomba se nota sobre todo en los ventrículos?
++ Ellos empujan la sangre fuera del corazón
+- auriculas | Las aurículas empujan la sangre solo al cuerpo
+- self | Ellos reciben la sangre de todas las venas
+- corazon | El corazón solo tiene ventrículos
+! Las aurículas pasan la sangre al ventrículo. El ventrículo la envía a los pulmones o al cuerpo.
+
+id: ventriculos-h3 | hard | analyze | S01-p4, S01-p2
+kts: ventriculos, lado-derecho, lado-izquierdo
+scene: neutral
+exam: yes
+? Una cavidad está abajo y envía sangre con poco oxígeno. ¿Cuál es, y adónde la envía?
++ El ventrículo derecho, a los pulmones
+- lado-izquierdo | El ventrículo izquierdo, a los pulmones
+- lado-derecho | El ventrículo derecho, a todo el cuerpo
+- self | La aurícula derecha, a los pulmones
+! Abajo: es un ventrículo. Poco oxígeno: es el lado derecho, y ese envía a los pulmones.
+
+# valvulas
+
+id: valvulas-e1 | easy | understand | S01-p6
+scene: Series médicas
+? En urgencias hay una puerta de un solo sentido. ¿Qué parte del corazón funciona así?
++ Una válvula
+- tabique | El tabique
+- auriculas | Una aurícula
+- ventriculos | Un ventrículo
+! Las válvulas se abren para que pase la sangre y se cierran para que no vuelva.
+
+id: valvulas-e2 | easy | remember | S01-p6
+type: number
+scene: música
+? En una canción cuentas las partes del corazón. ¿Cuántas válvulas tiene?
+= 4
+! Son cuatro: tricúspide, mitral, pulmonar y aórtica.
+
+id: valvulas-m1 | medium | apply | S01-p6
+scene: neutral
+? La sangre pasó de la aurícula al ventrículo. Ahora la válvula se cierra. ¿Para qué?
++ Para que la sangre no vuelva a la aurícula
+- self | Para que entre más sangre de la aurícula
+- tabique | Para que la sangre de los dos lados no se mezcle
+- self | Para que la sangre no salga del corazón
+! Una válvula es una puerta de un solo sentido: se cierra para que la sangre no vuelva.
+
+id: valvulas-m2 | medium | analyze | S01-p7
+type: pairs
+scene: neutral
+? Une cada válvula con su lugar.
+= tricúspide :: entre la aurícula y el ventrículo derechos
+= mitral :: entre la aurícula y el ventrículo izquierdos
+= pulmonar :: entre el ventrículo derecho y la arteria pulmonar
+= aórtica :: entre el ventrículo izquierdo y la aorta
+! Dos válvulas están entre aurícula y ventrículo. Las otras dos están a la salida.
+
+id: valvulas-m3 | medium | analyze | S01-p6
+scene: enfermería
+? Un paciente tiene una válvula que no se cierra del todo. ¿Qué pasa con la sangre?
++ Una parte vuelve atrás
+- tabique | La de los dos lados se mezcla
+- self | Va más rápido hacia delante
+- corazon | No entra en el corazón
+! La válvula se cierra para que la sangre no vuelva. Si queda abierta, una parte vuelve.
+
+id: valvulas-m4 | medium | analyze | S01-p6
+scene: neutral
+exam: yes
+? ¿Qué hace una válvula cuando la sangre va hacia delante, y qué hace después?
++ Se abre, y después se cierra
+- self | Se cierra, y después se abre
+- self | Está siempre abierta
+- tabique | Está siempre cerrada
+! Se abre para que pase la sangre. Después se cierra para que no vuelva.
+
+id: valvulas-h1 | hard | evaluate | S01-p6, S01-p4
+kts: valvulas, auriculas, ventriculos
+scene: enfermería
+? Un paciente pregunta: «Cuando el ventrículo empuja la sangre, ¿por qué no vuelve a la aurícula?»
+  ¿Qué le contestas?
++ La válvula entre los dos se cierra
+- auriculas | La aurícula la empuja hacia abajo
+- ventriculos | El ventrículo no empuja, solo recibe
+- self | La válvula entre los dos se abre
+! El ventrículo empuja, y la puerta hacia la aurícula está cerrada. La sangre solo puede salir.
+
+id: valvulas-h2 | hard | analyze | S01-p7
+kts: valvulas, valvula-mitral, valvulas-de-salida
+scene: neutral
+? La sangre va de la aurícula izquierda hasta la salida del corazón. ¿Por qué válvulas pasa?
++ Por dos: la mitral y la aórtica
+- self | Por una: la mitral
+- valvula-mitral | Por dos: la tricúspide y la aórtica
+- valvulas-de-salida | Por dos: la mitral y la pulmonar
+! Lado izquierdo: la mitral está entre aurícula y ventrículo, la aórtica está a la salida.
+
+id: valvulas-h3 | hard | analyze | S01-p7
+kts: valvulas, valvula-tricuspide, valvulas-de-salida
+scene: neutral
+exam: yes
+? En el lado derecho, la sangre pasa por dos válvulas. ¿En qué orden?
++ Primero la tricúspide, después la pulmonar
+- self | Primero la pulmonar, después la tricúspide
+- valvula-tricuspide | Primero la mitral, después la pulmonar
+- valvulas-de-salida | Primero la tricúspide, después la aórtica
+! De la aurícula al ventrículo por la tricúspide. Del ventrículo a la arteria por la pulmonar.
+
+# valvula-tricuspide
+
+id: valvula-tricuspide-e1 | easy | understand | S01-p8, S02
+scene: música
+? Tres golpes en el tambor te recuerdan una válvula con tres valvas. ¿Cuál es?
++ La tricúspide
+- valvula-mitral | La mitral
+- valvulas-de-salida | La pulmonar
+- valvulas-de-salida | La aórtica
+! TRIcúspide = TRES valvas.
+
+id: valvula-tricuspide-e2 | easy | remember | S01-p8
+scene: Series médicas
+? En una serie, el médico busca la válvula tricúspide. ¿En qué lado del corazón está?
++ En el derecho
+- valvula-mitral | En el izquierdo
+- self | En los dos
+- tabique | En la pared del medio
+! La tricúspide está en el lado derecho. La mitral está en el izquierdo.
+
+id: valvula-tricuspide-m1 | medium | apply | S01-p7
+scene: neutral
+? La sangre pasa de la aurícula derecha al ventrículo derecho. ¿Qué válvula se abre?
++ La tricúspide
+- valvula-mitral | La mitral
+- valvulas-de-salida | La pulmonar
+- valvulas-de-salida | La aórtica
+! Entre la aurícula y el ventrículo derechos está la tricúspide.
+
+id: valvula-tricuspide-m2 | medium | apply | S01-p8, S02
+type: number
+scene: neutral
+? ¿Cuántas valvas tienen la tricúspide y la mitral juntas?
+= 5
+! La tricúspide tiene tres y la mitral dos: 3 + 2 = 5.
+calc: 3 + 2 = 5
+
+id: valvula-tricuspide-m3 | medium | analyze | S01-p7, S01-p8
+type: two
+scene: enfermería
+? Explicas la tricúspide a un paciente. ¿Qué dos frases son correctas?
++ Tiene tres valvas
++ Por ella pasa sangre con poco oxígeno
+- valvula-mitral | También se llama bicúspide
+- valvulas-de-salida | Está a la salida del ventrículo
+- valvula-mitral | Está en el lado izquierdo
+! Está en el lado derecho, y allí la sangre tiene poco oxígeno.
+
+id: valvula-tricuspide-m4 | medium | analyze | S01-p7, S01-p8
+type: word
+scene: neutral
+exam: yes
+? Una válvula está entre una aurícula y un ventrículo, en el lado de la sangre con poco oxígeno.
+  ¿Cómo se llama?
+= tricúspide
+= la tricúspide
+= válvula tricúspide
+= la válvula tricúspide
+! Poco oxígeno: es el lado derecho. Allí está la tricúspide.
+
+id: valvula-tricuspide-h1 | hard | evaluate | S01-p7, S01-p8
+kts: valvula-tricuspide, valvula-mitral, valvulas-de-salida, lado-derecho
+scene: Series médicas
+? En una serie, una parte de la sangre vuelve del ventrículo derecho a la aurícula derecha. Un médico
+  dice: «Es la mitral». ¿Qué dices tú?
++ No: es la tricúspide, del lado derecho
+- valvula-mitral | Sí: la mitral está en el lado derecho
+- valvulas-de-salida | No: es la pulmonar, entre aurícula y ventrículo
+- lado-derecho | No: es la tricúspide, del lado izquierdo
+! Entre la aurícula y el ventrículo derechos está la tricúspide. La mitral está en el otro lado.
+
+id: valvula-tricuspide-h2 | hard | analyze | S01-p6, S01-p7
+kts: valvula-tricuspide, valvulas, lado-derecho
+scene: neutral
+? ¿Qué sangre pasa por la tricúspide, y en qué sentido?
++ Con poco oxígeno, de la aurícula al ventrículo
+- lado-derecho | Con mucho oxígeno, de la aurícula al ventrículo
+- valvulas | Con poco oxígeno, en los dos sentidos
+- self | Con poco oxígeno, del ventrículo a los pulmones
+! Está en el lado derecho: poco oxígeno. Y es una puerta de un solo sentido, hacia el ventrículo.
+
+id: valvula-tricuspide-h3 | hard | evaluate | S02, S01-p8
+kts: valvula-tricuspide, valvula-mitral, valvulas
+scene: neutral
+exam: yes
+? Una amiga recuerda solo esto: «tri = tres, bi = dos». ¿Qué sabe con este truco?
++ Las valvas de cada una, pero no su lado
+- self | El lado de cada una, pero no sus valvas
+- valvula-mitral | Que la mitral tiene tres valvas
+- valvulas | Que el corazón tiene cinco válvulas
+! El nombre dice el número de valvas. El lado hay que aprenderlo: tricúspide derecha, mitral
+  izquierda.
+
+# valvula-mitral
+
+id: valvula-mitral-e1 | easy | remember | S01-p8
+scene: Series médicas
+? En una serie, el médico habla de la válvula bicúspide. ¿Cuál es?
++ La mitral
+- valvula-tricuspide | La tricúspide
+- valvulas-de-salida | La pulmonar
+- valvulas-de-salida | La aórtica
+! La mitral tiene dos valvas. Por eso se llama también bicúspide.
+
+id: valvula-mitral-e2 | easy | understand | S01-p7, S01-p8
+scene: fútbol
+? Como un defensa, la mitral cierra el camino de vuelta. ¿Entre qué partes está?
++ La aurícula y el ventrículo izquierdos
+- valvula-tricuspide | La aurícula y el ventrículo derechos
+- valvulas-de-salida | El ventrículo izquierdo y la aorta
+- tabique | El lado derecho y el izquierdo
+! La mitral está en el lado izquierdo, entre la aurícula y el ventrículo.
+
+id: valvula-mitral-m1 | medium | apply | S01-p18, S01-p7
+scene: neutral
+? La sangre con mucho oxígeno pasa de una aurícula a un ventrículo. ¿Por qué válvula?
++ Por la mitral
+- valvula-tricuspide | Por la tricúspide
+- valvulas-de-salida | Por la aórtica
+- valvulas-de-salida | Por la pulmonar
+! Mucho oxígeno: es el lado izquierdo. Allí está la mitral.
+
+id: valvula-mitral-m2 | medium | analyze | S01-p7, S01-p18
+type: order
+scene: neutral
+? Ordena el camino de la sangre en el lado izquierdo.
+1 Aurícula izquierda
+2 Válvula mitral
+3 Ventrículo izquierdo
+4 Válvula aórtica
+! La mitral es la entrada al ventrículo. La aórtica es la salida.
+
+id: valvula-mitral-m3 | medium | analyze | S01-p8, S02
+scene: música
+? Das tres golpes con la mano derecha y dos con la izquierda, para recordar dos válvulas. ¿Qué dicen
+  los dos golpes?
++ Mitral: dos valvas, lado izquierdo
+- valvula-tricuspide | Tricúspide: dos valvas, lado izquierdo
+- self | Mitral: dos valvas, lado derecho
+- valvulas | El corazón tiene dos válvulas
+! Mano derecha, tres golpes: la tricúspide. Mano izquierda, dos golpes: la mitral.
+
+id: valvula-mitral-m4 | medium | analyze | S01-p8
+scene: neutral
+exam: yes
+? La sangre vuelve del ventrículo izquierdo a la aurícula izquierda. ¿Qué válvula no cierra bien?
++ La mitral
+- valvula-tricuspide | La tricúspide
+- valvulas-de-salida | La aórtica
+- valvulas-de-salida | La pulmonar
+! La mitral está entre la aurícula y el ventrículo izquierdos. La tricúspide está en el lado derecho.
+
+id: valvula-mitral-h1 | hard | evaluate | S01-p6, S01-p8
+kts: valvula-mitral, valvulas, lado-izquierdo
+scene: enfermería
+? La mitral de un paciente no cierra bien. El ventrículo empuja la sangre. ¿Adónde va una parte, por
+  error?
++ A la aurícula izquierda
+- lado-izquierdo | A la aurícula derecha
+- self | Al ventrículo derecho
+- valvulas | A ningún lugar: una puerta abierta no cambia nada
+! La mitral está entre la aurícula y el ventrículo izquierdos. Si no cierra, la sangre vuelve allí.
+
+id: valvula-mitral-h2 | hard | analyze | S01-p7, S01-p9
+kts: valvula-mitral, valvula-tricuspide, valvulas-de-salida
+scene: neutral
+? ¿Qué tienen en común la mitral y la tricúspide, y no tienen las otras dos válvulas?
++ Están entre una aurícula y un ventrículo
+- valvulas-de-salida | Están a la salida de un ventrículo
+- valvula-tricuspide | Tienen tres valvas cada una
+- self | Están en el lado izquierdo del corazón
+! La mitral y la tricúspide están entre aurícula y ventrículo. La pulmonar y la aórtica, a la salida.
+
+id: valvula-mitral-h3 | hard | analyze | S01-p7
+kts: valvula-mitral, valvulas-de-salida, lado-izquierdo
+scene: neutral
+exam: yes
+? En el lado izquierdo hay dos válvulas. ¿Por cuál entra la sangre en el ventrículo, y por cuál sale?
++ Entra por la mitral, y sale por la aórtica
+- self | Entra por la aórtica, y sale por la mitral
+- valvulas-de-salida | Entra por la mitral, y sale por la pulmonar
+- lado-izquierdo | Entra por la tricúspide, y sale por la pulmonar
+! La mitral está entre la aurícula y el ventrículo. La aórtica está entre el ventrículo y la aorta.
+
+# valvulas-de-salida
+
+id: valvulas-de-salida-e1 | easy | understand | S01-p9
+scene: fútbol
+? Los jugadores salen del vestuario, y la puerta se cierra. ¿Qué evitan las válvulas de salida?
++ Que la sangre vuelva al ventrículo
+- valvula-mitral | Que la sangre vuelva a la aurícula
+- tabique | Que se mezcle la sangre de los dos lados
+- self | Que la sangre salga del corazón
+! La pulmonar y la aórtica están a la salida de los ventrículos. La sangre no vuelve.
+
+id: valvulas-de-salida-e2 | easy | remember | S01-p9
+scene: Series médicas
+? En una serie, la doctora habla de la válvula aórtica. ¿Dónde está?
++ A la salida del ventrículo izquierdo
+- self | A la salida del ventrículo derecho
+- valvula-mitral | A la entrada del ventrículo izquierdo
+- valvula-tricuspide | A la entrada del ventrículo derecho
+! Aórtica: a la salida del ventrículo izquierdo. Pulmonar: a la salida del derecho.
+
+id: valvulas-de-salida-m1 | medium | apply | S01-p7, S01-p9
+scene: neutral
+? La sangre sale del ventrículo derecho hacia los pulmones. ¿Por qué válvula pasa?
++ Por la pulmonar
+- self | Por la aórtica
+- valvula-tricuspide | Por la tricúspide
+- valvula-mitral | Por la mitral
+! El nombre dice por dónde sigue la sangre: por la arteria pulmonar.
+
+id: valvulas-de-salida-m2 | medium | apply | S01-p7, S01-p9
+type: word
+scene: neutral
+? La sangre pasa por una válvula y entra en la aorta. ¿Cómo se llama esta válvula?
+= aórtica
+= la aórtica
+= válvula aórtica
+= la válvula aórtica
+! La válvula aórtica está entre el ventrículo izquierdo y la aorta.
+
+id: valvulas-de-salida-m3 | medium | analyze | S01-p9
+type: two
+scene: enfermería
+? Una estudiante de enfermería busca las dos válvulas de salida. ¿Cuáles son?
++ La pulmonar
++ La aórtica
+- valvula-tricuspide | La tricúspide
+- valvula-mitral | La mitral
+- tabique | El tabique
+! Están a la salida de los ventrículos: la pulmonar en el derecho, la aórtica en el izquierdo.
+
+id: valvulas-de-salida-m4 | medium | analyze | S01-p7, S01-p9
+scene: neutral
+exam: yes
+? La sangre ya está en la aorta, pero una parte vuelve al ventrículo izquierdo. ¿Qué válvula no cierra
+  bien?
++ La aórtica
+- self | La pulmonar
+- valvula-mitral | La mitral
+- valvula-tricuspide | La tricúspide
+! La aórtica está entre el ventrículo izquierdo y la aorta. Evita que la sangre vuelva.
+
+id: valvulas-de-salida-h1 | hard | analyze | S01-p6, S01-p7
+kts: valvulas-de-salida, valvula-mitral, valvulas
+scene: Series médicas
+? En una serie, el ventrículo izquierdo se llena de sangre desde la aurícula. La sangre de antes ya
+  está en la aorta y no vuelve. ¿Cómo están las válvulas?
++ La mitral abierta, y la aórtica cerrada
+- self | La mitral cerrada, y la aórtica abierta
+- valvulas | Las dos abiertas
+- valvula-mitral | La tricúspide abierta, y la aórtica cerrada
+! La sangre entra por la mitral: está abierta. La de la aorta no vuelve: la aórtica está cerrada.
+
+id: valvulas-de-salida-h2 | hard | analyze | S01-p7, S01-p2
+kts: valvulas-de-salida, lado-derecho, lado-izquierdo
+scene: neutral
+? ¿Qué sangre pasa por cada válvula de salida?
++ Pulmonar: poco oxígeno. Aórtica: mucho oxígeno
+- lado-derecho | Pulmonar: mucho oxígeno. Aórtica: poco oxígeno
+- lado-izquierdo | Las dos: poco oxígeno
+- self | Ninguna: solo dejan pasar aire
+! La pulmonar está en el lado derecho, la aórtica en el izquierdo.
+
+id: valvulas-de-salida-h3 | hard | analyze | S01-p7
+kts: valvulas-de-salida, valvula-tricuspide, valvula-mitral
+scene: neutral
+exam: yes
+? Haces una tabla con las dos válvulas del lado derecho. ¿Cuáles escribes?
++ Tricúspide y pulmonar
+- self | Tricúspide y aórtica
+- valvula-tricuspide | Mitral y pulmonar
+- valvula-mitral | Tricúspide y mitral
+! Derecho: tricúspide y pulmonar. Izquierdo: mitral y aórtica.
+
+# tabique
+
+id: tabique-e1 | easy | understand | S01-p10
+scene: cocinar
+? Un plato tiene una pared en el medio: las dos salsas no se mezclan. ¿Qué parte del corazón es como
+  esa pared?
++ El tabique
+- valvulas | Una válvula
+- auriculas | Una aurícula
+- aorta | La aorta
+! El tabique es la pared entre el lado derecho y el izquierdo.
+
+id: tabique-e2 | easy | remember | S01-p10
+type: word
+scene: Series médicas
+? En una serie, la doctora mira la pared entre el lado derecho y el izquierdo del corazón. ¿Cómo se
+  llama?
+= tabique
+= el tabique
+! El tabique separa los dos lados del corazón.
+
+id: tabique-m1 | medium | apply | S01-p10
+scene: neutral
+? En el corazón hay sangre con poco y con mucho oxígeno. ¿Por qué no se mezclan?
++ El tabique separa los dos lados
+- valvulas | Las válvulas están siempre cerradas
+- auriculas | Las aurículas están arriba
+- self | La sangre con oxígeno va más rápido
+! El tabique es una pared entre el lado derecho y el izquierdo.
+
+id: tabique-m2 | medium | analyze | S01-p10
+scene: enfermería
+? El tabique de un paciente tiene un agujero pequeño. ¿Qué puede pasar?
++ Se mezcla la sangre de los dos lados
+- valvulas | La sangre vuelve del ventrículo a la aurícula
+- aorta | La sangre no puede salir por la aorta
+- self | Nada: el tabique no separa nada
+! El tabique separa la sangre con poco y con mucho oxígeno. Con un agujero, una parte pasa.
+
+id: tabique-m3 | medium | analyze | S01-p10
+type: two
+scene: neutral
+? ¿Qué dos frases sobre el tabique son correctas?
++ Es una pared
++ Está entre el lado derecho y el izquierdo
+- valvulas | Se abre para que pase la sangre
+- ventriculos | Envía la sangre al cuerpo
+- auriculas | Recibe la sangre de los pulmones
+! El tabique no se abre y no empuja. Solo separa los dos lados.
+
+id: tabique-m4 | medium | analyze | S01-p10, S01-p16
+scene: neutral
+exam: yes
+? ¿Cómo llega la sangre del lado derecho al lado izquierdo?
++ Por los pulmones
+- self | Por el tabique
+- valvulas | Por una válvula entre los dos lados
+- aorta | Por la aorta
+! El tabique cierra el camino directo. La sangre va del lado derecho a los pulmones, y de allí al
+  izquierdo.
+
+id: tabique-h1 | hard | evaluate | S01-p10, S01-p6
+kts: tabique, valvulas, lado-derecho
+scene: Series médicas
+? En una serie, un médico dice: «El tabique y las válvulas son lo mismo: cierran el camino de la
+  sangre». ¿Qué corriges?
++ Las válvulas se abren y se cierran. El tabique no
+- self | El tabique se abre y se cierra. Las válvulas no
+- valvulas | Nada: las válvulas también separan los dos lados
+- lado-derecho | El tabique está solo en el lado derecho
+! Una válvula deja pasar la sangre en un sentido. El tabique separa siempre los dos lados.
+
+id: tabique-h2 | hard | evaluate | S01-p10, S01-p3
+kts: tabique, lado-derecho, lado-izquierdo
+scene: neutral
+? Imagina un corazón sin tabique. ¿Qué sangre llega entonces al cuerpo?
++ Una mezcla, con menos oxígeno
+- lado-izquierdo | Solo la que tiene mucho oxígeno
+- lado-derecho | Solo la que tiene poco oxígeno
+- self | La misma: el tabique no cambia nada
+! Sin la pared se mezcla la sangre de los dos lados. Entonces al cuerpo llega menos oxígeno.
+
+id: tabique-h3 | hard | analyze | S01-p10, S01-p6
+kts: tabique, valvulas, lado-izquierdo
+scene: neutral
+exam: yes
+? Cuatro problemas del corazón. ¿Cuál viene del tabique?
++ Pasa sangre del lado izquierdo al derecho
+- valvulas | Vuelve sangre del ventrículo a la aurícula
+- lado-izquierdo | Llega poca sangre de los pulmones
+- self | Vuelve sangre de la aorta al ventrículo
+! El tabique separa los dos lados. Que la sangre no vuelva atrás es la tarea de las válvulas.
+
+# venas-cavas
+
+id: venas-cavas-e1 | easy | understand | S01-p11
+scene: correr
+? Corres, y la sangre de tus piernas vuelve al corazón. ¿Por qué vaso llega?
++ Por la vena cava inferior
+- self | Por la vena cava superior
+- venas-pulmonares | Por una vena pulmonar
+- aorta | Por la aorta
+! La cava inferior trae la sangre de la mitad de abajo del cuerpo.
+
+id: venas-cavas-e2 | easy | remember | S01-p11
+scene: enfermería
+? En una lámina, un paciente sigue las dos venas cavas con el dedo. ¿A qué cavidad llegan?
++ A la aurícula derecha
+- venas-pulmonares | A la aurícula izquierda
+- ventriculos | Al ventrículo derecho
+- ventriculos | Al ventrículo izquierdo
+! Las dos venas cavas llegan a la aurícula derecha.
+
+id: venas-cavas-m1 | medium | apply | S01-p11
+scene: neutral
+? La sangre de la cabeza vuelve al corazón. ¿Por qué vaso?
++ Por la vena cava superior
+- self | Por la vena cava inferior
+- venas-pulmonares | Por las venas pulmonares
+- arteria-pulmonar | Por la arteria pulmonar
+! La cabeza está en la mitad de arriba del cuerpo. Su sangre vuelve por la cava superior.
+
+id: venas-cavas-m2 | medium | analyze | S01-p11, S01-p13
+type: pairs
+scene: neutral
+? Une cada vaso con el lugar de donde trae la sangre.
+= cava superior :: la mitad de arriba del cuerpo
+= cava inferior :: la mitad de abajo del cuerpo
+= venas pulmonares :: los pulmones
+! Todas son venas: vuelven al corazón. Pero vienen de lugares diferentes.
+
+id: venas-cavas-m3 | medium | analyze | S01-p11, S01-p15
+scene: Series médicas
+? En una serie, un médico dice: «Las venas cavas llevan sangre con mucho oxígeno». ¿Qué falla?
++ Su sangre viene del cuerpo, con poco oxígeno
+- venas-pulmonares | Nada: su sangre viene de los pulmones
+- self | Su sangre va del corazón al cuerpo
+- arteria-pulmonar | Las venas cavas son arterias
+! El cuerpo ya usó el oxígeno. Por las cavas vuelve la sangre con poco.
+
+id: venas-cavas-m4 | medium | apply | S01-p11
+scene: neutral
+exam: yes
+? Dos venas grandes llegan a la aurícula derecha. ¿De dónde traen la sangre?
++ De todo el cuerpo
+- venas-pulmonares | De los pulmones
+- self | Solo de las piernas
+- aorta | Del ventrículo izquierdo
+! Son las venas cavas: la superior viene de la mitad de arriba, la inferior de la mitad de abajo.
+
+id: venas-cavas-h1 | hard | evaluate | S01-p11, S01-p5
+kts: venas-cavas, venas-pulmonares, auriculas
+scene: enfermería
+? Un paciente mira una lámina del corazón. Dos venas azules entran arriba, en el lado derecho.
+  ¿Cómo se las explicas?
++ Venas cavas: traen la sangre a la aurícula derecha
+- venas-pulmonares | Venas pulmonares: traen la sangre a la aurícula derecha
+- auriculas | Venas cavas: traen la sangre al ventrículo derecho
+- self | Venas cavas: llevan la sangre al cuerpo
+! Azul es poco oxígeno: la sangre viene del cuerpo. Las dos cavas llegan a la aurícula derecha.
+
+id: venas-cavas-h2 | hard | analyze | S01-p11, S01-p12
+kts: venas-cavas, arteria-pulmonar, lado-derecho
+scene: neutral
+? La cava superior y la arteria pulmonar llevan sangre con poco oxígeno. ¿Cómo las distingues?
++ La cava vuelve al corazón, y la arteria se aleja
+- self | La cava se aleja del corazón, y la arteria vuelve
+- arteria-pulmonar | La arteria pulmonar sale del lado izquierdo
+- lado-derecho | La cava llega al lado izquierdo
+! El oxígeno no te ayuda aquí. Mira el sentido: las venas vuelven, las arterias se alejan.
+
+id: venas-cavas-h3 | hard | analyze | S01-p20
+kts: venas-cavas, lado-derecho, arteria-pulmonar
+scene: neutral
+exam: yes
+? La sangre llega por las venas cavas y va a los pulmones. ¿Por dónde pasa?
++ Aurícula derecha, ventrículo derecho, arteria pulmonar
+- lado-derecho | Aurícula izquierda, ventrículo izquierdo, arteria pulmonar
+- arteria-pulmonar | Aurícula derecha, ventrículo derecho, venas pulmonares
+- self | Ventrículo derecho, aurícula derecha, arteria pulmonar
+! Las cavas llegan a la aurícula derecha. El ventrículo derecho envía la sangre por la arteria
+  pulmonar.
+
+# arteria-pulmonar
+
+id: arteria-pulmonar-e1 | easy | understand | S01-p12
+scene: Series médicas
+? En una serie, la doctora señala la arteria pulmonar. ¿Adónde lleva la sangre?
++ A los pulmones
+- aorta | A todo el cuerpo
+- venas-pulmonares | A la aurícula izquierda
+- venas-cavas | A la aurícula derecha
+! La arteria pulmonar sale del ventrículo derecho y va a los pulmones.
+
+id: arteria-pulmonar-e2 | easy | remember | S01-p12
+scene: correr
+? Un camino para correr se divide en dos. La arteria pulmonar también tiene dos ramas. ¿Para qué?
++ Una para cada pulmón
+- self | Una para la ida, una para la vuelta
+- aorta | Una para los brazos, una para las piernas
+- self | Una para cada lado del corazón
+! Tiene dos ramas: una para cada pulmón.
+
+id: arteria-pulmonar-m1 | medium | apply | S01-p12, S02
+scene: neutral
+? Un vaso se aleja del corazón y lleva sangre con poco oxígeno. ¿Cuál es?
++ La arteria pulmonar
+- aorta | La aorta
+- venas-cavas | La vena cava inferior
+- venas-pulmonares | Una vena pulmonar
+! Se aleja: es una arteria. Poco oxígeno: es la que va a los pulmones.
+
+id: arteria-pulmonar-m2 | medium | analyze | S01-p12
+type: two
+scene: neutral
+? ¿Qué dos frases sobre la arteria pulmonar son correctas?
++ Sale del ventrículo derecho
++ Lleva sangre con poco oxígeno
+- aorta | Es la arteria principal del cuerpo
+- venas-pulmonares | Trae la sangre de los pulmones
+- self | Va a un solo pulmón
+! ¡Ojo! Es una arteria, pero lleva sangre con poco oxígeno.
+
+id: arteria-pulmonar-m3 | medium | analyze | S01-p12
+scene: enfermería
+? Un compañero de enfermería dice: «Todas las arterias llevan mucho oxígeno». ¿Qué vaso muestra que no
+  es así?
++ La arteria pulmonar
+- aorta | La aorta
+- venas-pulmonares | Las venas pulmonares
+- venas-cavas | Las venas cavas
+! Es una arteria, porque se aleja del corazón. Pero su sangre tiene poco oxígeno.
+
+id: arteria-pulmonar-m4 | medium | apply | S01-p12
+scene: neutral
+exam: yes
+? La sangre sale del ventrículo derecho. ¿Por qué vaso va?
++ La arteria pulmonar
+- aorta | La aorta
+- venas-cavas | La vena cava
+- venas-pulmonares | Una vena pulmonar
+! Del ventrículo derecho sale la arteria pulmonar, hacia los pulmones. La aorta sale del izquierdo.
+
+id: arteria-pulmonar-h1 | hard | evaluate | S01-p12, S02
+kts: arteria-pulmonar, venas-pulmonares, aorta
+scene: Series médicas
+? En una serie, un médico ve un vaso con poco oxígeno que sale del corazón. Dice: «Poco oxígeno: es
+  una vena». ¿Tiene razón?
++ No: se aleja del corazón, y eso es una arteria
+- self | Sí: las arterias llevan siempre mucho oxígeno
+- venas-pulmonares | Sí: es una vena pulmonar
+- aorta | No: es la aorta, y lleva poco oxígeno
+! Lo que cuenta es el sentido. Las arterias se alejan del corazón, las venas vuelven.
+
+id: arteria-pulmonar-h2 | hard | analyze | S01-p7, S01-p12
+kts: arteria-pulmonar, ventriculos, valvulas-de-salida
+scene: neutral
+? ¿Cómo entra la sangre en la arteria pulmonar?
++ Del ventrículo derecho, por la válvula pulmonar
+- ventriculos | De la aurícula derecha, por la válvula pulmonar
+- valvulas-de-salida | Del ventrículo derecho, por la válvula aórtica
+- self | Del ventrículo izquierdo, por la válvula pulmonar
+! El ventrículo derecho empuja la sangre. A su salida está la válvula pulmonar.
+
+id: arteria-pulmonar-h3 | hard | analyze | S01-p12, S01-p13
+kts: arteria-pulmonar, venas-pulmonares, venas-cavas
+scene: neutral
+exam: yes
+? La arteria pulmonar y las venas pulmonares unen el corazón y los pulmones. ¿En qué se diferencian?
++ La arteria va con poco oxígeno, y las venas vuelven con mucho
+- self | La arteria va con mucho oxígeno, y las venas vuelven con poco
+- venas-pulmonares | Las dos llevan la sangre a los pulmones
+- venas-cavas | Las venas pulmonares traen la sangre del cuerpo
+! Ida a los pulmones: poco oxígeno. Vuelta de los pulmones: mucho oxígeno.
+
+# venas-pulmonares
+
+id: venas-pulmonares-e1 | easy | understand | S01-p13
+scene: Series médicas
+? Cuatro ambulancias llegan a la misma sala. Las venas pulmonares también son cuatro. ¿De dónde traen
+  la sangre?
++ De los pulmones
+- venas-cavas | De la mitad de arriba del cuerpo
+- venas-cavas | De la mitad de abajo del cuerpo
+- aorta | Del ventrículo izquierdo
+! Las venas pulmonares llevan la sangre de los pulmones a la aurícula izquierda.
+
+id: venas-pulmonares-e2 | easy | remember | S01-p13
+type: number
+scene: música
+? En una canción cuentas los vasos del corazón. ¿Cuántas venas pulmonares hay?
+= 4
+! Las venas pulmonares son cuatro. Las venas cavas son dos.
+
+id: venas-pulmonares-m1 | medium | apply | S01-p13
+scene: neutral
+? La sangre llega a la aurícula izquierda. ¿Por qué vasos?
++ Por las venas pulmonares
+- venas-cavas | Por las venas cavas
+- arteria-pulmonar | Por la arteria pulmonar
+- aorta | Por la aorta
+! Las venas pulmonares llevan la sangre de los pulmones a la aurícula izquierda.
+
+id: venas-pulmonares-m2 | medium | analyze | S01-p13
+scene: enfermería
+? Un compañero pinta de azul todas las venas de una lámina, porque azul es poco oxígeno. ¿Cuáles tiene
+  que pintar de rojo?
++ Las venas pulmonares
+- venas-cavas | Las venas cavas
+- self | Ninguna: las venas llevan siempre poco oxígeno
+- self | Todas: las venas llevan siempre mucho oxígeno
+! ¡Ojo! Son venas, pero llevan sangre con mucho oxígeno, porque viene de los pulmones.
+
+id: venas-pulmonares-m3 | medium | analyze | S01-p13, S01-p18
+type: order
+scene: neutral
+? Ordena el camino de la sangre desde los pulmones.
+1 Pulmones
+2 Venas pulmonares
+3 Aurícula izquierda
+4 Ventrículo izquierdo
+! Las venas vuelven al corazón y llegan a una aurícula. Después sigue el ventrículo.
+
+id: venas-pulmonares-m4 | medium | analyze | S01-p13, S01-p11
+scene: neutral
+exam: yes
+? ¿Qué tienen las venas pulmonares, y no tienen las venas cavas?
++ Sangre con mucho oxígeno
+- venas-cavas | Un camino hasta la aurícula derecha
+- self | Un camino que se aleja del corazón
+- arteria-pulmonar | Una rama para cada pulmón
+! Las venas pulmonares vienen de los pulmones. Las cavas vienen del cuerpo, con poco oxígeno.
+
+id: venas-pulmonares-h1 | hard | analyze | S01-p13, S01-p14
+kts: venas-pulmonares, lado-izquierdo, aorta
+scene: correr
+? Corres, y tus piernas necesitan oxígeno. ¿Por dónde va la sangre desde los pulmones?
++ Venas pulmonares, lado izquierdo, aorta
+- lado-izquierdo | Venas pulmonares, lado derecho, aorta
+- self | Arteria pulmonar, lado izquierdo, aorta
+- aorta | Venas pulmonares, lado izquierdo, venas cavas
+! Las venas pulmonares llevan la sangre al lado izquierdo. La aorta la reparte por el cuerpo.
+
+id: venas-pulmonares-h2 | hard | evaluate | S02, S01-p13
+kts: venas-pulmonares, venas-cavas, arteria-pulmonar
+scene: neutral
+? ¿Qué regla te dice siempre que un vaso es una vena?
++ Lleva la sangre hacia el corazón
+- venas-cavas | Lleva sangre con poco oxígeno
+- self | Lleva sangre con mucho oxígeno
+- arteria-pulmonar | Lleva la sangre fuera del corazón
+! Las venas VUELVEN al corazón. El oxígeno puede ser poco (cavas) o mucho (pulmonares).
+
+id: venas-pulmonares-h3 | hard | analyze | S01-p11, S01-p13
+kts: venas-pulmonares, venas-cavas, auriculas
+scene: neutral
+exam: yes
+? ¿Qué venas llegan a cada aurícula?
++ Derecha: dos cavas. Izquierda: cuatro pulmonares
+- venas-cavas | Derecha: cuatro cavas. Izquierda: dos pulmonares
+- auriculas | Derecha: cuatro pulmonares. Izquierda: dos cavas
+- self | Derecha: dos cavas. Izquierda: una pulmonar
+! Las cavas traen la sangre del cuerpo a la derecha. Las cuatro pulmonares, de los pulmones a la
+  izquierda.
+
+# aorta
+
+id: aorta-e1 | easy | understand | S01-p14
+scene: correr
+? En una carrera, todos salen por la misma avenida y después se reparten. ¿Qué vaso reparte la sangre a
+  todo el cuerpo?
++ La aorta
+- arteria-pulmonar | La arteria pulmonar
+- venas-cavas | La vena cava superior
+- venas-pulmonares | Una vena pulmonar
+! La aorta sale del ventrículo izquierdo y reparte la sangre con mucho oxígeno.
+
+id: aorta-e2 | easy | remember | S01-p14
+type: word
+scene: Series médicas
+? En una serie, la doctora pide una imagen de la arteria principal del cuerpo. ¿Cómo se llama?
+= aorta
+= la aorta
+! La aorta es la arteria principal del cuerpo.
+
+id: aorta-m1 | medium | apply | S01-p7, S01-p14
+scene: neutral
+? La sangre pasa por la válvula aórtica. ¿De dónde viene, y dónde entra?
++ Del ventrículo izquierdo, y entra en la aorta
+- arteria-pulmonar | Del ventrículo derecho, y entra en la aorta
+- auriculas | De la aurícula izquierda, y entra en la aorta
+- self | De la aorta, y entra en el ventrículo izquierdo
+! La válvula aórtica está entre el ventrículo izquierdo y la aorta, y solo se abre hacia fuera.
+
+id: aorta-m2 | medium | analyze | S01-p12, S01-p14
+type: two
+scene: neutral
+? ¿Qué dos vasos se alejan del corazón?
++ La aorta
++ La arteria pulmonar
+- venas-cavas | La vena cava superior
+- venas-cavas | La vena cava inferior
+- venas-pulmonares | Una vena pulmonar
+! Las arterias se ALEJAN del corazón. Las venas VUELVEN.
+
+id: aorta-m3 | medium | apply | S01-p14
+scene: enfermería
+? Un paciente pregunta: «¿Por qué vaso sale la sangre que llega a mis pies?» ¿Qué contestas?
++ Por la aorta, que sale del ventrículo izquierdo
+- self | Por la aorta, que sale del ventrículo derecho
+- arteria-pulmonar | Por la arteria pulmonar, que sale del corazón
+- venas-cavas | Por la vena cava inferior, que va a los pies
+! La aorta reparte la sangre por todo el cuerpo. La cava inferior la trae de vuelta.
+
+id: aorta-m4 | medium | analyze | S01-p14, S01-p3
+scene: neutral
+exam: yes
+? Un vaso sale del ventrículo izquierdo. ¿Qué sangre lleva, y adónde?
++ Con mucho oxígeno, a todo el cuerpo
+- arteria-pulmonar | Con poco oxígeno, a los pulmones
+- self | Con poco oxígeno, a todo el cuerpo
+- venas-pulmonares | Con mucho oxígeno, a la aurícula izquierda
+! Es la aorta. Reparte por el cuerpo la sangre que viene de los pulmones.
+
+id: aorta-h1 | hard | analyze | S01-p12, S01-p14
+kts: aorta, arteria-pulmonar, ventriculos
+scene: fútbol
+? Dos equipos salen del corazón: uno juega en los pulmones, el otro en todo el cuerpo. ¿Por dónde sale
+  cada uno?
++ Pulmones: arteria pulmonar. Cuerpo: aorta
+- self | Pulmones: aorta. Cuerpo: arteria pulmonar
+- arteria-pulmonar | Pulmones: venas pulmonares. Cuerpo: aorta
+- ventriculos | Los dos por la aorta: solo hay una salida
+! El ventrículo derecho sale por la arteria pulmonar, el izquierdo por la aorta.
+
+id: aorta-h2 | hard | analyze | S01-p11, S01-p14
+kts: aorta, venas-cavas, lado-izquierdo
+scene: neutral
+? La aorta y las venas cavas unen el corazón con el cuerpo. ¿Qué diferencia es correcta?
++ La aorta lleva mucho oxígeno, y las cavas traen poco
+- self | La aorta trae la sangre del cuerpo, y las cavas la llevan
+- venas-cavas | Las cavas y la aorta llevan la sangre al cuerpo
+- lado-izquierdo | La aorta y las cavas están en el lado izquierdo
+! Ida por la aorta, con mucho oxígeno. Vuelta por las cavas, con poco.
+
+id: aorta-h3 | hard | analyze | S01-p12, S01-p13, S01-p14
+kts: aorta, arteria-pulmonar, venas-pulmonares
+scene: neutral
+exam: yes
+? Vaso A: sale del corazón, poco oxígeno. Vaso B: sale del corazón, mucho oxígeno. Vaso C: vuelve al
+  corazón, mucho oxígeno. ¿Cuál es la aorta?
++ B
+- arteria-pulmonar | A
+- venas-pulmonares | C
+- self | Ninguno de los tres
+! La aorta es una arteria: sale. Y lleva mucho oxígeno. A es la arteria pulmonar, C una vena pulmonar.

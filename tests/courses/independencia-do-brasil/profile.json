@@ -1,0 +1,15 @@
+{
+  "career": ["dar aulas de História"],
+  "hobbies": [
+    {"name": "ler", "level": "deep"},
+    {"name": "cantar", "level": "light"},
+    {"name": "cozinhar", "level": "light"}
+  ],
+  "interests": [
+    {"name": "Novelas", "level": "deep"},
+    {"name": "música", "level": "light", "detail": "samba"},
+    {"name": "perfumes", "level": "light"},
+    {"name": "futebol", "level": "light"}
+  ],
+  "theme": "Novelas"
+}

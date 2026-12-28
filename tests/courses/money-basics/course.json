@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "name": "Money basics",
+  "language": "en",
+  "goal": "exam",
+  "exam_date": "2027-03-14",
+  "minutes_a_day": 20,
+  "port": 8770,
+  "approved": "2026-12-06"
+}

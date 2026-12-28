@@ -1,0 +1,11 @@
+{
+  "name": "from-zero-to-hero",
+  "displayName": "From Zero to Hero",
+  "version": "1.2.1",
+  "description": "Turns your own files (PDF, slides, Word, notes, photos) into a course with classes, questions and exams, and shows what you have really mastered. English, Spanish and Brazilian Portuguese.",
+  "author": { "name": "Vitalrenan", "url": "https://github.com/Vitalrenan" },
+  "homepage": "https://github.com/Vitalrenan/from-zero-to-hero",
+  "repository": "https://github.com/Vitalrenan/from-zero-to-hero",
+  "license": "MIT",
+  "keywords": ["study", "learning", "education", "quiz", "exam", "flashcards", "course", "spaced-repetition"]
+}

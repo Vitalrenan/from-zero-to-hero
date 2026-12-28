@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "name": "El corazón",
+  "language": "es",
+  "goal": "school",
+  "exam_date": null,
+  "minutes_a_day": 20,
+  "port": 8771,
+  "approved": "2026-12-06"
+}

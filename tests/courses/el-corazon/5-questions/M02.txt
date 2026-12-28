@@ -1,0 +1,548 @@
+# sangre-pobre
+
+id: sangre-pobre-e1 | easy | understand | S01-p15
+scene: correr
+? Corres, y tu cuerpo usa el oxígeno. ¿Qué lleva la sangre cuando vuelve?
++ Dióxido de carbono y poco oxígeno
+- sangre-rica | Mucho oxígeno, para los pulmones
+- self | Nada: vuelve vacía
+- self | Más oxígeno que antes
+! El cuerpo ya usó el oxígeno. La sangre lleva ahora dióxido de carbono.
+
+id: sangre-pobre-e2 | easy | remember | S01-p15
+scene: Series médicas
+? En una serie, la sangre con poco oxígeno vuelve al corazón. ¿Por qué vasos llega?
++ Por las venas cavas
+- venas-pulmonares | Por las venas pulmonares
+- aorta | Por la aorta
+- arteria-pulmonar | Por la arteria pulmonar
+! Vuelve por las venas cavas a la aurícula derecha.
+
+id: sangre-pobre-m1 | medium | apply | S01-p15
+scene: neutral
+? La sangre con poco oxígeno acaba de entrar en el corazón. ¿Dónde está?
++ En la aurícula derecha
+- sangre-rica | En la aurícula izquierda
+- ventriculos | En el ventrículo derecho
+- lado-izquierdo | En el ventrículo izquierdo
+! Las venas cavas la llevan a la aurícula derecha.
+
+id: sangre-pobre-m2 | medium | analyze | S01-p12, S01-p15
+type: two
+scene: neutral
+? ¿En qué dos vasos tiene la sangre poco oxígeno?
++ En las venas cavas
++ En la arteria pulmonar
+- sangre-rica | En las venas pulmonares
+- sangre-rica | En la aorta
+- self | En ninguna arteria ni en ninguna vena
+! Las cavas la traen del cuerpo. La arteria pulmonar la lleva a los pulmones, todavía con poco oxígeno.
+
+id: sangre-pobre-m3 | medium | analyze | S01-p15
+scene: enfermería
+? Un paciente pregunta por qué su sangre vuelve con menos oxígeno. ¿Qué contestas?
++ El cuerpo ya lo usó
+- intercambio | Los pulmones se lo quitaron
+- corazon | El corazón lo guardó
+- self | Se perdió en las venas cavas
+! El oxígeno se queda en el cuerpo, que lo usa. La sangre se lleva el dióxido de carbono.
+
+id: sangre-pobre-m4 | medium | analyze | S01-p15
+scene: neutral
+exam: yes
+? La sangre vuelve del cuerpo. ¿Qué lleva, y adónde llega?
++ Dióxido de carbono, a la aurícula derecha
+- self | Dióxido de carbono, a la aurícula izquierda
+- sangre-rica | Oxígeno nuevo, a la aurícula izquierda
+- self | Oxígeno nuevo, a la aurícula derecha
+! El cuerpo usó el oxígeno. La sangre vuelve por las cavas a la aurícula derecha.
+
+id: sangre-pobre-h1 | hard | evaluate | S01-p2, S01-p15
+kts: sangre-pobre, venas-cavas, lado-derecho
+scene: enfermería
+? Un paciente dice: «La sangre de las venas cavas puede ir otra vez al cuerpo, sin pasar por los
+  pulmones». ¿Qué le explicas?
++ No: tiene poco oxígeno, y el cuerpo lo necesita
+- venas-cavas | No: esa sangre viene de los pulmones
+- lado-derecho | Sí: el lado derecho la envía al cuerpo
+- self | Sí: el cuerpo no usa el oxígeno
+! El cuerpo ya usó su oxígeno. Primero el lado derecho la envía a los pulmones.
+
+id: sangre-pobre-h2 | hard | analyze | S01-p12, S01-p15
+kts: sangre-pobre, venas-cavas, arteria-pulmonar
+scene: neutral
+? La sangre va del cuerpo a los pulmones. ¿Qué vasos usa, y cómo es su oxígeno en el camino?
++ Cavas y arteria pulmonar, siempre con poco
+- self | Cavas y arteria pulmonar, siempre con mucho
+- arteria-pulmonar | Cavas y venas pulmonares, siempre con poco
+- venas-cavas | Aorta y arteria pulmonar, siempre con poco
+! El oxígeno nuevo entra en los pulmones. Hasta allí, la sangre tiene poco.
+
+id: sangre-pobre-h3 | hard | evaluate | S01-p12, S01-p15
+kts: sangre-pobre, arteria-pulmonar, aorta
+scene: neutral
+exam: yes
+? Alguien dice: «La sangre con poco oxígeno va siempre por venas». ¿Qué vaso demuestra que es falso?
++ La arteria pulmonar, porque lleva poco oxígeno
+- arteria-pulmonar | La arteria pulmonar, porque lleva mucho oxígeno
+- aorta | La aorta, porque lleva poco oxígeno
+- self | Ninguno, porque la frase es verdadera
+! La arteria pulmonar se aleja del corazón: es una arteria. Y su sangre tiene poco oxígeno.
+
+# circulacion-pulmonar
+
+id: circulacion-pulmonar-e1 | easy | understand | S01-p16
+scene: Series médicas
+? En un episodio, la sangre visita los pulmones y vuelve al corazón. ¿Cómo se llama este viaje?
++ Circulación pulmonar
+- circulacion-mayor | Circulación mayor
+- latido | Latido
+- pulso | Pulso
+! La circulación pulmonar va del corazón a los pulmones y vuelve.
+
+id: circulacion-pulmonar-e2 | easy | remember | S01-p16
+type: order
+scene: fútbol
+? Como un partido de ida y vuelta: ordena la circulación pulmonar.
+1 Ventrículo derecho
+2 Arteria pulmonar
+3 Pulmones
+4 Venas pulmonares
+5 Aurícula izquierda
+! Ida por la arteria pulmonar, vuelta por las venas pulmonares.
+
+id: circulacion-pulmonar-m1 | medium | apply | S01-p16
+scene: neutral
+? La circulación pulmonar empieza en el lado derecho del corazón. ¿Dónde termina?
++ En el lado izquierdo
+- circulacion-mayor | En el lado derecho
+- self | En los pulmones
+- aorta | En la aorta
+! Termina en la aurícula izquierda, con mucho oxígeno.
+
+id: circulacion-pulmonar-m2 | medium | analyze | S01-p16, S01-p17
+scene: neutral
+? ¿Qué cambia en la sangre durante la circulación pulmonar?
++ Gana oxígeno
+- circulacion-mayor | Pierde oxígeno
+- intercambio | Gana dióxido de carbono
+- self | Nada: solo cambia de lado
+! En los pulmones entra oxígeno en la sangre y sale dióxido de carbono.
+
+id: circulacion-pulmonar-m3 | medium | analyze | S01-p16
+type: picture
+picture: S01-p16
+scene: enfermería
+? Enseñas este dibujo a un paciente: primero cajas azules, después rojas. ¿Dónde recibe oxígeno la
+  sangre?
++ En los pulmones
+- self | En el ventrículo derecho
+- arteria-pulmonar | En la arteria pulmonar
+- auriculas | En la aurícula izquierda
+! Azul es poco oxígeno, rojo es mucho. El color cambia después de los pulmones.
+
+id: circulacion-pulmonar-m4 | medium | apply | S01-p16
+scene: neutral
+exam: yes
+? ¿Qué vasos usa la circulación pulmonar?
++ Ida: arteria pulmonar. Vuelta: venas pulmonares
+- self | Ida: venas pulmonares. Vuelta: arteria pulmonar
+- circulacion-mayor | Ida: aorta. Vuelta: venas cavas
+- venas-cavas | Ida: arteria pulmonar. Vuelta: venas cavas
+! La arteria se aleja del corazón. Las venas vuelven.
+
+id: circulacion-pulmonar-h1 | hard | evaluate | S01-p12, S01-p16
+kts: circulacion-pulmonar, arteria-pulmonar, sangre-pobre
+scene: Series médicas
+? En una serie, un vaso está cerrado: la sangre sale del ventrículo derecho y no llega a los
+  pulmones. ¿Qué vaso es, y qué no recibe esa sangre?
++ La arteria pulmonar. No recibe oxígeno
+- self | Una vena pulmonar. No recibe oxígeno
+- arteria-pulmonar | La aorta. No recibe oxígeno
+- sangre-pobre | La arteria pulmonar. No recibe dióxido de carbono
+! La arteria pulmonar es la ida a los pulmones. Allí la sangre recibe oxígeno.
+
+id: circulacion-pulmonar-h2 | hard | analyze | S01-p10, S01-p16
+kts: circulacion-pulmonar, tabique, lado-izquierdo
+scene: neutral
+? El tabique separa los dos lados del corazón. ¿Cómo llega entonces la sangre del derecho al
+  izquierdo?
++ Con la circulación pulmonar
+- tabique | Por una puerta en el tabique
+- lado-izquierdo | No llega: el izquierdo recibe otra sangre, del cuerpo
+- self | Con la aorta y las venas cavas
+! La circulación pulmonar sale del lado derecho y termina en el izquierdo.
+
+id: circulacion-pulmonar-h3 | hard | analyze | S01-p13, S01-p17
+kts: circulacion-pulmonar, venas-pulmonares, intercambio
+scene: neutral
+exam: yes
+? La sangre está ahora en las venas pulmonares. ¿Qué sabes de ella?
++ Ganó oxígeno y va a la aurícula izquierda
+- venas-pulmonares | Ganó oxígeno y va a la aurícula derecha
+- intercambio | Ganó dióxido de carbono y va a la aurícula izquierda
+- self | Todavía no pasó por los pulmones
+! Las venas pulmonares son la vuelta. La sangre ya pasó por los pulmones.
+
+# intercambio
+
+id: intercambio-e1 | easy | understand | S01-p17
+scene: enfermería
+? Un paciente respira. ¿Qué gas pasa de los pulmones a la sangre?
++ El oxígeno
+- self | El dióxido de carbono
+- self | Los dos gases
+- self | Ninguno
+! El oxígeno entra en la sangre. El dióxido de carbono sale.
+
+id: intercambio-e2 | easy | remember | S01-p17
+scene: correr
+? Corres y respiras. ¿Dónde pasa el oxígeno a la sangre?
++ En los capilares de los alvéolos
+- aorta | En las ramas de la aorta
+- auriculas | En las dos aurículas
+- valvulas | En las cuatro válvulas
+! Ocurre en los pulmones, en los capilares de los alvéolos.
+
+id: intercambio-m1 | medium | apply | S01-p17
+scene: neutral
+? La sangre llega a los pulmones con dióxido de carbono. ¿Qué pasa con este gas?
++ Sale de la sangre
+- self | Entra más en la sangre
+- sangre-pobre | Va con la sangre al cuerpo
+- self | Se queda en el corazón
+! En los pulmones, el dióxido de carbono sale de la sangre y el oxígeno entra.
+
+id: intercambio-m2 | medium | analyze | S01-p17
+type: pairs
+scene: neutral
+? ¿Qué pasa en los pulmones? Une las partes.
+= oxígeno :: entra en la sangre
+= dióxido de carbono :: sale de la sangre
+= capilares de los alvéolos :: el lugar del cambio
+! La sangre cambia un gas por otro.
+
+id: intercambio-m3 | medium | analyze | S01-p15, S01-p17
+scene: correr
+? Después de una carrera, tu sangre lleva mucho dióxido de carbono. ¿Dónde lo deja?
++ En los pulmones
+- sangre-pobre | En los músculos
+- corazon | En el corazón
+- aorta | En la aorta
+! El dióxido de carbono sale de la sangre en los alvéolos.
+
+id: intercambio-m4 | medium | analyze | S01-p17
+scene: neutral
+exam: yes
+? Comparas la sangre antes y después de los pulmones. ¿Cómo es después?
++ Más oxígeno, menos dióxido de carbono
+- self | Menos oxígeno, más dióxido de carbono
+- self | Más oxígeno, más dióxido de carbono
+- circulacion-pulmonar | Igual que antes, pero en otro lado
+! El oxígeno entra en la sangre, y el dióxido de carbono sale.
+
+id: intercambio-h1 | hard | evaluate | S01-p13, S01-p17
+kts: intercambio, venas-pulmonares, sangre-pobre
+scene: enfermería
+? Los pulmones de un paciente dejan pasar muy poco oxígeno a la sangre. ¿Cómo llega la sangre a la
+  aurícula izquierda?
++ Con poco oxígeno, por las venas pulmonares
+- self | Con mucho oxígeno, por las venas pulmonares
+- venas-pulmonares | Con poco oxígeno, por la arteria pulmonar
+- sangre-pobre | Con mucho oxígeno: el cuerpo no usa oxígeno
+! El camino es el mismo, pero falta el cambio en los alvéolos.
+
+id: intercambio-h2 | hard | analyze | S01-p15, S01-p17
+kts: intercambio, sangre-pobre
+scene: neutral
+? El oxígeno va de los pulmones al cuerpo. ¿Qué camino hace el dióxido de carbono?
++ Del cuerpo a los pulmones
+- self | De los pulmones al cuerpo, con el oxígeno
+- sangre-pobre | Se queda en el cuerpo
+- self | Solo del lado derecho al izquierdo
+! La sangre se lo lleva del cuerpo y lo deja en los pulmones.
+
+id: intercambio-h3 | hard | analyze | S01-p16, S01-p17
+kts: intercambio, circulacion-pulmonar, arteria-pulmonar
+scene: neutral
+exam: yes
+? ¿Entre qué dos vasos gana oxígeno la sangre?
++ Entre la arteria pulmonar y las venas pulmonares
+- circulacion-pulmonar | Entre la aorta y las venas cavas
+- arteria-pulmonar | Entre las venas cavas y la arteria pulmonar
+- self | Entre las venas pulmonares y la aorta
+! Entre estos dos vasos están los pulmones, con los alvéolos.
+
+# sangre-rica
+
+id: sangre-rica-e1 | easy | understand | S01-p18
+scene: Series médicas
+? Giro del episodio: la misma sangre lleva ahora mucho oxígeno. ¿De dónde viene?
++ De los pulmones
+- sangre-pobre | De las piernas
+- lado-derecho | Del ventrículo derecho
+- venas-cavas | De las venas cavas
+! En los pulmones recibió oxígeno. Llega por las venas pulmonares.
+
+id: sangre-rica-e2 | easy | remember | S01-p18
+scene: enfermería
+? En una lámina, la sangre con mucho oxígeno pasa al ventrículo izquierdo. ¿Por qué válvula?
++ Por la mitral
+- valvula-tricuspide | Por la tricúspide
+- valvulas-de-salida | Por la aórtica
+- valvulas-de-salida | Por la pulmonar
+! Pasa por la válvula mitral, de la aurícula al ventrículo izquierdo.
+
+id: sangre-rica-m1 | medium | apply | S01-p18
+scene: neutral
+? La sangre con mucho oxígeno acaba de entrar en el corazón. ¿En qué cavidad está?
++ En la aurícula izquierda
+- sangre-pobre | En la aurícula derecha
+- ventriculos | En el ventrículo izquierdo
+- lado-derecho | En el ventrículo derecho
+! Llega a la aurícula izquierda por las venas pulmonares.
+
+id: sangre-rica-m2 | medium | analyze | S01-p18, S01-p19
+type: order
+scene: neutral
+? Ordena el camino de la sangre con mucho oxígeno.
+1 Venas pulmonares
+2 Aurícula izquierda
+3 Válvula mitral
+4 Ventrículo izquierdo
+5 Aorta
+! De los pulmones al lado izquierdo, y por la aorta al cuerpo.
+
+id: sangre-rica-m3 | medium | analyze | S01-p13, S01-p14
+type: two
+scene: correr
+? Corres. ¿Qué dos vasos llevan sangre con mucho oxígeno?
++ La aorta
++ Las venas pulmonares
+- sangre-pobre | La cava superior
+- sangre-pobre | La cava inferior
+- arteria-pulmonar | La arteria pulmonar
+! Las venas pulmonares la traen de los pulmones. La aorta la reparte.
+
+id: sangre-rica-m4 | medium | analyze | S01-p18, S01-p19
+scene: neutral
+exam: yes
+? ¿Qué viaje hace la sangre mientras tiene mucho oxígeno?
++ De los pulmones al cuerpo
+- sangre-pobre | Del cuerpo a los pulmones
+- self | Del lado derecho a los pulmones
+- venas-cavas | Del cuerpo al lado derecho
+! En los pulmones gana el oxígeno. En el cuerpo lo deja.
+
+id: sangre-rica-h1 | hard | evaluate | S01-p10, S01-p18
+kts: sangre-rica, sangre-pobre, tabique
+scene: Series médicas
+? En una serie, el tabique tiene un agujero, y pasa sangre del lado derecho al izquierdo. ¿Cómo es la
+  sangre que va al cuerpo?
++ Tiene menos oxígeno de lo normal
+- self | Tiene más oxígeno de lo normal
+- tabique | Es normal: el tabique no separa la sangre
+- sangre-pobre | Es normal: la del lado derecho tiene mucho oxígeno
+! La sangre con poco oxígeno se mezcla con la otra. El tabique lo evita.
+
+id: sangre-rica-h2 | hard | analyze | S01-p13, S01-p18
+kts: sangre-rica, venas-pulmonares, valvula-mitral
+scene: neutral
+? ¿Qué camino hace la sangre con mucho oxígeno hasta el ventrículo izquierdo?
++ Venas pulmonares, aurícula izquierda, mitral
+- valvula-mitral | Venas pulmonares, aurícula izquierda, tricúspide
+- venas-pulmonares | Arteria pulmonar, aurícula izquierda, mitral
+- self | Venas cavas, aurícula derecha, mitral
+! Las venas pulmonares llegan a la aurícula izquierda. La mitral es la puerta al ventrículo.
+
+id: sangre-rica-h3 | hard | evaluate | S01-p10, S01-p18
+kts: sangre-rica, intercambio, lado-izquierdo
+scene: neutral
+exam: yes
+? ¿Por qué tiene mucho oxígeno la sangre del lado izquierdo?
++ Acaba de pasar por los alvéolos
+- lado-izquierdo | Acaba de volver del cuerpo
+- self | El ventrículo izquierdo le da oxígeno
+- intercambio | En los pulmones salió el oxígeno
+! En los alvéolos entra el oxígeno. Después la sangre llega a la aurícula izquierda.
+
+# circulacion-mayor
+
+id: circulacion-mayor-e1 | easy | understand | S01-p19
+scene: fútbol
+? Una eliminatoria: la ida por la aorta, la vuelta por las venas cavas. ¿Qué viaje de la sangre es?
++ La circulación mayor
+- circulacion-pulmonar | La circulación pulmonar
+- intercambio | El cambio de gases
+- latido | El latido
+! La circulación mayor va del corazón a todo el cuerpo y vuelve.
+
+id: circulacion-mayor-e2 | easy | remember | S01-p19
+type: order
+scene: Series médicas
+? En una serie, una pantalla muestra la circulación mayor. Ordénala.
+1 Ventrículo izquierdo
+2 Aorta
+3 Todo el cuerpo
+4 Venas cavas
+5 Aurícula derecha
+! Ida por la aorta, vuelta por las venas cavas.
+
+id: circulacion-mayor-m1 | medium | analyze | S01-p19
+scene: neutral
+? ¿Qué hace la sangre en la circulación mayor?
++ Sale con mucho oxígeno y vuelve con poco
+- circulacion-pulmonar | Sale con poco oxígeno y vuelve con mucho
+- self | Sale con poco oxígeno y vuelve con poco
+- self | Sale con mucho oxígeno y no vuelve
+! El cuerpo usa el oxígeno. Por eso la sangre vuelve con poco.
+
+id: circulacion-mayor-m2 | medium | apply | S01-p19
+scene: neutral
+? La circulación mayor sale del ventrículo izquierdo. ¿En qué cavidad termina?
++ En la aurícula derecha
+- circulacion-pulmonar | En la aurícula izquierda
+- self | En el ventrículo izquierdo
+- ventriculos | En el ventrículo derecho
+! Las venas cavas llevan la sangre a la aurícula derecha.
+
+id: circulacion-mayor-m3 | medium | analyze | S01-p16, S01-p19
+type: pairs
+scene: enfermería
+? Explicas los dos viajes de la sangre a un paciente. Une cada vaso con su parte.
+= arteria pulmonar :: ida a los pulmones
+= venas pulmonares :: vuelta de los pulmones
+= aorta :: ida a todo el cuerpo
+= venas cavas :: vuelta de todo el cuerpo
+! Ida por arterias, vuelta por venas, en los dos viajes.
+
+id: circulacion-mayor-m4 | medium | apply | S01-p19
+scene: neutral
+exam: yes
+? ¿Dónde empieza y dónde termina la circulación mayor?
++ Ventrículo izquierdo, aurícula derecha
+- circulacion-pulmonar | Ventrículo derecho, aurícula izquierda
+- self | Aurícula derecha, ventrículo izquierdo
+- self | Ventrículo izquierdo, aurícula izquierda
+! Sale por la aorta y vuelve por las venas cavas.
+
+id: circulacion-mayor-h1 | hard | analyze | S01-p20
+kts: circulacion-mayor, circulacion-pulmonar, lado-izquierdo
+scene: correr
+? Corres. La sangre está en las venas cavas, y tu pierna necesita oxígeno. ¿Qué pasa antes de que esa
+  sangre llegue a la pierna con oxígeno?
++ Va a los pulmones y pasa por el lado izquierdo
+- circulacion-pulmonar | Va directamente del lado derecho al izquierdo
+- lado-izquierdo | Va a los pulmones y sale por el lado derecho
+- self | Nada: las cavas la llevan a la pierna
+! Primero la circulación pulmonar, después la mayor, que sale del lado izquierdo.
+
+id: circulacion-mayor-h2 | hard | analyze | S01-p16, S01-p19
+kts: circulacion-mayor, circulacion-pulmonar, ventriculos
+scene: neutral
+? ¿Qué tienen en común la circulación pulmonar y la mayor?
++ Empiezan en un ventrículo y terminan en una aurícula
+- ventriculos | Empiezan en una aurícula y terminan en un ventrículo
+- circulacion-pulmonar | Llevan sangre con mucho oxígeno en la ida
+- self | Empiezan y terminan en el mismo lado
+! Los ventrículos envían y las aurículas reciben. Cada viaje cambia de lado.
+
+id: circulacion-mayor-h3 | hard | analyze | S01-p16, S01-p19
+kts: circulacion-mayor, circulacion-pulmonar, sangre-pobre
+scene: neutral
+exam: yes
+? En un viaje la sangre gana oxígeno, en el otro lo deja. ¿Qué es correcto?
++ Pulmonar: lo gana. Mayor: lo deja
+- self | Pulmonar: lo deja. Mayor: lo gana
+- circulacion-pulmonar | Pulmonar: no cambia. Mayor: lo deja
+- sangre-pobre | Pulmonar: lo gana. Mayor: no cambia
+! En los pulmones entra el oxígeno. El cuerpo lo usa.
+
+# circuito-completo
+
+id: circuito-completo-e1 | easy | understand | S01-p20
+type: number
+scene: correr
+? En un circuito para correr pasas varias veces por el mismo lugar. ¿Cuántas veces pasa la sangre por el
+  corazón en una vuelta completa?
+= 2
+! Primero por el lado derecho, después por el izquierdo.
+
+id: circuito-completo-e2 | easy | remember | S01-p20, S02
+scene: música
+? Un ritmo de cuatro tiempos: cuerpo, lado derecho… ¿Qué sigue?
++ Pulmones, lado izquierdo
+- self | Lado izquierdo, pulmones
+- circulacion-mayor | Aorta, cuerpo
+- venas-cavas | Venas cavas, pulmones
+! El cuerpo, el lado derecho, los pulmones, el lado izquierdo, y otra vez el cuerpo.
+
+id: circuito-completo-m1 | medium | analyze | S01-p20
+type: order
+scene: neutral
+? Ordena el circuito completo de la sangre.
+1 Las venas cavas la traen del cuerpo
+2 Pasa por el lado derecho
+3 Recibe oxígeno en los pulmones
+4 Pasa por el lado izquierdo
+5 La aorta la lleva al cuerpo
+! Y todo empieza otra vez.
+
+id: circuito-completo-m2 | medium | apply | S02
+type: word
+scene: neutral
+? En el cuaderno pone: cuerpo → AD → VD → pulmones → AI → VI → cuerpo. ¿Qué cavidad es VD?
+= ventrículo derecho
+= el ventrículo derecho
+! A es aurícula y V es ventrículo. D es derecho, I es izquierdo.
+
+id: circuito-completo-m3 | medium | analyze | S01-p20
+scene: enfermería
+? Un paciente pregunta: «¿Va la sangre directamente del lado derecho al izquierdo?» ¿Qué contestas?
++ No: antes pasa por los pulmones
+- circulacion-mayor | No: antes pasa por todo el cuerpo
+- tabique | Sí: pasa por el tabique
+- valvulas | Sí: pasa por una válvula
+! El tabique separa los dos lados. El camino va por los pulmones.
+
+id: circuito-completo-m4 | medium | apply | S01-p20
+scene: neutral
+exam: yes
+? La sangre está en el ventrículo izquierdo. ¿Qué viene después?
++ Aorta, cuerpo, venas cavas
+- circulacion-pulmonar | Arteria pulmonar, pulmones, venas pulmonares
+- self | Aorta, venas cavas, cuerpo
+- venas-cavas | Venas cavas, cuerpo, aorta
+! El ventrículo izquierdo la envía por la aorta. Vuelve por las cavas.
+
+id: circuito-completo-h1 | hard | evaluate | S01-p11, S01-p20
+kts: circuito-completo, venas-cavas, circulacion-pulmonar
+scene: Series médicas | medicamento
+? En una serie, un medicamento entra en la sangre de la cava inferior. ¿Adónde llega primero: a los
+  pulmones o a la cabeza?
++ A los pulmones, por el lado derecho
+- self | A la cabeza, por el lado izquierdo
+- venas-cavas | A la cabeza: la cava lleva la sangre hacia allí
+- circulacion-pulmonar | A los pulmones, por las venas pulmonares
+! La cava llega al lado derecho. Este envía la sangre a los pulmones, y solo después va al cuerpo.
+
+id: circuito-completo-h2 | hard | analyze | S01-p20
+kts: circuito-completo, circulacion-pulmonar, circulacion-mayor
+scene: neutral
+? ¿Por cuántas cavidades pasa la sangre en una vuelta completa, y cuántos viajes hace?
++ Cuatro cavidades, dos viajes
+- self | Dos cavidades, un viaje
+- circulacion-pulmonar | Cuatro cavidades, un viaje: solo al cuerpo
+- circulacion-mayor | Cuatro cavidades, un viaje: solo a los pulmones
+! Dos cavidades en cada lado, y dos viajes: el pulmonar y el mayor.
+
+id: circuito-completo-h3 | hard | analyze | S01-p20
+kts: circuito-completo, sangre-pobre, sangre-rica
+scene: neutral
+exam: yes
+? Sigues la sangre por aorta, venas cavas y venas pulmonares. ¿Cuánto oxígeno tiene en cada vaso?
++ Mucho, poco, mucho
+- self | Poco, mucho, poco
+- sangre-rica | Mucho, poco, poco
+- sangre-pobre | Mucho, mucho, mucho
+! El cuerpo usa el oxígeno antes de las cavas. Los pulmones lo dan antes de las venas pulmonares.

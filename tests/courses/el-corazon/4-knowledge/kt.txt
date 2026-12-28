@@ -1,0 +1,33 @@
+# id | name | type | needs | vs | with
+# M01-C01
+corazon | El corazón | concept | | |
+lado-derecho | El lado derecho | concept | corazon | lado-izquierdo |
+lado-izquierdo | El lado izquierdo | concept | corazon | lado-derecho |
+auriculas | Las aurículas | concept | corazon | ventriculos |
+ventriculos | Los ventrículos | concept | corazon | auriculas |
+# M01-C02
+valvulas | Las válvulas | concept | auriculas, ventriculos | |
+valvula-tricuspide | Válvula tricúspide | fact | valvulas, lado-derecho | valvula-mitral |
+valvula-mitral | Válvula mitral | fact | valvulas, lado-izquierdo | valvula-tricuspide |
+valvulas-de-salida | Válvulas pulmonar y aórtica | fact | valvulas | |
+tabique | El tabique | fact | lado-derecho, lado-izquierdo | |
+# M01-C03
+venas-cavas | Las venas cavas | fact | auriculas, lado-derecho | venas-pulmonares |
+arteria-pulmonar | La arteria pulmonar | fact | ventriculos, lado-derecho | aorta |
+venas-pulmonares | Las venas pulmonares | fact | auriculas, lado-izquierdo | venas-cavas |
+aorta | La aorta | fact | ventriculos, lado-izquierdo | arteria-pulmonar |
+# M02-C01
+sangre-pobre | Sangre con poco oxígeno | concept | corazon | sangre-rica |
+circulacion-pulmonar | Circulación pulmonar | concept | sangre-pobre, arteria-pulmonar | circulacion-mayor |
+intercambio | Oxígeno en los pulmones | concept | circulacion-pulmonar | |
+# M02-C02
+sangre-rica | Sangre con mucho oxígeno | concept | intercambio | sangre-pobre |
+circulacion-mayor | Circulación mayor | concept | sangre-rica, aorta | circulacion-pulmonar |
+circuito-completo | El circuito completo | how-to | circulacion-mayor | |
+# M03-C01
+sistole | La sístole | fact | ventriculos | diastole |
+diastole | La diástole | fact | ventriculos | sistole |
+latido | El latido | concept | sistole, diastole | |
+# M03-C02
+pulso | El pulso | concept | latido, aorta | |
+frecuencia | La frecuencia cardíaca | how-to | pulso | |

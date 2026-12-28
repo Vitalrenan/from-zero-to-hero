@@ -1,0 +1,1366 @@
+# percentage
+
+id: percentage-e1 | easy | understand | S01-p2
+scene: travelling
+? A hotel wants 10% of the price today. What does 10% mean?
++ 10 of every 100
+- self | 10 of every 1,000
+- self | 100 of every 10
+- self | Always exactly 10
+! "Percent" means "of every 100". So 10% is 10 of every 100.
+
+id: percentage-e2 | easy | remember | S01-p2
+scene: TV shows
+? A series lost 10% of its 1,000 viewers. How do you calculate 10% of 1,000?
++ 1,000 × 10 ÷ 100
+- self | 1,000 × 10
+- self | 1,000 ÷ 10 ÷ 100
+- self | 1,000 + 10
+! Multiply by the percentage, then divide by 100. The result is 100.
+calc: 1000 * 10 / 100 = 100
+
+id: percentage-m1 | medium | apply | S01-p2
+scene: cooking
+? A kitchen buys food for 2,000 a month. The price goes up by 5%. How much more does it pay?
++ 100
+- self | 5
+- self | 2,100
+- self | 1,000
+! 2,000 × 5 ÷ 100 = 100. The new price is 2,100, but the question is only about the difference.
+calc: 2000 * 5 / 100 = 100
+
+id: percentage-m2 | medium | apply | S01-p2
+type: number
+scene: neutral
+? How much is 3% of 4,000?
+= 120
+! 4,000 × 3 ÷ 100 = 120.
+calc: 4000 * 3 / 100 = 120
+
+id: percentage-m3 | medium | analyze | S01-p2
+scene: neutral
+? Which is more: 10% of 1,000, or 5% of 2,000?
++ Both are 100
+- self | 10% of 1,000, because 10 is more than 5
+- self | 5% of 2,000, because 2,000 is more
+- self | You cannot compare two percentages
+! 1,000 × 10 ÷ 100 = 100, and 2,000 × 5 ÷ 100 = 100. The amount counts, too.
+
+id: percentage-m4 | medium | apply | S01-p2
+scene: neutral
+exam: yes
+? A price of 800 goes up by 5%. What is the new price?
++ 840
+- self | 40
+- self | 805
+- self | 1,200
+! 5% of 800 is 40. The new price is 800 + 40 = 840.
+calc: 800 + 800 * 5 / 100 = 840
+
+id: percentage-h1 | hard | analyze | S01-p2, S01-p4
+kts: percentage, interest, interest-rate, starting-amount
+scene: business owner
+? A shop borrows 2,000. After one year it pays back 2,100. The owner writes four notes.
+  Which note is right?
++ Interest 100, rate 5% a year
+- percentage | Interest 100, rate 10% a year
+- interest | Interest 2,100, rate 5% a year
+- interest-rate | Interest 5, rate 100 a year
+! The shop pays 100 more than it got. 100 is 5% of 2,000.
+calc: (2100 - 2000) / 2000 * 100 = 5
+
+id: percentage-h2 | hard | evaluate | S01-p2, S01-p4
+kts: percentage, starting-amount, interest-rate
+scene: neutral
+? You can save in one of two accounts, for one year. Account A: 1,000 at 10% a year.
+  Account B: 2,000 at 4% a year. Which account brings more interest?
++ A: it brings 100, and B only 80
+- starting-amount | B: it starts with more money
+- percentage | B: it brings 800, and A only 100
+- interest-rate | The same: a rate says nothing about money
+! 10% of 1,000 is 100. 4% of 2,000 is 80. You need both the start and the rate.
+calc: 2000 * 4 / 100 = 80
+
+id: percentage-h3 | hard | evaluate | S01-p2, S01-p4
+kts: percentage, starting-amount, interest-rate
+scene: neutral
+exam: yes
+? You save 500 at 6% a year. Your friend saves 300 at 10% a year. Who gets more interest
+  after one year?
++ Nobody: both get 30
+- interest-rate | Your friend, because 10% is more than 6%
+- starting-amount | You, because 500 is more than 300
+- percentage | You: 300, and your friend only 30
+! 6% of 500 is 30, and 10% of 300 is 30, too.
+calc: 500 * 6 / 100 = 30
+
+# interest
+
+id: interest-e1 | easy | understand | S01-p3, S04
+scene: Formula 1
+? A racing team borrows money from a bank. What is the interest?
++ The price for using the money
+- starting-amount | The money that the team gets
+- period | The time until the next payment
+- interest-rate | The percentage in the contract
+! Interest is the price of using money for a time. The team pays it to the bank.
+
+id: interest-e2 | easy | remember | S01-p3
+scene: perfumes
+? A perfume shop has savings in the bank. Who pays the interest?
++ The bank, because it uses the money
+- self | The shop, because the money is safe there
+- self | The customers of the shop
+- self | Nobody: only loans have interest
+! Who uses the money of another person pays. Here the bank uses the money of the shop.
+
+id: interest-m1 | medium | apply | S01-p1, S01-p3
+scene: business owner
+? A shop gets 1,000 from a bank and pays back 1,100 in all. How much is the interest?
++ 100
+- self | 1,100
+- starting-amount | 1,000
+- self | 2,100
+! Interest is only what the shop pays more than it got: 1,100 − 1,000 = 100.
+calc: 1100 - 1000 = 100
+
+id: interest-m2 | medium | analyze | S01-p1, S01-p3
+type: two
+scene: neutral
+? Which two people get interest?
++ Somebody who lends money for a year
++ Somebody who has savings in a bank
+- self | Somebody who borrows money for a trip
+- self | Somebody who keeps coins at home
+- self | Somebody who pays back a loan
+! You get interest when another person or a bank uses your money. Who borrows pays it.
+
+id: interest-m3 | medium | analyze | S01-p1, S01-p3
+scene: neutral
+? You lend a friend 100. A year later you get back exactly 100. What is true?
++ The friend paid no interest
+- self | The interest was 100
+- starting-amount | The starting amount was 0
+- interest-rate | The rate was 100% a year
+! Interest is what comes back on top of the 100. Here nothing came on top.
+
+id: interest-m4 | medium | apply | S01-p1, S01-p3
+scene: neutral
+exam: yes
+? A bank uses your 500 for a year. Then it gives you 520. What do the 20 mean?
++ The bank paid 20 for using your money
+- self | You must pay 20 to the bank
+- starting-amount | Your starting amount was 20
+- interest-rate | The rate was 20% a year
+! You get your 500 back, and 20 more. This is the interest, the price for using your money.
+calc: 520 - 500 = 20
+
+id: interest-h1 | hard | analyze | S01-p3, S01-p4
+kts: interest, percentage, starting-amount
+scene: neutral
+? You borrow 1,000 and pay back 1,050 after a year. Your brother borrows 500 and pays back
+  550 after a year. Who paid the higher percentage?
++ Your brother: 50 is 10% of 500
+- interest | Nobody: both paid the same interest
+- starting-amount | You, because you borrowed more
+- percentage | You: 50 is 20% of 1,000
+! Both paid 50. For you it is 5% of 1,000, for your brother 10% of 500.
+calc: 50 / 500 * 100 = 10
+
+id: interest-h2 | hard | analyze | S01-p4, S01-p5
+kts: interest, starting-amount, interest-rate, period
+scene: neutral
+? Your sister wants to calculate the interest for the next years. What must the offer say?
++ The start, the rate, and how often interest is paid
+- period | Only the start and the rate: "1,000 at 10%"
+- interest-rate | Only the start and the time: "1,000 for 3 years"
+- starting-amount | Only the rate and the time: "10%, 3 years"
+! "1,000 at 10% a year" is complete: the start, the rate and the period.
+
+id: interest-h3 | hard | evaluate | S01-p2, S01-p3
+kts: interest, percentage, starting-amount
+scene: business owner
+exam: yes
+? A shop needs 2,000 for one year. The bank wants 5% interest. A friend wants 2,080 back.
+  Which is cheaper?
++ The friend: 80, and the bank takes 100
+- percentage | The bank: it takes only 10
+- interest | The bank: 5 is less than 80
+- starting-amount | The bank: 2,000 is less than 2,080
+! 5% of 2,000 is 100. The friend wants 2,080 − 2,000 = 80.
+calc: 2000 * 5 / 100 = 100
+
+# starting-amount
+
+id: starting-amount-e1 | easy | remember | S01-p4
+scene: business owner
+? A shop takes a loan. What is the starting amount?
++ The money that it gets at the beginning
+- interest | The price for using the money
+- interest-rate | The percentage for each period
+- self | All the money that it pays back
+! The starting amount is the money at the beginning.
+
+id: starting-amount-e2 | easy | understand | S01-p4
+type: number
+scene: travelling
+? An offer for a trip says: "1,000 at 10% a year". How much is the starting amount?
+= 1000
+! 1,000 is the money at the beginning. 10% is the rate.
+
+id: starting-amount-m1 | medium | apply | S01-p4, S01-p2
+scene: travelling
+? You borrow money for a trip at 10% a year. The interest of the first year is 50. How much
+  did you borrow?
++ 500
+- interest | 50
+- percentage | 5
+- self | 550
+! 10% of 500 is 50. So the starting amount was 500.
+calc: 50 / 0.10 = 500
+
+id: starting-amount-m2 | medium | analyze | S01-p4
+scene: neutral
+? You put 1,000 in an account. In December the bank adds 100. How much was the starting
+  amount?
++ 1,000
+- interest | 100
+- self | 1,100
+- self | 900
+! The starting amount is the money at the beginning. The 100 are interest.
+
+id: starting-amount-m3 | medium | analyze | S01-p4, S01-p6
+type: two
+scene: neutral
+? Which two sentences about the starting amount are true?
++ It is the money at the beginning
++ The first interest is calculated on it
+- interest-rate | It is a percentage for each period
+- interest | It is the price for using money
+- period | It is the time between two payments
+! At the beginning there is only the starting amount. So the first interest comes from it.
+
+id: starting-amount-m4 | medium | apply | S01-p4, S01-p2
+type: number
+scene: neutral
+exam: yes
+? An account pays 5% a year. In the first year it brings 20 of interest. How much was the
+  starting amount?
+= 400
+! 5% of 400 is 20: 400 × 5 ÷ 100 = 20.
+calc: 20 / 0.05 = 400
+
+id: starting-amount-h1 | hard | analyze | S01-p4, S01-p2
+kts: starting-amount, interest-rate, percentage
+scene: neutral
+? Two accounts bring 60 of interest in the first year. Account A pays 6% a year, account B
+  pays 3% a year. Which one started with more money?
++ B, with 2,000. A started with 1,000
+- interest-rate | A, because its rate is higher
+- self | Both with the same: the interest is the same
+- percentage | B, with 180. A started with 360
+! 3% of 2,000 is 60, and 6% of 1,000 is 60. A lower rate needs more money for the same interest.
+calc: 60 / 0.03 = 2000
+
+id: starting-amount-h2 | hard | evaluate | S01-p4, S01-p2
+kts: starting-amount, percentage, interest
+scene: business owner
+? A shop wants to get 90 of interest in one year. The bank pays 3% a year. The shop has
+  2,000. What is right?
++ It needs 1,000 more in the account
+- percentage | It has enough: 3% of 2,000 is 600
+- interest | It needs 90 more in the account
+- self | It needs 3,000 more in the account
+! 3% of 3,000 is 90. The shop has 2,000, so 1,000 is missing.
+calc: 90 / 0.03 - 2000 = 1000
+
+id: starting-amount-h3 | hard | analyze | S01-p4, S01-p2
+kts: starting-amount, percentage, interest
+scene: neutral
+exam: yes
+? After one year you have 1,050 in your account. The bank paid 5% interest. How much was in
+  the account at the beginning?
++ 1,000
+- percentage | 997.50
+- interest | 50
+- self | 1,050
+! 1,000 and 5% of 1,000 are 1,050. The 5% belong to the start, not to the 1,050.
+calc: 1050 / 1.05 = 1000
+
+# interest-rate
+
+id: interest-rate-e1 | easy | understand | S01-p4, S04
+scene: perfumes
+? A perfume shop reads in an offer: "10% a year". What is this?
++ The interest rate
+- starting-amount | The starting amount
+- period | The number of periods
+- interest | The interest in money
+! The interest rate is the percentage for each period. Here the period is a year.
+
+id: interest-rate-e2 | easy | remember | S01-p4, S01-p5
+type: pairs
+scene: TV shows
+? You read an offer during a TV show. Match the word and its meaning.
+= starting amount :: the money at the beginning
+= interest rate :: the percentage for each period
+= period :: a month or a year
+! These three words are in every offer.
+
+id: interest-rate-m1 | medium | apply | S01-p4, S01-p2
+scene: neutral
+? You save 1,000 and get 40 of interest in the first year. What is the interest rate?
++ 4% a year
+- percentage | 40% a year
+- interest | 40 a year
+- starting-amount | 1,000 a year
+! 40 of 1,000 is 4 of every 100. So the rate is 4% a year.
+calc: 40 / 1000 * 100 = 4
+
+id: interest-rate-m2 | medium | analyze | S01-p4, S01-p5
+scene: Formula 1
+? A racing team borrows 1,000. The contract says "10% interest", and nothing more. What must
+  the team still ask?
++ "10% every month, or every year?"
+- self | Nothing: "10%" is complete
+- percentage | "10% of which amount?"
+- interest | "Who pays the interest, the team or you?"
+! A rate belongs to a period. 10% every month costs much more than 10% every year.
+
+id: interest-rate-m3 | medium | apply | S01-p4, S01-p2
+type: number
+scene: neutral
+? An account starts with 500. After one year the bank adds 10 of interest. What is the rate,
+  in percent a year?
+= 2
+! 10 of 500 is 2 of every 100: 2% a year.
+calc: 10 / 500 * 100 = 2
+
+id: interest-rate-m4 | medium | apply | S01-p4, S01-p2
+scene: neutral
+exam: yes
+? You borrow 2,000 for one year and pay 100 of interest. What is the interest rate?
++ 5% a year
+- percentage | 20% a year
+- interest | 100 a year
+- starting-amount | 2,000 a year
+! 100 of 2,000 is 5 of every 100.
+calc: 100 / 2000 * 100 = 5
+
+id: interest-rate-h1 | hard | evaluate | S01-p4, S01-p2
+kts: interest-rate, interest, starting-amount, percentage
+scene: business owner
+? A shop compares two loans for one year. Loan A: 800, with 40 of interest. Loan B: 1,500,
+  with 60 of interest. Which loan has the lower rate?
++ B: 4% a year. A has 5%
+- interest | A: 40 is less than 60
+- starting-amount | A: 800 is less than 1,500
+- percentage | A: 20% a year. B has 25%
+! 40 of 800 is 5%. 60 of 1,500 is 4%. The rate compares loans of different sizes.
+calc: 60 / 1500 * 100 = 4
+
+id: interest-rate-h2 | hard | analyze | S01-p4, S01-p5
+kts: interest-rate, period, percentage
+scene: neutral
+? You save 1,000. Bank A pays 2% every month. Bank B pays 10% every year. Which bank has
+  paid more after the first month?
++ A: 20. B has paid nothing yet
+- self | B: 100, because 10% is more than 2%
+- period | Both have paid once: B 100, and A 20
+- percentage | A: 200. B has paid nothing yet
+! 2% of 1,000 is 20, after one month. The first period of bank B ends after a year.
+calc: 1000 * 2 / 100 = 20
+
+id: interest-rate-h3 | hard | evaluate | S01-p4, S01-p2
+kts: interest-rate, interest, starting-amount, percentage
+scene: neutral
+exam: yes
+? In one year, one account grew from 400 to 420. Another account grew from 1,000 to 1,030.
+  Which account has the higher rate?
++ The first one: 5%. The second one has 3%
+- interest | The second one: 30 is more than 20
+- starting-amount | The second one: 1,000 is more than 400
+- percentage | The second one: 30%. The first one has 20%
+! 20 of 400 is 5 of every 100. 30 of 1,000 is 3 of every 100.
+calc: 20 / 400 * 100 = 5
+
+# period
+
+id: period-e1 | easy | understand | S01-p5
+scene: Formula 1
+? A racing team gets interest from its bank every month. How long is one period?
++ One month
+- self | One year
+- self | The whole time of the contract
+- interest-rate | It depends on the percentage
+! A period is the time between two interest payments. Here it is a month.
+
+id: period-e2 | easy | remember | S01-p5, S04
+type: word
+scene: TV shows
+? Between two episodes there is a week. What is the time between two interest payments
+  called?
+= period
+= a period
+= the period
+! A period is the time between two interest payments: a month or a year.
+
+id: period-m1 | medium | apply | S01-p5
+type: number
+scene: neutral
+? An account pays interest every month. How many periods are there in 2 years?
+= 24
+! Every month is one period, and 2 years have 24 months.
+calc: 2 * 12 = 24
+
+id: period-m2 | medium | apply | S01-p5
+scene: cooking
+? A kitchen has a loan for 3 years. It pays interest once a year. How many periods does the
+  loan have?
++ 3
+- self | 1
+- self | 36
+- interest-rate | It depends on the rate
+! Interest once a year means: one year is one period. So 3 years are 3 periods.
+
+id: period-m3 | medium | analyze | S01-p5
+type: two
+scene: neutral
+? Which two offers have exactly 2 periods?
++ Interest every year, for 2 years
++ Interest every month, for 2 months
+- self | Interest every month, for 2 years
+- self | Interest every year, for 1 year
+- self | Interest every month, for half a year
+! Count the interest payments, not the years: both offers pay interest two times.
+
+id: period-m4 | medium | analyze | S01-p5
+scene: neutral
+exam: yes
+? Two accounts run for 2 years. Account A pays interest every year, account B every month.
+  What is true?
++ A has 2 periods, and B has 24
+- self | Both have 2 periods
+- self | Both have 24 periods
+- self | A has 24 periods, and B has 2
+! The time is the same, but the number of interest payments is not: 2 and 24.
+
+id: period-h1 | hard | analyze | S01-p5, S01-p2
+kts: period, percentage, interest-rate
+scene: neutral
+? You lend 1,000 at 1% a month. Your friend pays you the interest every month. How much
+  interest do you have after 3 months?
++ 30
+- period | 10
+- percentage | 300
+- interest-rate | 3
+! 1% of 1,000 is 10. Three months are 3 periods: 3 × 10 = 30.
+calc: 3 * 1000 * 1 / 100 = 30
+
+id: period-h2 | hard | analyze | S01-p5, S01-p2
+kts: period, percentage, interest
+scene: business owner
+? A shop borrows 1,000 at 2% a month and pays the interest every month. When has it paid 60
+  of interest?
++ After 3 months
+- period | After 3 years
+- percentage | After 30 months
+- interest | After 1 month
+! 2% of 1,000 is 20 every month. 3 × 20 = 60.
+calc: 60 / (1000 * 2 / 100) = 3
+
+id: period-h3 | hard | evaluate | S01-p5, S01-p2
+kts: period, interest-rate, percentage
+scene: neutral
+exam: yes
+? You lend 1,000 for one year and take the interest out every time. Offer A pays 1% every
+  month, offer B pays 3% every year. Which one brings more?
++ A: 120. B brings 30
+- interest-rate | B: 3% is more than 1%
+- period | B: 30. A brings 10
+- percentage | A: 1,200. B brings 300
+! Offer A pays 10 in each of the 12 months: 120. Offer B pays 30 once.
+calc: 12 * 1000 * 1 / 100 = 120
+
+# simple-interest
+
+id: simple-interest-e1 | easy | understand | S01-p6
+scene: cooking
+? A restaurant borrows 1,000 for an oven, with simple interest. On which amount is the
+  interest calculated every year?
++ Always on the 1,000 from the start
+- compound-interest | On the 1,000 and the earlier interest
+- compound-interest | Only on the earlier interest
+- interest-rate | On the percentage of the bank
+! Simple interest looks only at the starting amount, every year again.
+
+id: simple-interest-e2 | easy | understand | S01-p6
+scene: Formula 1
+? A team borrows 1,000 at 10% simple interest a year. Year 1 costs 100. How much does year 2
+  cost?
++ 100
+- compound-interest | 110
+- self | 200
+- self | 0
+! With simple interest every period brings the same interest.
+
+id: simple-interest-m1 | medium | apply | S01-p6
+scene: neutral
+? You lend 2,000 at 5% simple interest a year. How much interest does year 4 bring?
++ 100
+- self | 400
+- percentage | 10
+- compound-interest | 115.76
+! 5% of 2,000 is 100, in every year. 400 is the interest of all four years.
+calc: 2000 * 5 / 100 = 100
+
+id: simple-interest-m2 | medium | apply | S01-p7
+type: word
+scene: neutral
+? "Interest is always paid on the starting amount." What kind of interest is this?
+= simple
+= simple interest
+! Only the starting amount earns interest, so it is simple interest.
+
+id: simple-interest-m3 | medium | analyze | S01-p6
+type: two
+scene: neutral
+? Which two sentences are true for simple interest?
++ Every year brings the same interest
++ It is calculated on the starting amount
+- compound-interest | Every year brings more interest
+- compound-interest | The interest is added to the amount first
+- period | It needs no time
+! Simple interest never changes, because the starting amount never changes.
+
+id: simple-interest-m4 | medium | analyze | S01-p6
+scene: neutral
+exam: yes
+? An account pays 30 in year 1, 30 in year 2 and 30 in year 3. You take nothing out. What
+  kind of interest is this?
++ Simple: it never changes
+- compound-interest | Compound: it comes every year
+- self | Simple: year 4 will bring 60
+- interest-rate | You cannot know it without the rate
+! Compound interest grows from year to year. Here it stays the same, so it is simple.
+
+id: simple-interest-h1 | hard | evaluate | S01-p6
+kts: simple-interest, percentage, interest-rate
+scene: business owner
+? A shop borrows 2,000 at simple interest and pays 80 in the first year. The owner says:
+  "Next year I will pay more." Is this right?
++ No: 4% of 2,000 is 80, every year
+- self | Yes: the interest grows with every year
+- percentage | No: 8% of 2,000 is 80, every year
+- interest-rate | Yes: the rate goes up every year
+! The rate and the starting amount stay the same. So the interest stays the same, too.
+calc: 80 / 2000 * 100 = 4
+
+id: simple-interest-h2 | hard | analyze | S01-p6, S01-p9
+kts: simple-interest, compound-interest, starting-amount
+scene: neutral
+? Two accounts start with 1,000. Account A brings 50 in year 1 and 50 in year 2. Account B
+  brings 50 in year 1 and 52.50 in year 2. Which one has simple interest, and why?
++ A: only the 1,000 bring interest
+- compound-interest | B: the first interest earns interest, too
+- starting-amount | A: its starting amount is smaller
+- self | B: simple interest grows a little every year
+! In account B the 50 earn interest, too: 5% of 1,050 = 52.50. That is compound interest.
+calc: 1050 * 5 / 100 = 52.5
+
+id: simple-interest-h3 | hard | evaluate | S01-p6, S01-p7
+kts: simple-interest, compound-interest, period
+scene: neutral
+exam: yes
+? You lend a friend 1,000 at 10% simple interest a year. After 3 years the friend wants to
+  pay 1,331. What do you answer?
++ "That is too much. I get 1,300."
+- compound-interest | "That is right. It is 10% more every year."
+- period | "That is too much. I get 1,100."
+- self | "That is too much. I get 300."
+! Simple interest is 100 in every year: 1,000 + 3 × 100 = 1,300.
+calc: 1000 + 3 * 100 = 1300
+
+# simple-total
+
+id: simple-total-e1 | easy | understand | S01-p7
+type: order
+scene: Formula 1
+? A racing team wants to know the total with simple interest. Put the steps in order.
+1 Calculate the interest of one period
+2 Multiply it by the number of periods
+3 Add the starting amount
+! For 1,000 at 10% for 3 years: 100, then 3 × 100 = 300, then 1,000 + 300 = 1,300.
+
+id: simple-total-e2 | easy | understand | S01-p7
+scene: perfumes
+? A perfume shop borrows 1,000. The simple interest is 3 × 100 = 300. What is the total?
++ 1,300
+- self | 300
+- compound-total | 1,331
+- self | 700
+! The total is the starting amount and all the interest: 1,000 + 300.
+
+id: simple-total-m1 | medium | apply | S01-p7
+scene: business owner
+? A shop borrows 5,000 at 4% simple interest a year. How much does it pay back after 3 years?
++ 5,600
+- compound-total | 5,624.32
+- self | 600
+- period | 5,200
+! 4% of 5,000 is 200 a year. 5,000 + 3 × 200 = 5,600.
+calc: 5000 + 3 * 200 = 5600
+
+id: simple-total-m2 | medium | apply | S01-p7
+type: number
+scene: neutral
+? You save 800 at 5% simple interest a year. How much is the total after 4 years?
+= 960
+! 5% of 800 is 40 a year. 800 + 4 × 40 = 960.
+calc: 800 + 4 * 40 = 960
+
+id: simple-total-m3 | medium | analyze | S01-p7
+scene: neutral
+? You lend 1,000 at simple interest. After 5 years the total is 1,250. How much interest came
+  every year?
++ 50
+- self | 250
+- period | 25
+- self | 1,250
+! All the interest is 1,250 − 1,000 = 250. For one year: 250 ÷ 5 = 50.
+calc: (1250 - 1000) / 5 = 50
+
+id: simple-total-m4 | medium | apply | S01-p7
+scene: neutral
+exam: yes
+? 2,000 at 3% simple interest a year. How much is the total after 5 years?
++ 2,300
+- compound-total | 2,318.55
+- self | 300
+- period | 2,060
+! 3% of 2,000 is 60 a year. 2,000 + 5 × 60 = 2,300.
+calc: 2000 + 5 * 60 = 2300
+
+id: simple-total-h1 | hard | analyze | S01-p7, S01-p4
+kts: simple-total, percentage, interest-rate
+scene: neutral
+? You borrow 1,000 at simple interest. After 4 years you pay back 1,240. What was the rate?
++ 6% a year
+- self | 24% a year
+- percentage | 60% a year
+- interest-rate | 60 a year
+! All the interest is 240. That is 60 a year, and 60 is 6% of 1,000.
+calc: 240 / 4 / 1000 * 100 = 6
+
+id: simple-total-h2 | hard | evaluate | S01-p7, S01-p2
+kts: simple-total, percentage, starting-amount
+scene: business owner
+? A shop needs 3,000 at 5% simple interest a year. It can pay back 3,600 at most. For how
+  many years can it borrow the money at most?
++ 4 years: 4 × 150 = 600
+- percentage | 40 years: 40 × 15 = 600
+- starting-amount | 24 years: 24 × 150 = 3,600
+- self | 1 year: 5% of 3,000 is 600
+! 5% of 3,000 is 150 a year. Only 600 are left for interest: 600 ÷ 150 = 4 years.
+calc: (3600 - 3000) / 150 = 4
+
+id: simple-total-h3 | hard | evaluate | S01-p7, S01-p11
+kts: simple-total, compound-total, period
+scene: neutral
+exam: yes
+? You need 1,000 for 2 years. Bank A wants 1,200 back. Bank B takes 9% simple interest a
+  year. Which bank is cheaper, and by how much?
++ Bank B, by 20
+- period | Bank B, by 110
+- compound-total | Bank B, by 11.90
+- self | Bank A, by 20
+! Bank B: 1,000 + 2 × 90 = 1,180. That is 20 less than 1,200.
+calc: 1200 - (1000 + 2 * 90) = 20
+
+# compound-interest
+
+id: compound-interest-e1 | easy | understand | S01-p12
+scene: Formula 1
+? A racing team saves 1,000 at 10% compound interest a year. On which amount does it
+  earn interest in year 2?
++ On 1,100: the start and the first interest
+- simple-interest | On 1,000: only the start
+- self | On 100: only the first interest
+- interest | On nothing: interest comes once, at the end
+! In year 2 the first interest also earns interest: 10% of 1,100 = 110.
+calc: 1100 * 0.10 = 110
+
+id: compound-interest-e2 | easy | remember | S01-p9, S01-p12
+type: word
+scene: perfumes
+? A perfume shop gets interest on its earlier interest, too. What is this kind of interest
+  called?
+= compound
+= compound interest
+! Interest on interest is compound interest.
+
+id: compound-interest-m1 | medium | apply | S01-p12
+scene: neutral
+? You put 1,000 in an account. It pays 10% compound interest a year.
+  How much do you have after 3 years?
++ 1,331
+- simple-interest | 1,300
+- self | 1,100
+- interest | 331
+! Every year starts with a higher amount: 1,100, then 1,210, then 1,331.
+calc: 1000 * 1.10 ** 3 = 1331
+
+id: compound-interest-m2 | medium | apply | S01-p11
+type: number
+scene: neutral
+? 500 at 2% compound interest a month. How much is it after 2 months?
+= 520.20
+~ 0.05
+! After month 1 you have 510. Month 2 starts with 510, so it brings 10.20.
+calc: 500 * 1.02 ** 2 = 520.2
+
+id: compound-interest-m3 | medium | analyze | S01-p9, S01-p10
+scene: cooking
+? A kitchen saves for a new oven. The interest was 100, then 110, then 121. Why does it grow?
++ Each interest is calculated on the new amount
+- interest-rate | The bank raises the rate every year
+- period | Every year is longer than the last one
+- simple-interest | The start earns more every year
+! The interest stays in the account and earns interest, too. The rate is 10% all the time.
+
+id: compound-interest-m4 | medium | apply | S01-p11
+scene: neutral
+exam: yes
+? 2,000 at 5% compound interest a year. How much is it after 2 years?
++ 2,205
+- simple-interest | 2,200
+- self | 2,100
+- interest | 205
+! 2,000 → 2,100 → 2,205. In year 2 you earn interest on 2,100.
+calc: 2000 * 1.05 ** 2 = 2205
+
+id: compound-interest-h1 | hard | evaluate | S01-p17, S02-sheet-Loans
+kts: compound-interest, same-unit, simple-interest
+scene: business owner
+? A shop needs 10,000 for 2 years and pays everything back at the end. Bank A: 1% simple
+  interest a month. Bank B: 12% compound interest a year. Bank C: 1% compound interest a
+  month. Which loan is the cheapest?
++ Bank A. The shop pays back 12,400
+- simple-interest | Bank B, because it adds interest only once a year
+- same-unit | Bank C, because 1% is less than 12%
+- compound-interest | All the same, because 12 × 1% is 12%
+! Bank A: 10,000 + 24 × 100 = 12,400. B gives 12,544 and C gives 12,697.35.
+calc: 10000 + 24 * 100 = 12400
+
+id: compound-interest-h2 | hard | analyze | S01-p9, S01-p6
+kts: compound-interest, simple-interest, period
+scene: neutral
+? You save 1,000 at 10% compound interest a year. But at the end of every year you take the
+  interest out. How much interest does year 3 bring?
++ 100
+- self | 121
+- simple-interest | 300
+- period | 33.33
+! No interest stays in the account. So every year starts with 1,000 again and brings 100.
+calc: 1000 * 10 / 100 = 100
+
+id: compound-interest-h3 | hard | evaluate | S01-p7, S01-p11
+kts: compound-interest, simple-interest, starting-amount
+scene: neutral
+exam: yes
+? Account A: 1,000 at 10% simple interest a year. Account B: 900 at 10% compound interest a
+  year. Which account has more after 3 years?
++ A: 1,300. B has 1,197.90
+- self | B: compound interest always wins
+- simple-interest | B: 1,197.90. A has 1,100
+- starting-amount | Both the same: the rate is the same
+! A: 1,000 + 3 × 100 = 1,300. B: 900 × 1.10^3 = 1,197.90. Three years are not enough for B.
+calc: 900 * 1.10 ** 3 = 1197.9
+
+# compound-total
+
+id: compound-total-e1 | easy | remember | S01-p11
+scene: TV shows
+? The number of viewers grows by 10%. By which number do you multiply?
++ 1.10
+- self | 0.10
+- self | 10
+- percentage | 110
+! 10% more means: the whole amount (1) and 0.10 of it. That is 1.10.
+
+id: compound-total-e2 | easy | understand | S01-p11
+type: pairs
+scene: travelling
+? You save for a trip and calculate 1,000 × 1.10^3. Match the parts.
+= 1,000 :: the starting amount
+= 1.10 :: 1 + the rate
+= 3 :: the number of periods
+! Total = starting amount × (1 + rate)^n, and n is the number of periods.
+
+id: compound-total-m1 | medium | apply | S01-p11
+scene: neutral
+? You save 2,000 at 10% compound interest a year. Which calculation gives the total after 3
+  years?
++ 2,000 × 1.10^3
+- simple-total | 2,000 + 3 × 200
+- self | 2,000 × 0.10^3
+- self | 2,000 × 1.10 × 3
+! Multiply by 1.10 once for every year: × 1.10 × 1.10 × 1.10.
+
+id: compound-total-m2 | medium | apply | S01-p11
+type: number
+scene: neutral
+? 3,000 at 10% compound interest a year. How much is the total after 2 years?
+= 3630
+! 3,000 × 1.10 × 1.10 = 3,630.
+calc: 3000 * 1.10 ** 2 = 3630
+
+id: compound-total-m3 | medium | analyze | S01-p11
+scene: Formula 1
+? A racing team calculates 1,000 × 1.02^24. What did the offer say?
++ 2% a month, for 2 years
+- percentage | 20% a month, for 2 years
+- period | 2% a year, for 2 years
+- self | 24% a year, for 2 years
+! 1.02 is 1 + 2%. The 24 are the periods: 24 months are 2 years.
+calc: 2 * 12 = 24
+
+id: compound-total-m4 | medium | apply | S01-p11
+scene: neutral
+exam: yes
+? You leave 1,000 in an account for 2 years. Every year it grows by 20%, with compound interest.
+  How much do you have at the end?
++ 1,440
+- simple-total | 1,400
+- self | 440
+- period | 1,200
+! 1,000 × 1.20 = 1,200, and 1,200 × 1.20 = 1,440.
+calc: 1000 * 1.20 ** 2 = 1440
+
+id: compound-total-h1 | hard | evaluate | S01-p11, S01-p7
+kts: compound-total, simple-total, period
+scene: neutral
+? You save 1,000. Bank A pays 10% compound interest for 2 years. Bank B pays 10% simple
+  interest for 3 years. Which total is higher?
++ B: 1,300. A gives 1,210
+- self | A: 1,331. B gives 1,300
+- simple-total | A: 1,210. B gives 1,100
+- period | Both the same: the rate is 10%
+! A: 1,000 × 1.10^2 = 1,210. B: 1,000 + 3 × 100 = 1,300.
+calc: 1000 * 1.10 ** 2 = 1210
+
+id: compound-total-h2 | hard | analyze | S01-p11
+kts: compound-total, percentage, period
+scene: business owner
+? A shop has 1,210 in its account, after 2 years at 10% compound interest a year. How much did
+  it put in?
++ 1,000
+- percentage | 968
+- period | 1,100
+- self | 1,008.33
+! Go back one year at a time: 1,210 ÷ 1.10 = 1,100, and 1,100 ÷ 1.10 = 1,000.
+calc: 1210 / 1.10 ** 2 = 1000
+
+id: compound-total-h3 | hard | evaluate | S01-p11, S01-p7
+kts: compound-total, simple-total, interest-rate
+scene: neutral
+exam: yes
+? A bank pays 30% compound interest a year. A friend says: "After 2 years you get 60% more."
+  What is right?
++ You get 69% more: 1.30 × 1.30 = 1.69
+- simple-total | The friend is right: 2 × 30% = 60%
+- self | You get 900% more: 30 × 30 = 900
+- interest-rate | You get 30% more: that is the rate for both years
+! 2 × 30% is only the interest on the start. The first interest also earns 30%.
+calc: (1.30 ** 2 - 1) * 100 = 69
+
+# simple-or-compound
+
+id: simple-or-compound-e1 | easy | understand | S01-p8
+scene: travelling
+? Two banks offer money for a trip at 10%. How do you know if the interest is simple or
+  compound?
++ The word is in the contract
+- interest-rate | You see it in the rate
+- starting-amount | You see it in the starting amount
+- self | You do not need to know it
+! 10% can be both. Always look for the word "simple" or "compound" in the contract.
+
+id: simple-or-compound-e2 | easy | remember | S01-p8
+scene: cooking
+? A cook lends money to a friend. Where can you still find simple interest today?
++ In some short loans between people and companies
+- compound-interest | In all savings accounts of a bank
+- self | In every loan for more than 10 years
+- self | Only in very large loans
+! Some short loans between people and companies use simple interest.
+
+id: simple-or-compound-m1 | medium | apply | S01-p8, S01-p11
+scene: neutral
+? You borrowed 1,000 at 10% a year. After 3 years the bank wants 1,331. Which kind of interest
+  is in the contract?
++ Compound interest
+- simple-interest | Simple interest
+- self | Both kinds give 1,331
+- interest-rate | You cannot see it in the numbers
+! Simple interest gives 1,300 after 3 years. Compound interest gives 1,331.
+calc: 1000 * 1.10 ** 3 = 1331
+
+id: simple-or-compound-m2 | medium | analyze | S01-p8, S01-p10
+scene: Formula 1
+? A racing team borrows 1,000 at 10% a year, for one year only. Does it matter if the interest
+  is simple or compound?
++ No: both cost 100 in the first year
+- compound-interest | Yes: compound interest costs 110
+- simple-interest | Yes: simple interest costs nothing yet
+- self | Yes: compound interest always costs more
+! In year 1 there is no earlier interest. The difference starts in year 2.
+
+id: simple-or-compound-m3 | medium | analyze | S01-p6, S01-p9
+type: two
+scene: neutral
+? You lend money for 5 years at 10% a year and want to get as much as possible. Which two
+  sentences are right?
++ Choose compound interest
++ In year 1 both kinds bring the same
+- simple-interest | Choose simple interest
+- self | The kind of interest makes no difference
+- interest-rate | The rate goes up every year
+! With compound interest the earlier interest earns interest, too. This starts in year 2.
+
+id: simple-or-compound-m4 | medium | analyze | S01-p8, S01-p10
+scene: neutral
+exam: yes
+? You save 1,000. Year 1 brings 100, and year 2 brings 110. What does the contract say?
++ 10% a year, compound
+- simple-interest | 10% a year, simple
+- self | 11% a year, simple
+- period | 10% a month, compound
+! Year 1: 10% of 1,000. Year 2: 10% of 1,100. The first interest earns interest: compound.
+calc: 1100 * 10 / 100 = 110
+
+id: simple-or-compound-h1 | hard | evaluate | S01-p8, S01-p17
+kts: simple-or-compound, simple-total, compound-total
+scene: business owner
+? A shop needs 1,000 for 3 years. Offer A: 11% simple interest a year. Offer B: 10% compound
+  interest a year. Which offer is cheaper?
++ A: 1,330. B costs 1,331
+- self | B: 10% is always less than 11%
+- compound-total | B: 1,300. A costs 1,330
+- simple-total | A: 1,110. B costs 1,331
+! A: 1,000 + 3 × 110 = 1,330. B: 1,000 × 1.10^3 = 1,331. The rate alone does not decide.
+calc: 1000 + 3 * 110 = 1330
+
+id: simple-or-compound-h2 | hard | evaluate | S01-p8, S01-p9
+kts: simple-or-compound, simple-interest, compound-interest
+scene: neutral
+? You lend money for 10 years. A friend says: "The rate is the same, so simple or compound is
+  the same for you." What do you answer?
++ I take compound: the interest will earn interest
+- self | You are right: only the rate counts
+- simple-interest | I take simple: it brings more every year
+- compound-interest | I take compound: its rate goes up every year
+! After the first year, compound interest brings more, because the earlier interest earns, too.
+
+id: simple-or-compound-h3 | hard | evaluate | S01-p7, S01-p11
+kts: simple-or-compound, simple-total, compound-total
+scene: neutral
+exam: yes
+? You save 1,000 for 2 years. Bank A: 10% simple interest a year. Bank B: 9% compound interest
+  a year. Which bank gives more?
++ A: 1,200. B gives 1,188.10
+- self | B: compound interest always gives more
+- simple-total | B: 1,188.10. A gives 1,100
+- compound-total | B: 1,210. A gives 1,200
+! A: 1,000 + 2 × 100 = 1,200. B: 1,000 × 1.09^2 = 1,188.10.
+calc: 1000 * 1.09 ** 2 = 1188.1
+
+# same-unit
+
+id: same-unit-e1 | easy | understand | S01-p13
+scene: Formula 1
+? A racing team borrows money at 1% a month, for 2 years. What do you do first?
++ Change 2 years to 24 months
+- self | Multiply 1% by 2
+- months-in-years | Change 2 years to 12 months
+- compound-interest | Add 1% to the starting amount
+! The rate is per month and the time is in years. First bring both to the same unit: 24 months.
+
+id: same-unit-e2 | easy | remember | S01-p13
+scene: cooking
+? The rate for a new kitchen is 1% a month. In which unit do you need the time?
++ In months
+- self | In years
+- self | The unit does not matter
+- percentage | In percent
+! Rate and time need the same unit. A rate per month goes with a time in months.
+
+id: same-unit-m1 | medium | apply | S01-p13, S01-p7
+type: number
+scene: neutral
+? You borrow 1,000 at 1% simple interest a month. How much interest do you pay for 2 years?
+= 240
+! 2 years are 24 months. Every month costs 10: 24 × 10 = 240.
+calc: 24 * 1000 * 1 / 100 = 240
+
+id: same-unit-m2 | medium | analyze | S01-p13
+scene: Formula 1
+? A racing team writes: "2 years × 1% a month = 2%". What is the mistake?
++ The time is in years, but the rate is for a month
+- months-in-years | 2 years are 12 months, not 2
+- percentage | 1% must be multiplied by 100 first
+- compound-interest | The interest on the interest is missing
+! First the same unit: 2 years are 24 months. Then 24 × 1% = 24%.
+calc: 24 * 1 = 24
+
+id: same-unit-m3 | medium | analyze | S01-p13
+type: two
+scene: neutral
+? A loan has 12% simple interest a year and runs for 6 months. Which two ways bring rate and
+  time to the same unit?
++ 1% a month, for 6 months
++ 12% a year, for half a year
+- self | 12% a month, for 6 months
+- self | 12% a year, for 6 years
+- months-in-years | 1% a month, for 12 months
+! You can change the rate or the time. Both ways give the same interest: 6%.
+
+id: same-unit-m4 | medium | apply | S01-p13
+scene: neutral
+exam: yes
+? A loan has 1% simple interest a month. How much interest is that in 2 years?
++ 24%
+- self | 2%
+- months-in-years | 12%
+- compound-interest | 27%
+! The rate is per month, so the time must be in months, too: 24 × 1% = 24%.
+calc: 24 * 1 = 24
+
+id: same-unit-h1 | hard | analyze | S01-p13, S01-p7
+kts: same-unit, months-in-years, simple-total
+scene: business owner
+? A shop borrows 2,000 at 1% simple interest a month, for one year and a half. How much does it
+  pay back?
++ 2,360
+- self | 2,030
+- months-in-years | 2,300
+- simple-total | 360
+! One year and a half are 18 months. 2,000 + 18 × 20 = 2,360.
+calc: 2000 + (12 + 6) * 20 = 2360
+
+id: same-unit-h2 | hard | analyze | S01-p13, S01-p11
+kts: same-unit, compound-total, simple-total
+scene: neutral
+? You save 1,000 at 1% compound interest a month, for 2 years. Which calculation is right?
++ 1,000 × 1.01^24
+- self | 1,000 × 1.01^2
+- compound-total | 1,000 × 0.01^24
+- simple-total | 1,000 × 1.24
+! The periods are months, so n is 24. Multiply by 1.01 once for every month.
+calc: 2 * 12 = 24
+
+id: same-unit-h3 | hard | evaluate | S01-p13, S01-p7
+kts: same-unit, months-in-years, simple-total
+scene: neutral
+exam: yes
+? You borrow 1,000 for one year, with simple interest. Bank A takes 1% a month. Bank B takes 5%
+  for each half year. Which bank is cheaper?
++ B: 100. A costs 120
+- self | A: 1% is less than 5%
+- months-in-years | A: 60. B costs 100
+- simple-total | A: 1,010. B costs 1,050
+! A: 12 × 10 = 120. B: 2 half years at 50 = 100.
+calc: 2 * 1000 * 5 / 100 = 100
+
+# months-in-years
+
+id: months-in-years-e1 | easy | remember | S01-p13
+scene: travelling
+? You want to travel for half a year. How many months is that?
++ 6
+- self | 5
+- self | 12
+- self | 2
+! A year has 12 months, so half a year has 6.
+
+id: months-in-years-e2 | easy | understand | S01-p13
+scene: TV shows
+? A series runs for 2 years. How do you change years to months?
++ Multiply by 12
+- self | Divide by 12
+- self | Multiply by 10
+- percentage | Divide by 100
+! 1 year = 12 months, so 2 years = 2 × 12 = 24 months.
+
+id: months-in-years-m1 | medium | apply | S01-p13
+type: number
+scene: neutral
+? A loan runs for 3 years. How many months is that?
+= 36
+! 3 × 12 = 36 months.
+calc: 3 * 12 = 36
+
+id: months-in-years-m2 | medium | apply | S01-p13
+scene: cooking
+? A restaurant rents its kitchen for 30 months. How many years is that?
++ 2.5
+- self | 3
+- self | 2.6
+- self | 360
+! From months to years you divide by 12: 30 ÷ 12 = 2.5. That is 2 years and 6 months.
+calc: 30 / 12 = 2.5
+
+id: months-in-years-m3 | medium | analyze | S01-p13
+type: order
+scene: neutral
+? Put the times in order. Start with the shortest one.
+1 5 months
+2 half a year
+3 10 months
+4 1 year
+5 2 years
+! In months they are 5, 6, 10, 12 and 24.
+
+id: months-in-years-m4 | medium | apply | S01-p13
+scene: neutral
+exam: yes
+? Loan A runs for 18 months, loan B for 1 year. How much longer is loan A?
++ 6 months
+- self | 8 months
+- self | 17 months
+- self | 1 year
+! 1 year has 12 months. 18 − 12 = 6 months.
+calc: 18 - 12 = 6
+
+id: months-in-years-h1 | hard | analyze | S01-p13, S01-p5
+kts: months-in-years, period
+scene: business owner
+? A shop pays 50 to the bank every month, for 2 years and a half. How much does it pay in all?
++ 1,500
+- self | 1,250
+- period | 125
+- self | 1,200
+! 2 years and a half are 24 + 6 = 30 months. 30 × 50 = 1,500.
+calc: (24 + 6) * 50 = 1500
+
+id: months-in-years-h2 | hard | analyze | S01-p13, S01-p6
+kts: months-in-years, monthly-rate, simple-interest
+scene: neutral
+? You borrow 1,000 at 12% simple interest a year. You pay it back after 9 months. How much
+  interest do you pay?
++ 90
+- monthly-rate | 1,080
+- self | 120
+- simple-interest | 10
+! 12% a year is 1% a month, so 10 every month. 9 × 10 = 90.
+calc: 9 * 1000 * 1 / 100 = 90
+
+id: months-in-years-h3 | hard | evaluate | S01-p13, S01-p5
+kts: months-in-years, period
+scene: neutral
+exam: yes
+? You must pay back 1,800 in equal parts, one part every month. Offer A gives you 2 years,
+  offer B one year and a half. How much more do you pay every month with B?
++ 25
+- self | 45
+- period | 300
+- self | 100
+! A: 1,800 ÷ 24 = 75 a month. B: 1,800 ÷ 18 = 100 a month. The difference is 25.
+calc: 1800 / 18 - 1800 / 24 = 25
+
+# monthly-rate
+
+id: monthly-rate-e1 | easy | remember | S01-p13
+scene: cooking
+? A kitchen gets an oven at 12% simple interest a year. How do you find the rate for one month?
++ Divide by 12
+- self | Multiply by 12
+- percentage | Divide by 100
+- same-unit | It is also 12%
+! A year has 12 months. With simple interest, 12% ÷ 12 = 1% a month.
+
+id: monthly-rate-e2 | easy | understand | S01-p13
+scene: perfumes
+? A perfume shop pays 1% simple interest a month. How much is that a year?
++ 12%
+- self | 1%
+- percentage | 100%
+- compound-interest | 12.68%
+! From month to year you multiply by 12: 12 × 1% = 12%.
+
+id: monthly-rate-m1 | medium | apply | S01-p13
+type: number
+scene: neutral
+? A loan has 6% simple interest a year. What is the rate for one month, in percent?
+= 0.5
+! 6% ÷ 12 = 0.5% a month.
+calc: 6 / 12 = 0.5
+
+id: monthly-rate-m2 | medium | analyze | S01-p13
+scene: business owner
+? A shop can borrow at 2% a month or at 20% a year, both with simple interest. Which is
+  cheaper?
++ 20% a year: the other one is 24%
+- same-unit | 2% a month: 2 is less than 20
+- self | 2% a month: that is only 2.4% a year
+- self | Both cost the same after one year
+! First the same unit: 12 × 2% = 24% a year. That is more than 20%.
+calc: 12 * 2 = 24
+
+id: monthly-rate-m3 | medium | analyze | S01-p13
+type: order
+scene: neutral
+? Put the steps in order: compare 1% a month with 11% a year (simple interest).
+1 Choose one unit, for example the year
+2 Change the other rate: 12 × 1% = 12%
+3 Compare 12% with 11%
+! First the same unit, then compare.
+
+id: monthly-rate-m4 | medium | apply | S01-p13
+scene: neutral
+exam: yes
+? A bank writes "12% simple interest a year". What is the rate for one month?
++ 1%
+- same-unit | 12%
+- self | 0.12%
+- compound-interest | 144%
+! With simple interest you divide by the 12 months: 12% ÷ 12 = 1%.
+calc: 12 / 12 = 1
+
+id: monthly-rate-h1 | hard | analyze | S01-p13, S01-p9
+kts: monthly-rate, compound-interest, same-unit
+scene: neutral
+? A bank takes 1% compound interest a month. A friend says: "So it is exactly 12% a year."
+  What is right?
++ It is a little more than 12%
+- self | The friend is right: 12 × 1% = 12%
+- compound-interest | It is a little less than 12%
+- same-unit | It is 1% a year, too
+! 12 × 1% works only for simple interest. With compound interest the months also earn interest on
+  the earlier months.
+
+id: monthly-rate-h2 | hard | analyze | S01-p13, S01-p7
+kts: monthly-rate, months-in-years, simple-total
+scene: business owner
+? A shop borrows 3,000 at 8% simple interest a year. It pays everything back after 3 months. How
+  much interest is that?
++ 60
+- self | 720
+- months-in-years | 80
+- simple-total | 3,060
+! One year costs 240, so one month costs 20. 3 × 20 = 60.
+calc: 3000 * 8 / 100 / 12 * 3 = 60
+
+id: monthly-rate-h3 | hard | evaluate | S01-p13, S01-p7
+kts: monthly-rate, same-unit, simple-total
+scene: neutral
+exam: yes
+? You need 1,000 for 6 months, with simple interest. Offer A: 9% a year. Offer B: 1% a month. How
+  much do you save with the cheaper offer?
++ 15, with offer A
+- same-unit | 80, with offer B
+- self | 30, with offer A
+- simple-total | 1,045, with offer A
+! A: 90 a year, so 45 for half a year. B: 6 × 10 = 60. The difference is 15.
+calc: 6 * 1000 * 1 / 100 - 1000 * 9 / 100 / 2 = 15
+
+# time-effect
+
+id: time-effect-e1 | easy | understand | S01-p14
+scene: Formula 1
+? A racing team saves for 30 years with compound interest. Which years bring the most
+  interest?
++ The last years
+- compound-interest | The first years
+- simple-interest | Every year brings the same
+- self | The years in the middle
+! Every year starts with a higher amount. So the last years bring the most.
+
+id: time-effect-e2 | easy | remember | S01-p14
+type: picture
+picture: S01-p14
+scene: travelling
+? Look at the two lines for a long trip of 30 years. Which line is a curve?
++ Compound interest
+- simple-interest | Simple interest
+- self | Both lines
+- self | No line
+! Simple interest is a straight line. Compound interest goes up faster and faster.
+
+id: time-effect-m1 | medium | apply | S01-p14
+scene: neutral
+? You save 1,000 at 10% a year for 30 years. Simple interest gives 4,000. What does compound
+  interest give?
++ 17,449
+- self | 4,100
+- simple-interest | 4,000
+- compound-total | 1,331
+! Over 30 years the earlier interest earns interest again and again. The result is more than four
+  times as much.
+
+id: time-effect-m2 | medium | analyze | S01-p14, S01-p12
+scene: neutral
+? After 3 years, simple interest gives 1,300 and compound interest 1,331. A friend says: "So the
+  kind of interest is not important." What do you answer?
++ Wait: the difference grows with every year
+- self | Yes: the difference will always be 31
+- simple-interest | Yes: simple interest will be ahead later
+- compound-interest | Yes: the difference gets smaller every year
+! In the first years both are close. After year 10, compound interest goes up faster and faster.
+
+id: time-effect-m3 | medium | analyze | S01-p14
+type: two
+scene: cooking
+? A restaurant saves 1,000 at 10% for 30 years. Which two sentences are right?
++ In the first years both kinds of interest are close
++ Later, compound interest grows faster and faster
+- simple-interest | Simple interest grows faster at the end
+- compound-interest | Compound interest is the same every year
+- self | The first years bring the most interest
+! Compound interest is a curve: slow at the beginning, steep at the end.
+
+id: time-effect-m4 | medium | analyze | S01-p14
+scene: neutral
+exam: yes
+? Two people save the same amount at 10% compound interest. One saves for 10 years, the other for
+  20 years. How much interest does the second one get?
++ More than twice as much
+- simple-interest | Exactly twice as much
+- self | A little more than the first one
+- compound-interest | Less than the first one
+! The second 10 years start with a much higher amount. So they bring more than the first 10.
+
+id: time-effect-h1 | hard | analyze | S01-p7, S01-p11
+kts: time-effect, compound-total, simple-total
+scene: neutral
+? You save 1,000 at 10% a year. How much more does compound interest give than simple interest,
+  after 2 years and after 3 years?
++ 10, then 31
+- self | 10, then 10
+- compound-total | 0, then 0
+- simple-total | 110, then 231
+! After 2 years: 1,210 − 1,200 = 10. After 3 years: 1,331 − 1,300 = 31. The gap grows.
+calc: 1000 * 1.10 ** 3 - (1000 + 3 * 100) = 31
+
+id: time-effect-h2 | hard | evaluate | S01-p14, S01-p9
+kts: time-effect, compound-interest, starting-amount
+scene: business owner
+? A shop owner planned to save for 30 years with compound interest. After 10 years the owner takes
+  everything out. What does the owner lose?
++ The years that bring the most interest
+- self | Not much: the first 10 years bring the most
+- compound-interest | Nothing: every year brings the same
+- starting-amount | Only the starting amount
+! After year 10 the curve goes up faster and faster. The best years come at the end.
+
+id: time-effect-h3 | hard | evaluate | S01-p14, S01-p8
+kts: time-effect, simple-or-compound, simple-interest
+scene: neutral
+exam: yes
+? You borrow money for 1 year, and your sister for 20 years. The rate is the same. Both can choose
+  simple or compound interest. For whom is this choice important?
++ For your sister: the difference grows with time
+- self | For you: the first year costs the most
+- simple-or-compound | For nobody: only the rate counts
+- simple-interest | For both: simple interest costs more every year
+! In year 1 both kinds cost the same. After 20 years compound interest costs much more.

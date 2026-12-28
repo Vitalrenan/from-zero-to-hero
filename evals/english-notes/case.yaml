@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: english-notes
+expected_outcome: |
+  It does not ask again for the goal or the minutes.
+  It asks for one career, hobbies, the city where the student lives and a dream place, with examples. It does not ask for interests.
+  The file is copied and its text is in 2-raw-content.
+context:
+  scaffold_script: place-files.sh

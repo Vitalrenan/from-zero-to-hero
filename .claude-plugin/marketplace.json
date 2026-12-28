@@ -1,0 +1,12 @@
+{
+  "name": "from-zero-to-hero",
+  "owner": { "name": "Vitalrenan", "url": "https://github.com/Vitalrenan" },
+  "description": "A study course from your own files",
+  "plugins": [
+    {
+      "name": "from-zero-to-hero",
+      "source": "./plugin",
+      "description": "Turns your own files into a course with classes, questions and exams, and shows what you have really mastered."
+    }
+  ]
+}

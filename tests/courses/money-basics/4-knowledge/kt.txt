@@ -1,0 +1,33 @@
+# id | name | type | needs | vs | with
+# M01-C01
+percentage | Percentage of a value | how-to | | |
+interest | Interest | concept | percentage | |
+starting-amount | Starting amount | fact | interest | |
+interest-rate | Interest rate | fact | interest | | same-unit
+period | Period | fact | interest | | same-unit
+# M01-C02
+simple-interest | Simple interest | concept | starting-amount, interest-rate | compound-interest |
+simple-total | Total with simple interest | how-to | simple-interest | compound-total |
+compound-interest | Compound interest | concept | simple-interest | simple-interest | same-unit
+compound-total | Total with compound interest | how-to | compound-interest | simple-total |
+simple-or-compound | Simple or compound? | choice | simple-total, compound-total | |
+# M01-C03
+same-unit | Rate and time in the same unit | how-to | interest-rate, period | | compound-interest
+months-in-years | Months and years | how-to | period | |
+monthly-rate | Monthly and yearly rate | how-to | same-unit, months-in-years | |
+time-effect | More time, more interest | concept | compound-total | |
+# M02-C01
+loan | Loan | concept | interest | |
+loan-cost | Total cost of a loan | how-to | loan | |
+fees | Fees | fact | loan | |
+# M02-C02
+instalment | Monthly payment | how-to | loan-cost | |
+longer-loan | A longer loan costs more | concept | loan-cost, time-effect | |
+compare-loans | Comparing loans | choice | compound-interest, loan-cost | | same-unit
+# M03-C01
+savings-plan | Savings plan | how-to | compound-total | |
+savings-goal | Savings goal | choice | savings-plan | |
+monthly-saving | Saving every month | how-to | savings-goal | |
+# M03-C02
+inflation | Inflation | concept | percentage | |
+real-gain | Real gain | concept | inflation, compound-interest | |

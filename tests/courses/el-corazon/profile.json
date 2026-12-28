@@ -1,0 +1,13 @@
+{
+  "career": ["enfermería"],
+  "hobbies": [
+    {"name": "correr", "level": "deep"},
+    {"name": "cocinar", "level": "light"}
+  ],
+  "interests": [
+    {"name": "Series médicas", "level": "deep"},
+    {"name": "música", "level": "light"},
+    {"name": "fútbol", "level": "light"}
+  ],
+  "theme": "Series médicas"
+}

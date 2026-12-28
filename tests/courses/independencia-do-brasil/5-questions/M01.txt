@@ -1,0 +1,1263 @@
+# bloqueio-continental
+
+id: bloqueio-continental-e1 | easy | understand | S01-p1
+scene: perfumes
+? Um perfume inglês quer entrar na Europa em 1806. O que Napoleão manda fazer?
++ Fechar os portos aos produtos ingleses
+- abertura-dos-portos | Abrir os portos às nações amigas
+- papel-da-inglaterra | Cobrar só 15% de imposto
+- self | Fechar os portos aos produtos franceses
+! O Bloqueio Continental fechou os portos da Europa aos produtos da Inglaterra.
+
+id: bloqueio-continental-e2 | easy | remember | S01-p1
+scene: Novelas
+? Portugal é a personagem entre dois inimigos. Quem são os dois?
++ A França e a Inglaterra
+- self | A França e o Brasil
+- self | A Inglaterra e a Bahia
+- revolucao-pernambucana | O Rio e Pernambuco
+! A França de Napoleão estava em guerra com a Inglaterra, e Portugal ficou no meio.
+
+id: bloqueio-continental-m1 | medium | analyze | S01-p1
+scene: neutral
+? Por que Portugal não podia simplesmente obedecer a Napoleão?
++ Era aliado da Inglaterra
+- self | Era aliado da França
+- abertura-dos-portos | Só vendia para as nações amigas
+- d-joao | Estava sem príncipe regente
+! Obedecer a Napoleão era ficar contra a aliada, a Inglaterra.
+
+id: bloqueio-continental-m2 | medium | analyze | S01-p1
+type: two
+scene: neutral
+? Quais são os dois lados da situação difícil de Portugal?
++ Era aliado da Inglaterra
++ Temia o exército francês
+- self | Era aliado de Napoleão
+- self | Temia o exército inglês
+- reino-unido | Tinha perdido o Brasil
+! Aliado de um lado, com medo do outro.
+
+id: bloqueio-continental-m3 | medium | analyze | S01-p1
+scene: futebol
+? Napoleão não joga direto contra a Inglaterra: ele quer atingir o comércio dela. Qual é a jogada?
++ Os produtos ingleses não entram nos portos da Europa
+- self | Os navios franceses não saem mais dos portos
+- papel-da-inglaterra | Os produtos ingleses pagam o menor imposto
+- abertura-dos-portos | Os portos do Brasil abrem para a França
+! O bloqueio era uma proibição contra os produtos ingleses.
+
+id: bloqueio-continental-m4 | medium | apply | S01-p1
+scene: neutral
+exam: yes
+? No fim de 1806, um navio inglês chega com tecidos a um porto da Europa que obedece a Napoleão. O que
+  acontece?
++ Ele não pode vender ali
+- abertura-dos-portos | Ele vende direto, sem problema
+- papel-da-inglaterra | Ele paga 15% e vende
+- fim-da-proibicao | Ele só pode vender pano grosso
+! Os portos da Europa estavam fechados aos produtos ingleses.
+
+id: bloqueio-continental-h1 | hard | analyze | S01-p1, S01-p2
+kts: bloqueio-continental, decisao-de-partir
+scene: dar aulas de História
+? Um aluno diz: "A corte veio para o Brasil por causa de uma briga entre Portugal e Inglaterra". O que
+  você corrige?
++ A briga era entre França e Inglaterra
+- self | A briga era entre Portugal e o Brasil
+- decisao-de-partir | A corte veio com a escolta da França
+- self | Nada: a frase está certa
+! A Inglaterra era aliada e escoltou a viagem. A ameaça vinha da França.
+
+id: bloqueio-continental-h2 | hard | evaluate | S01-p1, S01-p2
+kts: bloqueio-continental, decisao-de-partir
+scene: neutral
+? Sem o Bloqueio Continental, a viagem da corte em 1807 fica mais difícil de explicar. Por quê?
++ O bloqueio colocou Portugal entre a França e a Inglaterra
+- self | O bloqueio impediu os navios franceses de sair
+- decisao-de-partir | O bloqueio obrigou a corte a ir para a Inglaterra
+- self | O bloqueio acabou com a guerra na Europa
+! Portugal era aliado de um lado e temia o outro. Depois as tropas francesas foram para Lisboa.
+
+id: bloqueio-continental-h3 | hard | analyze | S01-p1, S01-p4
+kts: bloqueio-continental, abertura-dos-portos, papel-da-inglaterra
+scene: neutral
+exam: yes
+? Em 1806, um porto fecha para a Inglaterra. Em 1808, outros abrem. Por que isso foi bom para ela?
++ Perdeu portos na Europa e ganhou os do Brasil
+- self | Perdeu portos no Brasil e ganhou os da Europa
+- abertura-dos-portos | Os portos do Brasil abriram só para Portugal
+- papel-da-inglaterra | Ela passou a pagar o maior imposto
+! Quem mais ganhou com a abertura dos portos foi a Inglaterra.
+
+# decisao-de-partir
+
+id: decisao-de-partir-e1 | easy | understand | S01-p2
+scene: ler
+? Fim de capítulo: as tropas francesas vão para Lisboa. O que D. João faz?
++ Leva a corte para o Brasil
+- self | Leva a corte para a Inglaterra
+- self | Fica em Lisboa com a corte
+- volta-do-rei | Manda o filho para o Brasil
+! D. João partiu com a corte em 29 de novembro de 1807.
+
+id: decisao-de-partir-e2 | easy | remember | S01-p2
+scene: Novelas
+? Na cena da partida, navios de um país amigo protegem a corte. De que país?
++ Da Inglaterra
+- bloqueio-continental | Da França
+- self | Do Brasil
+- self | De Algarves
+! A corte viajou com a escolta de navios ingleses.
+
+id: decisao-de-partir-m1 | medium | analyze | S01-p2
+type: order
+scene: neutral
+? Coloque em ordem.
+1 Napoleão fecha os portos aos ingleses
+2 As tropas francesas vão para Lisboa
+3 A corte sai de Lisboa
+4 A corte chega ao Brasil
+! O bloqueio é de 1806, a partida de 1807 e a chegada de 1808.
+
+id: decisao-de-partir-m2 | medium | analyze | S01-p2, S01-p12
+scene: neutral
+? Em 1807, D. João decide a viagem, mas ainda não é rei. Por que ele pode decidir?
++ Governa como regente, no lugar da mãe
+- d-pedro | Governa como regente, no lugar do pai
+- d-joao | Foi aclamado rei naquele ano
+- imperador | É o imperador do Brasil
+! Regente é quem governa no lugar de outra pessoa. A rainha era D. Maria I.
+
+id: decisao-de-partir-m3 | medium | analyze | S01-p2
+scene: Novelas
+? Na novela, D. João adia a decisão por muitos capítulos. O que faz ele decidir?
++ As tropas francesas estão a caminho
+- revolucao-do-porto | As Cortes exigem a viagem
+- abertura-dos-portos | Os portos do Brasil estão abertos
+- self | Os ingleses invadem Lisboa
+! Ele adiou enquanto pôde. Com as tropas a caminho, teve de escolher.
+
+id: decisao-de-partir-m4 | medium | analyze | S01-p1, S01-p2
+scene: neutral
+exam: yes
+? De quem a corte fugia em 1807, e quem a ajudou?
++ Fugia da França, com ajuda inglesa
+- self | Fugia da Inglaterra, com ajuda francesa
+- revolucao-do-porto | Fugia das Cortes, com ajuda inglesa
+- self | Fugia da França, com ajuda do Brasil
+! As tropas francesas iam para Lisboa. Navios ingleses escoltaram a esquadra.
+
+id: decisao-de-partir-h1 | hard | evaluate | S01-p1, S01-p2
+kts: decisao-de-partir, bloqueio-continental
+scene: dar aulas de História
+? Você pergunta à turma: "Por que D. João escolheu o Brasil, e não ficou para negociar?" Qual resposta
+  usa bem o material?
++ O exército francês já estava a caminho de Lisboa
+- bloqueio-continental | O exército inglês já estava a caminho de Lisboa
+- self | A corte já tinha se mudado para o Rio em 1806
+- self | Os navios ingleses não queriam ajudar na viagem
+! Ele adiou enquanto pôde. Depois não havia mais tempo.
+
+id: decisao-de-partir-h2 | hard | analyze | S01-p2, S01-p3
+kts: decisao-de-partir, chegada-1808
+scene: neutral
+? A corte saiu de Lisboa em 29 de novembro de 1807. Parte dela chegou a Salvador em 22 de janeiro de
+  1808. O que isso mostra?
++ A viagem levou quase dois meses
+- chegada-1808 | A viagem levou mais de um ano
+- self | A corte saiu depois de abrir os portos
+- chegada-1808 | A corte foi direto de Lisboa ao Rio
+! De 29 de novembro a 22 de janeiro são quase dois meses.
+
+id: decisao-de-partir-h3 | hard | evaluate | S01-p2, S01-p5
+kts: decisao-de-partir, papel-da-inglaterra, bloqueio-continental
+scene: neutral
+exam: yes
+? A Inglaterra ajudou na viagem. Que vantagem ela teve depois, segundo a apostila?
++ O menor imposto de entrada no Brasil
+- papel-da-inglaterra | O fim de todos os impostos no Brasil
+- bloqueio-continental | A abertura dos portos da França
+- self | A posse da cidade de Lisboa
+! Ela protegeu a viagem e, em 1810, ganhou o menor imposto.
+
+# chegada-1808
+
+id: chegada-1808-e1 | easy | understand | S01-p3
+scene: ler
+? Um romance conta a viagem da corte. Em que cidade do Brasil uma parte dos navios para primeiro?
++ Em Salvador
+- rio-sede | No Rio de Janeiro
+- revolucao-pernambucana | No Recife
+- sete-de-setembro | Em São Paulo
+! Primeiro Salvador, em janeiro. Depois o Rio, em março.
+
+id: chegada-1808-e2 | easy | remember | S01-p3, S02
+type: number
+scene: cantar
+? Você canta as datas para decorar. Em que ano a corte chega ao Brasil?
+= 1808
+! 1808: a corte chega ao Brasil.
+
+id: chegada-1808-m1 | medium | analyze | S01-p2, S01-p3
+type: order
+scene: neutral
+? Coloque os lugares da viagem em ordem.
+1 Lisboa
+2 Salvador
+3 Rio de Janeiro
+! Saída em novembro de 1807, Salvador em janeiro e Rio em março de 1808.
+
+id: chegada-1808-m2 | medium | apply | S01-p3
+scene: neutral
+? É fevereiro de 1808. O príncipe D. João já está no Brasil. Onde ele ainda não chegou?
++ Ao Rio de Janeiro
+- self | A Salvador
+- self | Ao Brasil
+- decisao-de-partir | Ao porto de Lisboa
+! Ele chegou ao Rio só em 8 de março de 1808.
+
+id: chegada-1808-m3 | medium | analyze | S01-p3
+scene: Novelas
+? O autor escreve: "Todos os navios param em Salvador". O que está errado?
++ Só uma parte dos navios parou ali
+- self | Nenhum navio parou ali
+- rio-sede | Todos os navios pararam em Lisboa
+- self | A parada foi depois do Rio
+! Uma parte dos navios parou primeiro em Salvador.
+
+id: chegada-1808-m4 | medium | analyze | S01-p3
+scene: neutral
+exam: yes
+? Quanto tempo passou entre a chegada a Salvador e a chegada ao Rio?
++ Um mês e meio, mais ou menos
+- self | Uma semana, mais ou menos
+- self | Um ano, mais ou menos
+- volta-do-rei | Treze anos
+! De 22 de janeiro a 8 de março de 1808.
+
+id: chegada-1808-h1 | hard | analyze | S01-p3, S01-p4
+kts: chegada-1808, abertura-dos-portos
+scene: dar aulas de História
+? Uma aluna diz: "D. João abriu os portos quando já morava no Rio". O que você responde?
++ Não: ele ainda estava em Salvador
+- abertura-dos-portos | Não: ele ainda estava em Lisboa
+- self | Sim: ele foi direto para o Rio
+- self | Sim: ele chegou ao Rio em janeiro
+! Os portos foram abertos em 28 de janeiro. Ao Rio ele chegou em 8 de março.
+
+id: chegada-1808-h2 | hard | evaluate | S01-p1, S01-p2, S01-p3
+kts: chegada-1808, decisao-de-partir, bloqueio-continental
+scene: neutral
+? Qual frase conta a história com a causa e a data certas?
++ Com os franceses a caminho, a corte sai e chega em 1808
+- decisao-de-partir | Com os ingleses a caminho, a corte sai e chega em 1808
+- self | Com os franceses a caminho, a corte sai e chega em 1815
+- bloqueio-continental | Com o fim do bloqueio, a corte sai e chega em 1808
+! A ameaça era francesa. A saída foi em 1807 e a chegada em 1808.
+
+id: chegada-1808-h3 | hard | analyze | S01-p2, S01-p3
+kts: chegada-1808, decisao-de-partir
+scene: neutral
+exam: yes
+? Um texto diz: "A corte saiu de Lisboa e chegou ao Rio no mesmo ano". Está certo?
++ Não: saiu em 1807 e chegou em 1808
+- self | Não: saiu em 1808 e chegou em 1815
+- decisao-de-partir | Sim: tudo aconteceu em 1808
+- self | Sim: tudo aconteceu em 1807
+! Saída: 29 de novembro de 1807. Chegada ao Rio: 8 de março de 1808.
+
+# abertura-dos-portos
+
+id: abertura-dos-portos-e1 | easy | understand | S01-p4
+scene: cozinhar
+? Uma cozinha do Rio compra panelas direto de um navio inglês. O que acabou em janeiro de 1808 para
+  isso ser possível?
++ O monopólio dos portugueses
+- bloqueio-continental | O Bloqueio Continental
+- reino-unido | O Reino Unido
+- fim-da-proibicao | A proibição das fábricas
+! Antes, só os portugueses faziam comércio com a colônia. Com os portos abertos, o monopólio acabou.
+
+id: abertura-dos-portos-e2 | easy | remember | S01-p4
+scene: futebol
+? O jogo do comércio mudou em 1808. Para quem D. João abriu os portos?
++ Para as nações amigas
+- self | Só para Portugal
+- bloqueio-continental | Só para a França
+- self | Para todos, também os inimigos
+! Em 28 de janeiro de 1808, ele abriu os portos às nações amigas.
+
+id: abertura-dos-portos-m1 | medium | apply | S01-p4
+scene: neutral
+? É 1807. Um navio inglês quer vender direto num porto do Brasil. Ele pode?
++ Não: o comércio é só dos portugueses
+- self | Sim: os portos já estão abertos
+- papel-da-inglaterra | Sim: paga 15% e vende
+- fim-da-proibicao | Não: só pode vender pano grosso
+! Até janeiro de 1808, o comércio da colônia era um monopólio dos portugueses.
+
+id: abertura-dos-portos-m2 | medium | analyze | S01-p4
+type: two
+scene: neutral
+? O que mudou com a abertura dos portos?
++ Navios de outros países vendem direto
++ O monopólio dos portugueses acabou
+- reino-unido | O Brasil deixou de ser colônia
+- fim-da-proibicao | As fábricas de tecidos foram permitidas
+- self | Os portugueses não podem mais vender
+! Outros países puderam comprar e vender direto. As fábricas e o título de reino são outras medidas.
+
+id: abertura-dos-portos-m3 | medium | analyze | S01-p4
+scene: Novelas
+? Na novela, um comerciante português reclama em fevereiro de 1808. O que ele perdeu?
++ O direito de ser o único a vender
+- self | O direito de vender no Brasil
+- papel-da-inglaterra | O menor imposto, dado a ele em 1810
+- vida-no-rio | A casa, tomada pela corte no Rio
+! Com o fim do monopólio, ele tem concorrentes de outros países.
+
+id: abertura-dos-portos-m4 | medium | apply | S01-p4
+scene: neutral
+exam: yes
+? No fim de 1808, um navio inglês vende tecidos direto no porto do Rio. O que permite isso?
++ A abertura dos portos
+- reino-unido | O Reino Unido de 1815
+- bloqueio-continental | O Bloqueio Continental
+- novas-instituicoes | A criação do Banco do Brasil
+! Em janeiro de 1808, D. João abriu os portos do Brasil às nações amigas.
+
+id: abertura-dos-portos-h1 | hard | evaluate | S01-p4, S01-p5
+kts: abertura-dos-portos, papel-da-inglaterra
+scene: dar aulas de História
+? Um aluno escreve: "Com os portos abertos, todos os países pagavam o mesmo imposto em 1810". O que você
+  corrige?
++ A Inglaterra pagava menos do que os outros
+- papel-da-inglaterra | Portugal pagava menos do que os outros
+- self | Só Portugal podia vender no Brasil
+- self | Nada: a frase está certa
+! Inglaterra 15%, Portugal 16%, outros países 24%.
+
+id: abertura-dos-portos-h2 | hard | analyze | S01-p1, S01-p4
+kts: abertura-dos-portos, bloqueio-continental
+scene: neutral
+? O que o Bloqueio Continental e a abertura dos portos têm de diferente para os ingleses?
++ O bloqueio fecha portos, e a abertura dá novos
+- self | O bloqueio abre portos, e a abertura fecha
+- bloqueio-continental | Os dois fecham os portos do Brasil
+- self | Os dois são decisões de D. João
+! Napoleão fechou os portos da Europa em 1806. D. João abriu os do Brasil em 1808.
+
+id: abertura-dos-portos-h3 | hard | analyze | S01-p4, S01-p8
+kts: abertura-dos-portos, fim-da-proibicao
+scene: neutral
+exam: yes
+? D. João tomou duas medidas econômicas em 1808. O que cada uma liberou?
++ Janeiro: o comércio. Abril: as fábricas
+- self | Janeiro: as fábricas. Abril: o comércio
+- fim-da-proibicao | Janeiro: o comércio. Abril: o pano grosso
+- self | As duas liberaram só o comércio
+! Portos em 28 de janeiro, fábricas de tecidos em 1º de abril.
+
+# papel-da-inglaterra
+
+id: papel-da-inglaterra-e1 | easy | understand | S01-p5
+scene: perfumes
+? Em 1810, um perfume inglês entra no Brasil. Que imposto ele paga?
++ O menor de todos
+- self | O maior de todos
+- self | O mesmo de Portugal
+- abertura-dos-portos | Nenhum
+! Os tratados de 1810 deram à Inglaterra o menor imposto: 15%.
+
+id: papel-da-inglaterra-e2 | easy | remember | S01-p5
+type: pairs
+scene: perfumes
+? Três perfumes chegam ao Brasil em 1810. Ligue a origem ao imposto.
+= Inglaterra :: 15%
+= Portugal :: 16%
+= outros países :: 24%
+! A Inglaterra pagava menos do que o próprio Portugal.
+
+id: papel-da-inglaterra-m1 | medium | apply | S01-p5
+type: number
+scene: neutral
+? Em 1810, chegam produtos da França no valor de 1.000. Quanto pagam de imposto?
+= 240
+! A França está em "outros países": 24% de 1.000 são 240.
+calc: 1000 * 24 / 100 = 240
+
+id: papel-da-inglaterra-m2 | medium | analyze | S01-p5
+scene: neutral
+? Produtos iguais, de 1.000, chegam da Inglaterra e de Portugal em 1810. Qual paga mais?
++ O de Portugal: 10 a mais
+- self | O da Inglaterra: 10 a mais
+- self | O de Portugal: 90 a mais
+- abertura-dos-portos | Os dois pagam igual
+! 16% de 1.000 são 160, e 15% são 150.
+calc: 1000 * 16 / 100 - 1000 * 15 / 100 = 10
+
+id: papel-da-inglaterra-m3 | medium | analyze | S01-p4, S01-p5
+type: two
+scene: Novelas
+? A Inglaterra é a amiga que ajuda e depois cobra. Quais são as duas cenas certas?
++ Ela protege a viagem da corte
++ Ela ganha vantagens no comércio
+- bloqueio-continental | Ela manda fechar os portos da Europa
+- self | Ela paga o maior imposto em 1810
+- revolucao-do-porto | Ela exige a volta do rei
+! Primeiro a escolta, depois o menor imposto.
+
+id: papel-da-inglaterra-m4 | medium | analyze | S01-p4, S01-p5
+scene: neutral
+exam: yes
+? O que é surpreendente na tabela de impostos de 1810?
++ A Inglaterra paga menos do que Portugal
+- self | Portugal paga menos do que a Inglaterra
+- self | A Inglaterra não paga imposto
+- abertura-dos-portos | Só Portugal pode vender
+! O Brasil era governado pela corte portuguesa, mas o menor imposto era o inglês.
+
+id: papel-da-inglaterra-h1 | hard | evaluate | S01-p2, S01-p5
+kts: papel-da-inglaterra, decisao-de-partir, abertura-dos-portos
+scene: dar aulas de História
+? Você quer mostrar à turma por que a Inglaterra ganhou tanto. Que sequência usa?
++ Escolta em 1807, portos em 1808, imposto menor em 1810
+- decisao-de-partir | Ataque a Lisboa em 1807, portos em 1808, imposto menor em 1810
+- abertura-dos-portos | Escolta em 1807, monopólio inglês em 1808, imposto menor em 1810
+- self | Escolta em 1807, portos em 1808, imposto maior em 1810
+! Ela protegeu a corte e depois ganhou vantagens no comércio.
+
+id: papel-da-inglaterra-h2 | hard | analyze | S01-p4, S01-p5
+kts: papel-da-inglaterra, abertura-dos-portos
+scene: neutral
+? Em 1808 os portos abriram para as nações amigas. O que os tratados de 1810 acrescentaram?
++ Uma vantagem só para a Inglaterra
+- abertura-dos-portos | O fim do monopólio dos portugueses
+- self | Uma vantagem só para Portugal
+- self | Um imposto igual para todos
+! Em 1808 outros países puderam entrar. Em 1810 a Inglaterra ganhou o menor imposto.
+
+id: papel-da-inglaterra-h3 | hard | evaluate | S01-p4, S01-p5
+kts: papel-da-inglaterra, abertura-dos-portos
+scene: neutral
+exam: yes
+? Um comerciante paga 24% de imposto em 1810. O que você sabe sobre os produtos dele?
++ Não vêm nem de Portugal nem da Inglaterra
+- self | Vêm de Portugal
+- self | Vêm da Inglaterra
+- abertura-dos-portos | Entraram antes de 1808
+! 24% era o imposto dos outros países.
+
+# rio-sede
+
+id: rio-sede-e1 | easy | understand | S01-p6
+scene: Novelas
+? O cenário principal muda em 1808. De onde o governo português passa a decidir?
++ Do Rio de Janeiro
+- self | De Lisboa
+- chegada-1808 | De Salvador
+- sete-de-setembro | De São Paulo
+! A partir de 1808, o Rio virou a sede do governo português.
+
+id: rio-sede-e2 | easy | remember | S01-p6
+scene: música
+? Um samba fala da sede da corte. O que "sede" quer dizer aqui?
++ O lugar de onde se governa
+- novas-instituicoes | O lugar onde se imprimem livros
+- abertura-dos-portos | O porto que recebe mais navios
+- self | A casa onde o rei nasceu
+! Sede é o lugar de onde sai o governo. Em 1808, passou a ser o Rio.
+
+id: rio-sede-m1 | medium | apply | S01-p6
+scene: neutral
+? É 1810. Uma província do Brasil espera uma decisão do governo. De onde ela vem?
++ Do Rio
+- self | De Lisboa
+- papel-da-inglaterra | Da Inglaterra
+- cortes-de-lisboa | Das Cortes de Lisboa
+! As decisões que antes vinham de Lisboa passaram a ser tomadas no Rio.
+
+id: rio-sede-m2 | medium | analyze | S01-p6
+scene: neutral
+? Em 1808 o governo mudou de cidade. O que não mudou?
++ Ele continuou a ser português
+- self | Ele continuou em Lisboa
+- reino-unido | O Brasil já era um reino
+- sete-de-setembro | O Brasil já era independente
+! O Rio virou a sede do governo português. O Brasil ainda era colônia.
+
+id: rio-sede-m3 | medium | analyze | S01-p6
+type: two
+scene: neutral
+? Quais frases descrevem o Rio a partir de 1808?
++ É a sede do governo português
++ Tem cerca de 60 mil habitantes
+- sete-de-setembro | É a capital de um país independente
+- chegada-1808 | É a primeira parada dos navios
+- self | Recebe as ordens de Lisboa
+! A cidade tinha cerca de 60 mil habitantes e passou a decidir.
+
+id: rio-sede-m4 | medium | analyze | S01-p6
+scene: neutral
+exam: yes
+? Qual foi a mudança mais importante no Rio em 1808, para o governo?
++ As decisões passaram a ser tomadas ali
+- sete-de-setembro | A cidade proclamou a Independência
+- revolucao-pernambucana | A cidade virou uma república
+- self | As decisões passaram a vir de Lisboa
+! Antes elas vinham de Lisboa.
+
+id: rio-sede-h1 | hard | evaluate | S01-p6, S01-p7
+kts: rio-sede, novas-instituicoes
+scene: dar aulas de História
+? Um aluno pergunta: "Por que criar um banco e uma imprensa logo em 1808?" O que explica melhor?
++ O governo agora estava no Rio e precisava deles
+- novas-instituicoes | O Rio já tinha os dois antes da corte
+- self | O governo ficou em Lisboa e queria se despedir
+- novas-instituicoes | Portugal não tinha nenhum dos dois
+! A corte criou no Rio o que antes só existia em Portugal.
+
+id: rio-sede-h2 | hard | analyze | S01-p3, S01-p6
+kts: rio-sede, chegada-1808
+scene: neutral
+? Salvador recebeu parte da corte primeiro, mas a sede foi outra. O que isso mostra?
++ Chegar primeiro não é o mesmo que virar sede
+- chegada-1808 | A corte nunca passou por Salvador
+- self | Salvador foi a sede até 1815
+- chegada-1808 | A corte chegou primeiro ao Rio
+! Parte dos navios parou em Salvador. O governo ficou no Rio.
+
+id: rio-sede-h3 | hard | analyze | S01-p6, S01-p10
+kts: rio-sede, custo-da-corte
+scene: neutral
+exam: yes
+? Para as províncias, a sede no Rio tinha dois efeitos. Quais?
++ As ordens vinham do Rio, e o dinheiro ia para lá
+- custo-da-corte | As ordens vinham do Rio, e o dinheiro vinha de lá
+- self | As ordens vinham de Lisboa, e o dinheiro ia para o Rio
+- custo-da-corte | As ordens vinham do Rio, e os impostos acabaram
+! O Rio decidia, e as províncias mandavam muito dinheiro para manter a corte.
+
+# novas-instituicoes
+
+id: novas-instituicoes-e1 | easy | remember | S01-p7
+type: order
+scene: ler
+? Coloque em ordem o que a corte criou em 1808. Comece pela melhor notícia para quem gosta de ler.
+1 Impressão Régia
+2 Jardim Botânico
+3 Banco do Brasil
+! Maio, junho e outubro de 1808: papel, plantas, dinheiro.
+
+id: novas-instituicoes-e2 | easy | understand | S01-p7
+scene: cozinhar
+? Uma cozinheira gosta de plantas. Que lugar a corte criou para elas em 1808?
++ O Jardim Botânico
+- self | A Impressão Régia
+- self | O Banco do Brasil
+- vida-no-rio | A Gazeta do Rio de Janeiro
+! O Jardim Botânico é de 13 de junho de 1808.
+
+id: novas-instituicoes-m1 | medium | apply | S01-p7
+type: pairs
+scene: neutral
+? Ligue a instituição ao que ela trata.
+= Impressão Régia :: imprimir
+= Jardim Botânico :: plantas
+= Banco do Brasil :: dinheiro
+! As três são de 1808.
+
+id: novas-instituicoes-m2 | medium | apply | S01-p7
+scene: neutral
+? É agosto de 1808. O que ainda não existe no Rio?
++ O Banco do Brasil
+- self | A Impressão Régia
+- self | O Jardim Botânico
+- rio-sede | O governo português
+! O banco é de 12 de outubro de 1808. Os outros são de maio e junho.
+
+id: novas-instituicoes-m3 | medium | analyze | S01-p7
+scene: futebol
+? A corte montou um time novo no Rio em 1808. O que as três instituições têm em comum?
++ Antes, só existiam em Portugal
+- self | Antes, já existiam no Rio
+- papel-da-inglaterra | Foram criadas pela Inglaterra
+- constituicao | São poderes da Constituição
+! A corte criou no Rio o que antes só existia em Portugal.
+
+id: novas-instituicoes-m4 | medium | analyze | S01-p7
+type: two
+scene: neutral
+exam: yes
+? Quais destas instituições a corte criou em 1808?
++ Impressão Régia
++ Banco do Brasil
+- cortes-de-lisboa | Cortes de Lisboa
+- constituicao | Poder Moderador
+- sete-de-setembro | Conselho do Ipiranga
+! Com o Jardim Botânico, são três.
+
+id: novas-instituicoes-h1 | hard | analyze | S01-p7, S01-p9
+kts: novas-instituicoes, vida-no-rio
+scene: ler
+? Em setembro de 1808 você lê o primeiro jornal impresso no Brasil. Por que ele não saiu em janeiro?
++ A Impressão Régia só foi criada em maio
+- self | O Banco do Brasil só foi criado em maio
+- vida-no-rio | O jornal já existia, mas vinha de Salvador
+- self | A Impressão Régia só foi criada em outubro
+! Para imprimir, era preciso uma impressora. A Gazeta é de 10 de setembro.
+
+id: novas-instituicoes-h2 | hard | evaluate | S01-p6, S01-p7
+kts: novas-instituicoes, rio-sede
+scene: neutral
+? O que as novas instituições dizem sobre os planos da corte no Rio?
++ Ela queria governar dali de verdade
+- rio-sede | Ela só estava de passagem para Salvador
+- self | Ela queria fechar as de Portugal
+- rio-sede | Ela não tinha governo no Rio
+! O Rio era a sede. Com imprensa e banco, o governo tinha o que antes só existia em Portugal.
+
+id: novas-instituicoes-h3 | hard | analyze | S01-p7, S01-p8
+kts: novas-instituicoes, fim-da-proibicao, abertura-dos-portos
+scene: neutral
+exam: yes
+? 1808 foi um ano cheio. Qual é a ordem certa?
++ Portos, fábricas permitidas, Impressão Régia, Banco do Brasil
+- fim-da-proibicao | Portos, Impressão Régia, Banco do Brasil, fábricas permitidas
+- abertura-dos-portos | Fábricas permitidas, Impressão Régia, Banco do Brasil, portos
+- self | Portos, fábricas permitidas, Banco do Brasil, Impressão Régia
+! Janeiro, abril, maio e outubro.
+
+# fim-da-proibicao
+
+id: fim-da-proibicao-e1 | easy | understand | S01-p8
+scene: Novelas
+? A mãe proíbe, o filho libera. O que D. João permite em abril de 1808?
++ As fábricas de tecidos
+- abertura-dos-portos | Os navios de outros países
+- novas-instituicoes | O primeiro banco
+- vida-no-rio | O primeiro jornal
+! D. Maria I proibiu as fábricas em 1785. D. João acabou com a proibição.
+
+id: fim-da-proibicao-e2 | easy | remember | S01-p8
+scene: música
+? Um samba lembra o tempo da proibição. Que tecido ainda se podia fazer?
++ Pano grosso
+- self | Pano fino
+- papel-da-inglaterra | Tecido inglês
+- self | Nenhum
+! Só o pano grosso, usado nas roupas dos escravizados.
+
+id: fim-da-proibicao-m1 | medium | apply | S01-p8
+type: number
+scene: neutral
+? A proibição começou em 1785 e acabou em 1808. Quantos anos durou?
+= 23
+! 1808 − 1785 = 23 anos.
+calc: 1808 - 1785 = 23
+
+id: fim-da-proibicao-m2 | medium | apply | S01-p8
+scene: neutral | 1800
+? É 1800. Alguém quer fazer tecido fino para vender no Brasil. O que diz a lei?
++ É proibido
+- self | É permitido
+- papel-da-inglaterra | É permitido só para ingleses
+- abertura-dos-portos | É permitido nos portos abertos
+! De 1785 a 1808, só se podia fazer pano grosso.
+
+id: fim-da-proibicao-m3 | medium | analyze | S01-p8
+type: two
+scene: neutral
+? Quais frases sobre a proibição das fábricas são certas?
++ D. Maria I a criou
++ Havia uma exceção: o pano grosso
+- self | D. João a criou
+- abertura-dos-portos | Ela impedia navios de outros países
+- self | Ela acabou em 1822
+! A lei é de 1785 e acabou em 1º de abril de 1808.
+
+id: fim-da-proibicao-m4 | medium | apply | S01-p8
+scene: neutral
+exam: yes
+? No fim de 1808, um comerciante quer abrir uma fábrica de tecidos no Rio. Ele pode?
++ Sim. A proibição acabou em abril
+- self | Não. Só depois de 1822
+- papel-da-inglaterra | Não. Só os ingleses podem
+- abertura-dos-portos | Sim. Isso nunca foi proibido
+! Desde 1785, fábricas de tecidos eram proibidas no Brasil. D. João acabou com isso em abril de 1808.
+
+id: fim-da-proibicao-h1 | hard | evaluate | S01-p5, S01-p8
+kts: fim-da-proibicao, papel-da-inglaterra, abertura-dos-portos
+scene: dar aulas de História
+? Um aluno diz: "A partir de 1810, uma nova fábrica no Brasil não tinha concorrentes". O que você
+  responde?
++ Tinha: os tecidos ingleses entravam com 15%
+- papel-da-inglaterra | Tinha: os tecidos ingleses entravam com 24%
+- abertura-dos-portos | Não tinha: só Portugal podia vender
+- self | Não havia fábricas: continuavam proibidas
+! As fábricas eram permitidas desde 1808, mas os produtos ingleses pagavam pouco imposto.
+
+id: fim-da-proibicao-h2 | hard | analyze | S01-p4, S01-p8
+kts: fim-da-proibicao, abertura-dos-portos
+scene: neutral
+? Antes de 1808, por que era difícil comprar um tecido fino que não viesse de comerciantes
+  portugueses?
++ Fábricas proibidas aqui, e portos fechados para outros
+- self | Fábricas permitidas aqui, mas portos fechados
+- abertura-dos-portos | Fábricas proibidas aqui, mas portos abertos a todos
+- self | Só se podia fazer tecido fino, nunca pano grosso
+! A lei de 1785 proibia as fábricas. O comércio era um monopólio dos portugueses.
+
+id: fim-da-proibicao-h3 | hard | analyze | S01-p8, S01-p12
+kts: fim-da-proibicao, decisao-de-partir, chegada-1808
+scene: neutral
+exam: yes
+? Em abril de 1808, D. João acaba com uma lei de D. Maria I, que ainda é viva. Com que poder?
++ Ele é o regente e governa no lugar dela
+- self | Ele já é o rei, e ela não governa mais
+- chegada-1808 | Ele ainda está em Lisboa e governa de lá
+- decisao-de-partir | Ele obedece a uma ordem das tropas francesas
+! D. Maria I morreu só em 1816. Até lá, D. João governou como regente.
+
+# vida-no-rio
+
+id: vida-no-rio-e1 | easy | understand | S01-p9
+scene: Novelas
+? Uma moradora do Rio vê as letras P.R. na porta em 1808. O que ela tem de fazer?
++ Sair da casa
+- custo-da-corte | Pagar mais imposto
+- novas-instituicoes | Ir ao banco
+- self | Receber o jornal
+! A corte precisou de casas. P.R. era Príncipe Regente, mas virou "Ponha-se na Rua".
+
+id: vida-no-rio-e2 | easy | remember | S01-p9
+scene: ler
+? Você gosta de ler jornal. Qual foi o primeiro impresso no Brasil?
++ Gazeta do Rio de Janeiro
+- novas-instituicoes | Impressão Régia
+- self | Gazeta de Lisboa
+- self | Príncipe Regente
+! Saiu em 10 de setembro de 1808.
+
+id: vida-no-rio-m1 | medium | analyze | S01-p9
+scene: neutral
+? Por que a piada dizia "Ponha-se na Rua"?
++ As letras P.R. tiravam gente de casa
+- self | A corte morava na rua
+- custo-da-corte | Os impostos eram pagos na rua
+- self | O jornal era vendido na rua
+! P.R. queria dizer Príncipe Regente. Para os moradores, queria dizer sair.
+
+id: vida-no-rio-m2 | medium | analyze | S01-p9
+type: two
+scene: neutral
+? Quais mudanças aconteceram no Rio em 1808?
++ Moradores perderam as suas casas
++ Saiu um jornal impresso
+- revolucao-pernambucana | Rebeldes criaram uma república
+- d-joao | D. João foi aclamado rei
+- self | A corte deu casas novas a todos
+! A corte trouxe novidades, mas também problemas.
+
+id: vida-no-rio-m3 | medium | analyze | S01-p9
+scene: Novelas
+? A novela mostra um morador triste e um leitor feliz no Rio de 1808. Por quê?
++ Um perdeu a casa, o outro ganhou um jornal
+- self | Um perdeu o jornal, o outro ganhou uma casa
+- fim-da-proibicao | Um perdeu a fábrica, o outro ganhou um banco
+- abertura-dos-portos | Um perdeu o navio, o outro ganhou um porto
+! A corte tomou casas, e em setembro saiu a Gazeta do Rio de Janeiro.
+
+id: vida-no-rio-m4 | medium | apply | S01-p9
+scene: neutral
+exam: yes
+? Numa porta do Rio de 1808 estão as letras P.R. O que elas queriam dizer oficialmente?
++ Príncipe Regente
+- self | Ponha-se na Rua
+- novas-instituicoes | Papel da Régia
+- reino-unido | Portugal e Reino
+! "Ponha-se na Rua" era a piada dos moradores.
+
+id: vida-no-rio-h1 | hard | evaluate | S01-p6, S01-p9
+kts: vida-no-rio, rio-sede
+scene: dar aulas de História
+? Um aluno escreve: "Todos no Rio ganharam com a chegada da corte". Que fato mostra o contrário?
++ Muitos moradores tiveram de sair de casa
+- rio-sede | O Rio deixou de ser a sede do governo
+- self | O primeiro jornal foi proibido
+- rio-sede | As decisões continuaram em Lisboa
+! A cidade ganhou importância, mas muita gente perdeu a casa.
+
+id: vida-no-rio-h2 | hard | analyze | S01-p9, S01-p10
+kts: vida-no-rio, custo-da-corte
+scene: neutral
+? A corte pesou no Rio e nas províncias, de formas diferentes. Como?
++ No Rio, com as casas. Nas províncias, com o dinheiro
+- self | No Rio, com o jornal. Nas províncias, com as casas
+- custo-da-corte | No Rio, com a seca. Nas províncias, com as festas
+- custo-da-corte | No Rio, com as casas. As províncias não pagaram nada
+! Moradores do Rio saíram das casas. As províncias mandavam muito dinheiro.
+
+id: vida-no-rio-h3 | hard | analyze | S01-p7, S01-p9
+kts: vida-no-rio, novas-instituicoes
+scene: neutral
+exam: yes
+? Qual instituição de maio de 1808 combina com a Gazeta de setembro?
++ A Impressão Régia: servia para imprimir
+- novas-instituicoes | O Banco do Brasil: servia para pagar
+- novas-instituicoes | O Jardim Botânico: servia para plantar
+- self | Nenhuma: a Gazeta era escrita à mão
+! A Gazeta foi o primeiro jornal impresso no Brasil.
+
+# custo-da-corte
+
+id: custo-da-corte-e1 | easy | understand | S01-p10
+scene: cozinhar
+? Uma festa da corte no Rio tem muita comida. Quem ajuda a pagar?
++ As províncias
+- papel-da-inglaterra | A Inglaterra
+- self | Só os moradores do Rio
+- bloqueio-continental | Napoleão
+! As províncias mandavam muito dinheiro ao Rio.
+
+id: custo-da-corte-e2 | easy | remember | S01-p10
+scene: música
+? Um samba de protesto fala dos impostos da corte. Em que província havia muito descontentamento?
++ Pernambuco
+- guerras | Piauí
+- guerras | Maranhão
+- sete-de-setembro | São Paulo
+! Em Pernambuco, os impostos altos causaram muito descontentamento.
+
+id: custo-da-corte-m1 | medium | analyze | S01-p10
+type: two
+scene: neutral
+? Em que a corte gastava o dinheiro das províncias?
++ Salários e comida
++ Roupas e festas
+- reconhecimento | Um pagamento a Portugal
+- bloqueio-continental | O exército de Napoleão
+- self | Ajuda para Pernambuco
+! Manter a corte custava caro: salários, comida, roupas e festas.
+
+id: custo-da-corte-m2 | medium | analyze | S01-p10
+scene: neutral
+? Por que uma província longe do Rio podia ficar descontente com a corte?
++ Pagava muito para mantê-la
+- vida-no-rio | Perdia as casas para a corte
+- self | Recebia dinheiro demais
+- rio-sede | Tinha de governar no lugar dela
+! O dinheiro saía das províncias e ia para o Rio.
+
+id: custo-da-corte-m3 | medium | analyze | S01-p10
+type: order
+scene: Novelas
+? Coloque em ordem a trama do dinheiro.
+1 A corte se instala no Rio
+2 Os gastos crescem
+3 As províncias pagam mais impostos
+4 Pernambuco fica descontente
+! Primeiro o gasto, depois o imposto, depois a revolta.
+
+id: custo-da-corte-m4 | medium | analyze | S01-p10
+scene: neutral
+exam: yes
+? Qual frase explica o caminho do dinheiro na época da corte?
++ Saía das províncias e ia para o Rio
+- self | Saía do Rio e ia para as províncias
+- papel-da-inglaterra | Saía da Inglaterra e ia para Pernambuco
+- volta-do-rei | Saía de Lisboa e ia para as províncias
+! Para manter a corte, as províncias mandavam muito dinheiro ao Rio.
+
+id: custo-da-corte-h1 | hard | evaluate | S01-p7, S01-p10
+kts: custo-da-corte, novas-instituicoes, rio-sede
+scene: dar aulas de História
+? Dois alunos discutem. Um diz: "A corte só trouxe coisas boas". O que o outro pode responder?
++ Trouxe instituições, mas as províncias pagaram caro
+- novas-instituicoes | Trouxe impostos, mas nenhuma instituição
+- self | Trouxe festas, mas as províncias não pagaram nada
+- rio-sede | Trouxe gastos, mas o governo ficou em Lisboa
+! Houve banco, imprensa e jardim. E houve impostos altos.
+
+id: custo-da-corte-h2 | hard | analyze | S01-p6, S01-p10
+kts: custo-da-corte, rio-sede
+scene: neutral
+? O Rio virou a sede do governo. O que isso significou para o dinheiro das províncias?
++ Uma grande parte ia para manter a corte
+- rio-sede | Tudo continuou a ser decidido em Lisboa
+- self | Elas não pagavam mais impostos
+- rio-sede | Cada província virou uma sede
+! A sede mudou para o Rio, e as províncias pagavam salários, comida, roupas e festas.
+
+id: custo-da-corte-h3 | hard | analyze | S01-p10, S01-p13
+kts: custo-da-corte, revolucao-pernambucana
+scene: neutral
+exam: yes
+? O que liga as festas da corte no Rio à revolta no Recife?
++ Os impostos que pagavam a corte
+- revolucao-pernambucana | A seca, que acabou com as festas no Rio
+- self | O dinheiro que o Rio mandava ao Recife
+- revolucao-pernambucana | Os rebeldes, que moravam na corte
+! Os rebeldes de 1817 reclamavam dos impostos cobrados pela corte.
+
+# reino-unido
+
+id: reino-unido-e1 | easy | understand | S01-p11
+scene: futebol
+? O Brasil "sobe de divisão" em 1815. O que ele deixa de ser?
++ Uma colônia
+- self | Um reino
+- imperador | Um império
+- revolucao-pernambucana | Uma república
+! Em 16 de dezembro de 1815, o Brasil virou um reino.
+
+id: reino-unido-e2 | easy | remember | S02, S01-p11
+type: number
+scene: cantar
+? Você canta: "o Brasil vira reino!". De que ano é o refrão?
+= 1815
+! 1815: Reino Unido a Portugal e Algarves.
+
+id: reino-unido-m1 | medium | analyze | S01-p11
+scene: neutral
+? Em 1816, o Brasil é reino. Ele já é independente?
++ Não: está unido a Portugal e Algarves
+- sete-de-setembro | Sim: desde 1815
+- self | Não: ainda é uma colônia
+- self | Sim: Portugal é que virou colônia
+! O título mudou, mas a união com Portugal continuou.
+
+id: reino-unido-m2 | medium | analyze | S01-p11
+type: two
+scene: neutral
+? Com quem o Brasil forma o Reino Unido?
++ Portugal
++ Algarves
+- papel-da-inglaterra | Inglaterra
+- bloqueio-continental | França
+- guerras | Bahia
+! Reino do Brasil, unido a Portugal e Algarves.
+
+id: reino-unido-m3 | medium | analyze | S01-p11
+scene: Novelas
+? O Brasil recebe uma promoção em 1815. O que muda, e o que fica igual?
++ Muda o título, e a corte fica no Rio
+- self | Muda a corte, e o título fica igual
+- volta-do-rei | Muda o título, e a corte volta a Lisboa
+- sete-de-setembro | Muda tudo: o Brasil se separa
+! De colônia a reino, com a corte no Rio de Janeiro.
+
+id: reino-unido-m4 | medium | apply | S01-p11
+scene: neutral
+exam: yes
+? Um documento de 1817 chama o Brasil de "reino". Isso está certo?
++ Sim: desde dezembro de 1815
+- self | Não: ele era colônia até 1822
+- imperador | Não: ele já era um império
+- chegada-1808 | Sim: desde a chegada em 1808
+! Em 16 de dezembro de 1815, o Brasil deixou de ser colônia.
+
+id: reino-unido-h1 | hard | evaluate | S01-p6, S01-p11
+kts: reino-unido, rio-sede
+scene: dar aulas de História
+? Uma aluna pergunta: "Que sentido tinha chamar de colônia o lugar da corte?" O que você explica?
++ O governo estava no Rio, e em 1815 o título mudou
+- rio-sede | O governo estava em Lisboa, e em 1815 veio ao Rio
+- self | O Brasil foi colônia até a Independência
+- self | O Brasil virou reino antes de a corte chegar
+! O Rio era a sede desde 1808. Sete anos depois, o Brasil virou reino.
+
+id: reino-unido-h2 | hard | analyze | S01-p4, S01-p11
+kts: reino-unido, abertura-dos-portos, fim-da-proibicao
+scene: neutral
+? Portos, fábricas, título de reino: o que foi diferente em 1815?
++ Mudou o lugar do Brasil, não só a economia
+- abertura-dos-portos | Mudou o comércio, com o fim do monopólio
+- fim-da-proibicao | Mudou a indústria, com as fábricas de tecidos
+- self | Não mudou nada: era só a data da chegada
+! Em 1808 mudaram o comércio e as fábricas. Em 1815 o Brasil deixou de ser colônia.
+
+id: reino-unido-h3 | hard | analyze | S01-p11, S01-p12
+kts: reino-unido, d-joao
+scene: neutral
+exam: yes
+? Quando o Brasil virou reino, em dezembro de 1815, quem governava, e com que título?
++ D. João, ainda como regente
+- d-joao | D. João, já como rei
+- self | D. Pedro, como imperador
+- d-joao | D. Maria I, no Rio, sem regente
+! D. Maria I morreu em março de 1816. Só então D. João se tornou rei.
+
+# d-joao
+
+id: d-joao-e1 | easy | understand | S01-p12
+scene: dar aulas de História
+? Na sala de aula: quem governava em 1808, e com que título?
++ D. João, príncipe regente
+- d-pedro | D. Pedro, príncipe regente
+- self | D. João, rei
+- imperador | D. Pedro, imperador
+! D. João governava como regente no lugar da mãe, D. Maria I.
+
+id: d-joao-e2 | easy | remember | S01-p12
+scene: Novelas
+? A mãe morre em 1816, e o filho muda de título. O que D. João se torna?
++ Rei
+- self | Regente
+- imperador | Imperador
+- constituicao | Deputado
+! D. Maria I morreu em 20 de março de 1816, e ele se tornou rei.
+
+id: d-joao-m1 | medium | analyze | S01-p12
+type: order
+scene: neutral
+? Coloque em ordem a vida de D. João no Brasil.
+1 Chega como regente
+2 D. Maria I morre
+3 É aclamado no Rio
+4 Volta para Lisboa
+! 1808, 1816, 1818 e 1821.
+
+id: d-joao-m2 | medium | apply | S01-p12
+scene: neutral
+? É 1817. Que título tem D. João?
++ Rei
+- self | Príncipe regente
+- imperador | Imperador
+- self | Nenhum: a aclamação foi só em 1818
+! Ele se tornou rei em 1816. A aclamação de 1818 foi a festa.
+
+id: d-joao-m3 | medium | analyze | S01-p12
+scene: cantar
+? Um coro canta na aclamação de D. João VI. Em que cidade?
++ No Rio de Janeiro
+- volta-do-rei | Em Lisboa
+- chegada-1808 | Em Salvador
+- revolucao-do-porto | No Porto
+! A aclamação foi no Rio, em 6 de fevereiro de 1818.
+
+id: d-joao-m4 | medium | analyze | S01-p12
+scene: neutral
+exam: yes
+? Quanto tempo passou entre a morte de D. Maria I e a aclamação de D. João VI?
++ Quase dois anos
+- self | Quase dois meses
+- volta-do-rei | Treze anos
+- self | Um dia
+! Ela morreu em março de 1816. A aclamação foi em fevereiro de 1818.
+
+id: d-joao-h1 | hard | evaluate | S01-p8, S01-p12
+kts: d-joao, fim-da-proibicao, decisao-de-partir
+scene: dar aulas de História
+? Um aluno escreve: "Em 1808, o rei D. João VI permitiu as fábricas". O que você corrige?
++ Em 1808 ele era regente, não rei
+- fim-da-proibicao | Em 1808 ele proibiu as fábricas
+- decisao-de-partir | Em 1808 ele ainda estava em Lisboa
+- self | Nada: ele era rei desde 1785
+! A medida é dele, mas ele se tornou rei só em 1816.
+
+id: d-joao-h2 | hard | analyze | S01-p11, S01-p12
+kts: d-joao, reino-unido
+scene: neutral
+? Quais foram as duas mudanças de título entre 1815 e 1816?
++ O Brasil virou reino, e D. João virou rei
+- self | O Brasil virou reino, e D. João virou regente
+- reino-unido | O Brasil virou império, e D. João virou rei
+- reino-unido | O Brasil virou colônia, e D. João virou rei
+! Dezembro de 1815 para o Brasil, março de 1816 para D. João.
+
+id: d-joao-h3 | hard | analyze | S01-p12, S01-p13
+kts: d-joao, revolucao-pernambucana, reino-unido
+scene: neutral
+exam: yes
+? A corte derrotou a revolta do Recife em 1817. Quem era o rei, e o Brasil era colônia ou reino?
++ D. João era rei, e o Brasil era reino
+- self | D. João era só regente, e o Brasil era reino
+- reino-unido | D. João era rei, e o Brasil era colônia
+- revolucao-pernambucana | Ninguém: o Recife governava todo o Brasil
+! O Brasil virou reino em 1815, e D. João se tornou rei em 1816.
+
+# revolucao-pernambucana
+
+id: revolucao-pernambucana-e1 | easy | remember | S01-p13
+scene: música
+? Você escreve um samba sobre o Recife em 1817. Do que os rebeldes reclamam na letra?
++ Dos impostos cobrados pela corte
+- abertura-dos-portos | Da abertura dos portos
+- revolucao-do-porto | Da falta de uma Constituição
+- d-pedro | Da partida de D. Pedro
+! Os rebeldes reclamavam dos impostos. A seca de 1816 tinha piorado a fome.
+
+id: revolucao-pernambucana-e2 | easy | understand | S01-p13
+scene: Novelas
+? Os rebeldes tomam o poder no Recife em 1817. O que eles criam?
++ Uma república
+- reino-unido | Um reino
+- imperador | Um império
+- revolucao-do-porto | Uma assembleia em Lisboa
+! Tomaram o poder em 6 de março de 1817 e criaram uma república.
+
+id: revolucao-pernambucana-m1 | medium | analyze | S01-p13
+type: two
+scene: neutral
+? O que aumentou o descontentamento em Pernambuco antes de 1817?
++ Os impostos da corte
++ A seca de 1816
+- revolucao-do-porto | A volta do rei
+- constituicao | A Constituição outorgada
+- bloqueio-continental | As tropas francesas
+! Impostos altos e fome.
+
+id: revolucao-pernambucana-m2 | medium | analyze | S01-p13
+scene: neutral
+? Como terminou a república criada no Recife em 1817?
++ A corte a derrotou no mesmo ano
+- self | Ela durou até 1822
+- guerras | Ela acabou em 2 de julho de 1823
+- revolucao-do-porto | Ela conseguiu uma Constituição
+! A corte derrotou o movimento ainda em 1817.
+
+id: revolucao-pernambucana-m3 | medium | analyze | S01-p10, S01-p13
+type: order
+scene: ler
+? Um livro conta a revolta em quatro capítulos. Coloque em ordem.
+1 Impostos altos para manter a corte
+2 Seca e mais fome
+3 Rebeldes tomam o Recife
+4 A corte vence
+! A seca é de 1816, a revolta e a derrota são de 1817.
+
+id: revolucao-pernambucana-m4 | medium | analyze | S01-p13
+scene: neutral
+exam: yes
+? Em 1817, rebeldes tomam o Recife e reclamam dos impostos da corte. Que movimento é este?
++ Revolução Pernambucana
+- revolucao-do-porto | Revolução do Porto
+- self | Bloqueio Continental
+- guerras | Guerras de independência
+! Foi no Recife, em 1817. A Revolução do Porto foi em Portugal, em 1820.
+
+id: revolucao-pernambucana-h1 | hard | evaluate | S01-p10, S01-p13
+kts: revolucao-pernambucana, custo-da-corte
+scene: dar aulas de História
+? Um aluno diz: "A revolta de 1817 foi só por causa da seca". O que falta?
++ Os impostos altos que pagavam a corte
+- custo-da-corte | O dinheiro que a corte mandava a Pernambuco
+- self | O fim da república antes de 1816
+- self | Nada: a seca foi a única causa
+! A seca piorou a fome. Mas os rebeldes reclamavam dos impostos.
+
+id: revolucao-pernambucana-h2 | hard | analyze | S01-p11, S01-p13
+kts: revolucao-pernambucana, reino-unido
+scene: neutral
+? Em 1817 o Brasil já era reino. O que os rebeldes do Recife queriam de diferente?
++ Uma república
+- reino-unido | Que o Brasil deixasse de ser colônia
+- self | Que a corte fosse para o Recife
+- reino-unido | Que o Brasil se unisse a Portugal
+! O título de reino não acabou com os impostos. Eles criaram uma república.
+
+id: revolucao-pernambucana-h3 | hard | analyze | S01-p6, S01-p10, S01-p13
+kts: revolucao-pernambucana, custo-da-corte, rio-sede
+scene: neutral
+exam: yes
+? Por que os rebeldes do Recife, em 1817, estavam contra o governo do Rio, e não contra o de Lisboa?
++ A corte que cobrava os impostos estava no Rio
+- custo-da-corte | A corte do Rio mandava dinheiro só para Lisboa
+- rio-sede | O governo de Lisboa já tinha saído do Recife em 1807
+- self | O governo do Rio tinha causado a seca
+! Desde 1808 o Rio era a sede. As províncias pagavam para manter a corte.
+
+# quase-um-pais
+
+id: quase-um-pais-e1 | easy | understand | S01-p14
+scene: Novelas
+? A filha já tem casa, emprego e conta no banco. Por que o Brasil parecia assim depois de 1815?
++ Já funcionava quase como um país
+- sete-de-setembro | Já era independente
+- self | Ainda pedia tudo a Lisboa
+- imperador | Já tinha um imperador
+! Tinha governo no Rio, portos abertos, banco, imprensa e o título de reino.
+
+id: quase-um-pais-e2 | easy | remember | S01-p14
+type: two
+scene: futebol
+? O Brasil já tinha quase o time completo em 1815. O que ele já tinha?
++ Portos abertos
++ Um banco
+- constituicao | Uma Constituição
+- imperador | Um imperador
+- sete-de-setembro | A Independência
+! Também tinha governo no Rio, imprensa e o título de reino.
+
+id: quase-um-pais-m1 | medium | analyze | S01-p14
+scene: neutral
+? Por que a ideia de voltar a obedecer a Lisboa causou tanta reação?
++ O Brasil já tomava decisões no Rio
+- self | O Brasil nunca obedeceu a Lisboa
+- sete-de-setembro | O Brasil já era independente
+- bloqueio-continental | Lisboa estava com os franceses
+! Quem já funciona quase como um país não quer voltar atrás.
+
+id: quase-um-pais-m2 | medium | analyze | S01-p7, S01-p11, S01-p14
+type: order
+scene: neutral
+? O Brasil ganhou isto em que ordem?
+1 Portos abertos
+2 Imprensa
+3 Banco
+4 Título de reino
+! Janeiro, maio e outubro de 1808, e dezembro de 1815.
+
+id: quase-um-pais-m3 | medium | analyze | S01-p14
+scene: ler
+? Você lê: "Em 1816, o Brasil era quase um país". O que ainda faltava?
++ Separar-se de Portugal
+- novas-instituicoes | Criar um banco
+- abertura-dos-portos | Abrir os portos
+- reino-unido | Deixar de ser colônia
+! O Brasil estava unido a Portugal e Algarves. A Independência veio em 1822.
+
+id: quase-um-pais-m4 | medium | analyze | S01-p14
+scene: neutral
+exam: yes
+? Qual destes fatos não fazia parte do "quase um país" depois de 1815?
++ Uma Constituição própria
+- rio-sede | Um governo no Rio
+- novas-instituicoes | Um banco
+- abertura-dos-portos | Portos abertos
+! A primeira Constituição do Brasil é só de 1824.
+
+id: quase-um-pais-h1 | hard | evaluate | S01-p11, S01-p14
+kts: quase-um-pais, reino-unido, rio-sede
+scene: dar aulas de História
+? Você pergunta: "Se Lisboa voltasse a mandar em tudo, o que o Brasil perderia?" Qual resposta é
+  melhor?
++ As decisões no Rio e o lugar de reino
+- rio-sede | As decisões que sempre vinham de Lisboa
+- reino-unido | A Independência ganha em 1815
+- self | Nada: tudo já era decidido em Lisboa
+! Governo no Rio e título de reino: era muito para perder.
+
+id: quase-um-pais-h2 | hard | analyze | S01-p4, S01-p7, S01-p14
+kts: quase-um-pais, abertura-dos-portos, novas-instituicoes
+scene: neutral
+? Um navio inglês vende no Rio, e o vendedor guarda o dinheiro no Banco do Brasil. O que esta cena
+  mostra?
++ O Brasil já não dependia de Lisboa para tudo
+- abertura-dos-portos | O monopólio dos portugueses continuava
+- novas-instituicoes | O banco ficava em Portugal
+- self | O Brasil já era um país independente
+! Portos abertos e banco próprio: muita coisa já funcionava como em um país.
+
+id: quase-um-pais-h3 | hard | evaluate | S01-p11, S01-p14
+kts: quase-um-pais, reino-unido, abertura-dos-portos
+scene: neutral
+exam: yes
+? "A Independência começou em 1808, não em 1822." Que argumento da apostila combina com esta ideia?
++ Desde 1808, o Brasil ganhava o que um país tem
+- self | Em 1808, D. Pedro proclamou a Independência
+- reino-unido | Em 1808, o Brasil virou reino
+- abertura-dos-portos | Em 1808, os portos foram fechados
+! Governo, portos, banco e imprensa vieram antes. O título de reino veio em 1815.

@@ -1,0 +1,3 @@
+# M01-exam1 | module | M01 | 2026-12-27
+part: bloqueio-continental-m4, chegada-1808-m4, abertura-dos-portos-m4, rio-sede-m4, novas-instituicoes-m4, fim-da-proibicao-m4, reino-unido-m4, d-joao-m4, revolucao-pernambucana-m4
+part: vida-no-rio-m4, papel-da-inglaterra-m4, reino-unido-h3, decisao-de-partir-m4, vida-no-rio-h3, quase-um-pais-m4, custo-da-corte-m4, novas-instituicoes-h3

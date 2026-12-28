@@ -1,0 +1,1652 @@
+{
+ "kts": {
+  "percentage": {
+   "name": "Percentage of a value",
+   "type": "how-to",
+   "class": "M01-C01",
+   "page": 1,
+   "title": "10 of every 100",
+   "from": [
+    "S01-p2"
+   ],
+   "used_again": [
+    "M03-C02, page 1"
+   ],
+   "needs": [],
+   "needed_by": [
+    "interest",
+    "inflation"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "percentage-e1",
+    "percentage-e2",
+    "percentage-m1",
+    "percentage-m2",
+    "percentage-m3",
+    "percentage-m4",
+    "percentage-h1",
+    "percentage-h2",
+    "percentage-h3"
+   ],
+   "mixed_in": [
+    "interest-h1",
+    "interest-h3",
+    "starting-amount-h1",
+    "starting-amount-h2",
+    "starting-amount-h3",
+    "interest-rate-h1",
+    "interest-rate-h2",
+    "interest-rate-h3",
+    "period-h1",
+    "period-h2",
+    "period-h3",
+    "simple-interest-h1",
+    "simple-total-h1",
+    "simple-total-h2",
+    "compound-total-h2",
+    "loan-h1",
+    "loan-cost-h1",
+    "loan-cost-h2",
+    "fees-h1",
+    "fees-h2",
+    "savings-goal-h1",
+    "monthly-saving-h3",
+    "inflation-h1",
+    "inflation-h2",
+    "inflation-h3",
+    "real-gain-h2"
+   ]
+  },
+  "interest": {
+   "name": "Interest",
+   "type": "concept",
+   "class": "M01-C01",
+   "page": 2,
+   "title": "Money that costs money",
+   "from": [
+    "S01-p1",
+    "S01-p3",
+    "S04"
+   ],
+   "used_again": [
+    "M01-C01, page 3",
+    "M01-C01, page 4",
+    "M02-C01, page 1",
+    "M03-C02, page 2"
+   ],
+   "needs": [
+    "percentage"
+   ],
+   "needed_by": [
+    "starting-amount",
+    "interest-rate",
+    "period",
+    "loan"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "interest-e1",
+    "interest-e2",
+    "interest-m1",
+    "interest-m2",
+    "interest-m3",
+    "interest-m4",
+    "interest-h1",
+    "interest-h2",
+    "interest-h3"
+   ],
+   "mixed_in": [
+    "percentage-h1",
+    "starting-amount-h2",
+    "starting-amount-h3",
+    "interest-rate-h1",
+    "interest-rate-h3",
+    "period-h2",
+    "loan-h1",
+    "loan-h2",
+    "inflation-h3",
+    "real-gain-h1"
+   ]
+  },
+  "starting-amount": {
+   "name": "Starting amount",
+   "type": "fact",
+   "class": "M01-C01",
+   "page": 3,
+   "title": "Start and rate",
+   "from": [
+    "S01-p4",
+    "S04"
+   ],
+   "used_again": [
+    "M01-C02, page 1"
+   ],
+   "needs": [
+    "interest"
+   ],
+   "needed_by": [
+    "simple-interest"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "starting-amount-e1",
+    "starting-amount-e2",
+    "starting-amount-m1",
+    "starting-amount-m2",
+    "starting-amount-m3",
+    "starting-amount-m4",
+    "starting-amount-h1",
+    "starting-amount-h2",
+    "starting-amount-h3"
+   ],
+   "mixed_in": [
+    "percentage-h1",
+    "percentage-h2",
+    "percentage-h3",
+    "interest-h1",
+    "interest-h2",
+    "interest-h3",
+    "interest-rate-h1",
+    "interest-rate-h3",
+    "simple-interest-h2",
+    "simple-total-h2",
+    "compound-interest-h3",
+    "time-effect-h2",
+    "loan-h2",
+    "loan-h3"
+   ]
+  },
+  "interest-rate": {
+   "name": "Interest rate",
+   "type": "fact",
+   "class": "M01-C01",
+   "page": 3,
+   "title": "Start and rate",
+   "from": [
+    "S01-p4",
+    "S04"
+   ],
+   "used_again": [
+    "M01-C02, page 1",
+    "M01-C03, page 1"
+   ],
+   "needs": [
+    "interest"
+   ],
+   "needed_by": [
+    "simple-interest",
+    "same-unit"
+   ],
+   "vs": [],
+   "with": [
+    "same-unit"
+   ],
+   "questions": [
+    "interest-rate-e1",
+    "interest-rate-e2",
+    "interest-rate-m1",
+    "interest-rate-m2",
+    "interest-rate-m3",
+    "interest-rate-m4",
+    "interest-rate-h1",
+    "interest-rate-h2",
+    "interest-rate-h3"
+   ],
+   "mixed_in": [
+    "percentage-h1",
+    "percentage-h2",
+    "percentage-h3",
+    "interest-h2",
+    "starting-amount-h1",
+    "period-h1",
+    "period-h3",
+    "simple-interest-h1",
+    "simple-total-h1",
+    "compound-total-h3",
+    "loan-h3",
+    "loan-cost-h2",
+    "fees-h3"
+   ]
+  },
+  "period": {
+   "name": "Period",
+   "type": "fact",
+   "class": "M01-C01",
+   "page": 4,
+   "title": "The period",
+   "from": [
+    "S01-p5",
+    "S04"
+   ],
+   "used_again": [
+    "M01-C02, page 2",
+    "M01-C03, page 1",
+    "M01-C03, page 2"
+   ],
+   "needs": [
+    "interest"
+   ],
+   "needed_by": [
+    "same-unit",
+    "months-in-years"
+   ],
+   "vs": [],
+   "with": [
+    "same-unit"
+   ],
+   "questions": [
+    "period-e1",
+    "period-e2",
+    "period-m1",
+    "period-m2",
+    "period-m3",
+    "period-m4",
+    "period-h1",
+    "period-h2",
+    "period-h3"
+   ],
+   "mixed_in": [
+    "interest-h2",
+    "interest-rate-h2",
+    "simple-interest-h3",
+    "simple-total-h3",
+    "compound-interest-h2",
+    "compound-total-h1",
+    "compound-total-h2",
+    "months-in-years-h1",
+    "months-in-years-h3"
+   ]
+  },
+  "simple-interest": {
+   "name": "Simple interest",
+   "type": "concept",
+   "class": "M01-C02",
+   "page": 1,
+   "title": "Simple interest",
+   "from": [
+    "S01-p6"
+   ],
+   "used_again": [
+    "M01-C02, page 3",
+    "M01-C02, page 5",
+    "M01-C03, page 3",
+    "M02-C02, page 3"
+   ],
+   "needs": [
+    "starting-amount",
+    "interest-rate"
+   ],
+   "needed_by": [
+    "simple-total",
+    "compound-interest"
+   ],
+   "vs": [
+    "compound-interest"
+   ],
+   "with": [],
+   "questions": [
+    "simple-interest-e1",
+    "simple-interest-e2",
+    "simple-interest-m1",
+    "simple-interest-m2",
+    "simple-interest-m3",
+    "simple-interest-m4",
+    "simple-interest-h1",
+    "simple-interest-h2",
+    "simple-interest-h3"
+   ],
+   "mixed_in": [
+    "compound-interest-h1",
+    "compound-interest-h2",
+    "compound-interest-h3",
+    "simple-or-compound-h2",
+    "months-in-years-h2",
+    "time-effect-h3",
+    "loan-cost-h3",
+    "longer-loan-h1",
+    "compare-loans-h1",
+    "real-gain-h3"
+   ]
+  },
+  "simple-total": {
+   "name": "Total with simple interest",
+   "type": "how-to",
+   "class": "M01-C02",
+   "page": 2,
+   "title": "Total with simple interest",
+   "from": [
+    "S01-p7"
+   ],
+   "used_again": [],
+   "needs": [
+    "simple-interest"
+   ],
+   "needed_by": [
+    "simple-or-compound"
+   ],
+   "vs": [
+    "compound-total"
+   ],
+   "with": [],
+   "questions": [
+    "simple-total-e1",
+    "simple-total-e2",
+    "simple-total-m1",
+    "simple-total-m2",
+    "simple-total-m3",
+    "simple-total-m4",
+    "simple-total-h1",
+    "simple-total-h2",
+    "simple-total-h3"
+   ],
+   "mixed_in": [
+    "compound-total-h1",
+    "compound-total-h3",
+    "simple-or-compound-h1",
+    "simple-or-compound-h3",
+    "same-unit-h1",
+    "same-unit-h2",
+    "same-unit-h3",
+    "monthly-rate-h2",
+    "monthly-rate-h3",
+    "time-effect-h1",
+    "instalment-h3"
+   ]
+  },
+  "compound-interest": {
+   "name": "Compound interest",
+   "type": "concept",
+   "class": "M01-C02",
+   "page": 3,
+   "title": "Compound interest",
+   "from": [
+    "S01-p12",
+    "S01-p9",
+    "S01-p10",
+    "S02-sheet-Savings"
+   ],
+   "used_again": [
+    "M01-C02, page 5",
+    "M02-C02, page 3",
+    "M03-C01, page 1"
+   ],
+   "needs": [
+    "simple-interest"
+   ],
+   "needed_by": [
+    "compound-total",
+    "compare-loans",
+    "real-gain"
+   ],
+   "vs": [
+    "simple-interest"
+   ],
+   "with": [
+    "same-unit"
+   ],
+   "questions": [
+    "compound-interest-e1",
+    "compound-interest-e2",
+    "compound-interest-m1",
+    "compound-interest-m2",
+    "compound-interest-m3",
+    "compound-interest-m4",
+    "compound-interest-h1",
+    "compound-interest-h2",
+    "compound-interest-h3"
+   ],
+   "mixed_in": [
+    "simple-interest-h2",
+    "simple-interest-h3",
+    "simple-or-compound-h2",
+    "monthly-rate-h1",
+    "time-effect-h2",
+    "longer-loan-h3",
+    "compare-loans-h3",
+    "savings-plan-h2",
+    "savings-plan-h3",
+    "real-gain-h3"
+   ]
+  },
+  "compound-total": {
+   "name": "Total with compound interest",
+   "type": "how-to",
+   "class": "M01-C02",
+   "page": 4,
+   "title": "Total with compound interest",
+   "from": [
+    "S01-p11",
+    "S02-sheet-Savings"
+   ],
+   "used_again": [
+    "M01-C03, page 4"
+   ],
+   "needs": [
+    "compound-interest"
+   ],
+   "needed_by": [
+    "simple-or-compound",
+    "time-effect",
+    "savings-plan"
+   ],
+   "vs": [
+    "simple-total"
+   ],
+   "with": [],
+   "questions": [
+    "compound-total-e1",
+    "compound-total-e2",
+    "compound-total-m1",
+    "compound-total-m2",
+    "compound-total-m3",
+    "compound-total-m4",
+    "compound-total-h1",
+    "compound-total-h2",
+    "compound-total-h3"
+   ],
+   "mixed_in": [
+    "simple-total-h3",
+    "simple-or-compound-h1",
+    "simple-or-compound-h3",
+    "same-unit-h2",
+    "time-effect-h1",
+    "savings-plan-h2",
+    "inflation-h2"
+   ]
+  },
+  "simple-or-compound": {
+   "name": "Simple or compound?",
+   "type": "choice",
+   "class": "M01-C02",
+   "page": 5,
+   "title": "Simple or compound?",
+   "from": [
+    "S01-p8",
+    "S01-p7",
+    "S01-p11"
+   ],
+   "used_again": [],
+   "needs": [
+    "simple-total",
+    "compound-total"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "simple-or-compound-e1",
+    "simple-or-compound-e2",
+    "simple-or-compound-m1",
+    "simple-or-compound-m2",
+    "simple-or-compound-m3",
+    "simple-or-compound-m4",
+    "simple-or-compound-h1",
+    "simple-or-compound-h2",
+    "simple-or-compound-h3"
+   ],
+   "mixed_in": [
+    "time-effect-h3"
+   ]
+  },
+  "same-unit": {
+   "name": "Rate and time in the same unit",
+   "type": "how-to",
+   "class": "M01-C03",
+   "page": 1,
+   "title": "Rate and time in the same unit",
+   "from": [
+    "S01-p13"
+   ],
+   "used_again": [
+    "M01-C03, page 3",
+    "M02-C02, page 3"
+   ],
+   "needs": [
+    "interest-rate",
+    "period"
+   ],
+   "needed_by": [
+    "monthly-rate"
+   ],
+   "vs": [],
+   "with": [
+    "interest-rate",
+    "period",
+    "compound-interest",
+    "compare-loans"
+   ],
+   "questions": [
+    "same-unit-e1",
+    "same-unit-e2",
+    "same-unit-m1",
+    "same-unit-m2",
+    "same-unit-m3",
+    "same-unit-m4",
+    "same-unit-h1",
+    "same-unit-h2",
+    "same-unit-h3"
+   ],
+   "mixed_in": [
+    "compound-interest-h1",
+    "monthly-rate-h1",
+    "monthly-rate-h3",
+    "compare-loans-h1",
+    "compare-loans-h3"
+   ]
+  },
+  "months-in-years": {
+   "name": "Months and years",
+   "type": "how-to",
+   "class": "M01-C03",
+   "page": 2,
+   "title": "Months and years",
+   "from": [
+    "S01-p13"
+   ],
+   "used_again": [
+    "M03-C01, page 3"
+   ],
+   "needs": [
+    "period"
+   ],
+   "needed_by": [
+    "monthly-rate"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "months-in-years-e1",
+    "months-in-years-e2",
+    "months-in-years-m1",
+    "months-in-years-m2",
+    "months-in-years-m3",
+    "months-in-years-m4",
+    "months-in-years-h1",
+    "months-in-years-h2",
+    "months-in-years-h3"
+   ],
+   "mixed_in": [
+    "same-unit-h1",
+    "same-unit-h3",
+    "monthly-rate-h2",
+    "instalment-h3",
+    "longer-loan-h1",
+    "savings-goal-h3",
+    "monthly-saving-h2"
+   ]
+  },
+  "monthly-rate": {
+   "name": "Monthly and yearly rate",
+   "type": "how-to",
+   "class": "M01-C03",
+   "page": 3,
+   "title": "Monthly and yearly rate",
+   "from": [
+    "S01-p13"
+   ],
+   "used_again": [],
+   "needs": [
+    "same-unit",
+    "months-in-years"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "monthly-rate-e1",
+    "monthly-rate-e2",
+    "monthly-rate-m1",
+    "monthly-rate-m2",
+    "monthly-rate-m3",
+    "monthly-rate-m4",
+    "monthly-rate-h1",
+    "monthly-rate-h2",
+    "monthly-rate-h3"
+   ],
+   "mixed_in": [
+    "months-in-years-h2"
+   ]
+  },
+  "time-effect": {
+   "name": "More time, more interest",
+   "type": "concept",
+   "class": "M01-C03",
+   "page": 4,
+   "title": "More time, more interest",
+   "from": [
+    "S01-p14"
+   ],
+   "used_again": [
+    "M02-C02, page 2"
+   ],
+   "needs": [
+    "compound-total"
+   ],
+   "needed_by": [
+    "longer-loan"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "time-effect-e1",
+    "time-effect-e2",
+    "time-effect-m1",
+    "time-effect-m2",
+    "time-effect-m3",
+    "time-effect-m4",
+    "time-effect-h1",
+    "time-effect-h2",
+    "time-effect-h3"
+   ],
+   "mixed_in": [
+    "longer-loan-h3",
+    "savings-plan-h3"
+   ]
+  },
+  "loan": {
+   "name": "Loan",
+   "type": "concept",
+   "class": "M02-C01",
+   "page": 1,
+   "title": "A loan",
+   "from": [
+    "S01-p15",
+    "S04"
+   ],
+   "used_again": [],
+   "needs": [
+    "interest"
+   ],
+   "needed_by": [
+    "loan-cost",
+    "fees"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "loan-e1",
+    "loan-e2",
+    "loan-m1",
+    "loan-m2",
+    "loan-m3",
+    "loan-m4",
+    "loan-h1",
+    "loan-h2",
+    "loan-h3"
+   ],
+   "mixed_in": []
+  },
+  "loan-cost": {
+   "name": "Total cost of a loan",
+   "type": "how-to",
+   "class": "M02-C01",
+   "page": 2,
+   "title": "Total cost of a loan",
+   "from": [
+    "S01-p16",
+    "S03"
+   ],
+   "used_again": [
+    "M02-C01, page 3",
+    "M02-C02, page 1"
+   ],
+   "needs": [
+    "loan"
+   ],
+   "needed_by": [
+    "instalment",
+    "longer-loan",
+    "compare-loans"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "loan-cost-e1",
+    "loan-cost-e2",
+    "loan-cost-m1",
+    "loan-cost-m2",
+    "loan-cost-m3",
+    "loan-cost-m4",
+    "loan-cost-h1",
+    "loan-cost-h2",
+    "loan-cost-h3"
+   ],
+   "mixed_in": [
+    "fees-h1",
+    "fees-h2",
+    "fees-h3",
+    "instalment-h1",
+    "instalment-h2",
+    "longer-loan-h2",
+    "compare-loans-h2",
+    "savings-plan-h1",
+    "savings-goal-h2"
+   ]
+  },
+  "fees": {
+   "name": "Fees",
+   "type": "fact",
+   "class": "M02-C01",
+   "page": 3,
+   "title": "Fees",
+   "from": [
+    "S01-p15",
+    "S04"
+   ],
+   "used_again": [],
+   "needs": [
+    "loan"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "fees-e1",
+    "fees-e2",
+    "fees-m1",
+    "fees-m2",
+    "fees-m3",
+    "fees-m4",
+    "fees-h1",
+    "fees-h2",
+    "fees-h3"
+   ],
+   "mixed_in": [
+    "loan-cost-h1",
+    "loan-cost-h3",
+    "instalment-h2",
+    "compare-loans-h2"
+   ]
+  },
+  "instalment": {
+   "name": "Monthly payment",
+   "type": "how-to",
+   "class": "M02-C02",
+   "page": 1,
+   "title": "The monthly payment",
+   "from": [
+    "S01-p17",
+    "S03"
+   ],
+   "used_again": [],
+   "needs": [
+    "loan-cost"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "instalment-e1",
+    "instalment-e2",
+    "instalment-m1",
+    "instalment-m2",
+    "instalment-m3",
+    "instalment-m4",
+    "instalment-h1",
+    "instalment-h2",
+    "instalment-h3"
+   ],
+   "mixed_in": [
+    "longer-loan-h2",
+    "savings-plan-h1",
+    "monthly-saving-h1"
+   ]
+  },
+  "longer-loan": {
+   "name": "A longer loan costs more",
+   "type": "concept",
+   "class": "M02-C02",
+   "page": 2,
+   "title": "A longer loan costs more",
+   "from": [
+    "S03",
+    "S01-p17"
+   ],
+   "used_again": [],
+   "needs": [
+    "loan-cost",
+    "time-effect"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "longer-loan-e1",
+    "longer-loan-e2",
+    "longer-loan-m1",
+    "longer-loan-m2",
+    "longer-loan-m3",
+    "longer-loan-m4",
+    "longer-loan-h1",
+    "longer-loan-h2",
+    "longer-loan-h3"
+   ],
+   "mixed_in": []
+  },
+  "compare-loans": {
+   "name": "Comparing loans",
+   "type": "choice",
+   "class": "M02-C02",
+   "page": 3,
+   "title": "Comparing loans",
+   "from": [
+    "S01-p17",
+    "S02-sheet-Loans"
+   ],
+   "used_again": [],
+   "needs": [
+    "compound-interest",
+    "loan-cost"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [
+    "same-unit"
+   ],
+   "questions": [
+    "compare-loans-e1",
+    "compare-loans-e2",
+    "compare-loans-m1",
+    "compare-loans-m2",
+    "compare-loans-m3",
+    "compare-loans-m4",
+    "compare-loans-h1",
+    "compare-loans-h2",
+    "compare-loans-h3"
+   ],
+   "mixed_in": []
+  },
+  "savings-plan": {
+   "name": "Savings plan",
+   "type": "how-to",
+   "class": "M03-C01",
+   "page": 1,
+   "title": "A savings plan",
+   "from": [
+    "S01-p18",
+    "S02-sheet-Savings",
+    "S04"
+   ],
+   "used_again": [],
+   "needs": [
+    "compound-total"
+   ],
+   "needed_by": [
+    "savings-goal"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "savings-plan-e1",
+    "savings-plan-e2",
+    "savings-plan-m1",
+    "savings-plan-m2",
+    "savings-plan-m3",
+    "savings-plan-m4",
+    "savings-plan-h1",
+    "savings-plan-h2",
+    "savings-plan-h3"
+   ],
+   "mixed_in": [
+    "savings-goal-h1",
+    "savings-goal-h2"
+   ]
+  },
+  "savings-goal": {
+   "name": "Savings goal",
+   "type": "choice",
+   "class": "M03-C01",
+   "page": 2,
+   "title": "A savings goal",
+   "from": [
+    "S01-p18"
+   ],
+   "used_again": [
+    "M03-C01, page 3"
+   ],
+   "needs": [
+    "savings-plan"
+   ],
+   "needed_by": [
+    "monthly-saving"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "savings-goal-e1",
+    "savings-goal-e2",
+    "savings-goal-m1",
+    "savings-goal-m2",
+    "savings-goal-m3",
+    "savings-goal-m4",
+    "savings-goal-h1",
+    "savings-goal-h2",
+    "savings-goal-h3"
+   ],
+   "mixed_in": [
+    "monthly-saving-h1",
+    "inflation-h1"
+   ]
+  },
+  "monthly-saving": {
+   "name": "Saving every month",
+   "type": "how-to",
+   "class": "M03-C01",
+   "page": 3,
+   "title": "Saving every month",
+   "from": [
+    "S01-p18"
+   ],
+   "used_again": [],
+   "needs": [
+    "savings-goal"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "monthly-saving-e1",
+    "monthly-saving-e2",
+    "monthly-saving-m1",
+    "monthly-saving-m2",
+    "monthly-saving-m3",
+    "monthly-saving-m4",
+    "monthly-saving-h1",
+    "monthly-saving-h2",
+    "monthly-saving-h3"
+   ],
+   "mixed_in": [
+    "savings-goal-h3"
+   ]
+  },
+  "inflation": {
+   "name": "Inflation",
+   "type": "concept",
+   "class": "M03-C02",
+   "page": 1,
+   "title": "Inflation",
+   "from": [
+    "S01-p19",
+    "S04"
+   ],
+   "used_again": [
+    "M03-C02, page 2"
+   ],
+   "needs": [
+    "percentage"
+   ],
+   "needed_by": [
+    "real-gain"
+   ],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "inflation-e1",
+    "inflation-e2",
+    "inflation-m1",
+    "inflation-m2",
+    "inflation-m3",
+    "inflation-m4",
+    "inflation-h1",
+    "inflation-h2",
+    "inflation-h3"
+   ],
+   "mixed_in": [
+    "monthly-saving-h3",
+    "real-gain-h1",
+    "real-gain-h2"
+   ]
+  },
+  "real-gain": {
+   "name": "Real gain",
+   "type": "concept",
+   "class": "M03-C02",
+   "page": 2,
+   "title": "Real gain",
+   "from": [
+    "S01-p19"
+   ],
+   "used_again": [],
+   "needs": [
+    "inflation",
+    "compound-interest"
+   ],
+   "needed_by": [],
+   "vs": [],
+   "with": [],
+   "questions": [
+    "real-gain-e1",
+    "real-gain-e2",
+    "real-gain-m1",
+    "real-gain-m2",
+    "real-gain-m3",
+    "real-gain-m4",
+    "real-gain-h1",
+    "real-gain-h2",
+    "real-gain-h3"
+   ],
+   "mixed_in": []
+  }
+ },
+ "sources": {
+  "S01-p1": {
+   "pages": [
+    "M01-C01, page 2"
+   ],
+   "kts": [
+    "interest"
+   ],
+   "questions": [
+    "interest-m1",
+    "interest-m2",
+    "interest-m3",
+    "interest-m4",
+    "loan-m2",
+    "loan-m4",
+    "loan-h2"
+   ]
+  },
+  "S01-p2": {
+   "pages": [
+    "M01-C01, page 1"
+   ],
+   "kts": [
+    "percentage"
+   ],
+   "questions": [
+    "percentage-e1",
+    "percentage-e2",
+    "percentage-m1",
+    "percentage-m2",
+    "percentage-m3",
+    "percentage-m4",
+    "percentage-h1",
+    "percentage-h2",
+    "percentage-h3",
+    "interest-h3",
+    "starting-amount-m1",
+    "starting-amount-m4",
+    "starting-amount-h1",
+    "starting-amount-h2",
+    "starting-amount-h3",
+    "interest-rate-m1",
+    "interest-rate-m3",
+    "interest-rate-m4",
+    "interest-rate-h1",
+    "interest-rate-h3",
+    "period-h1",
+    "period-h2",
+    "period-h3",
+    "simple-total-h2",
+    "loan-cost-h2",
+    "fees-h2",
+    "savings-goal-h1",
+    "inflation-m1",
+    "inflation-m4",
+    "real-gain-h2"
+   ]
+  },
+  "S01-p3": {
+   "pages": [
+    "M01-C01, page 2"
+   ],
+   "kts": [
+    "interest"
+   ],
+   "questions": [
+    "interest-e1",
+    "interest-e2",
+    "interest-m1",
+    "interest-m2",
+    "interest-m3",
+    "interest-m4",
+    "interest-h1",
+    "interest-h3",
+    "loan-m1",
+    "loan-h1"
+   ]
+  },
+  "S01-p4": {
+   "pages": [
+    "M01-C01, page 3"
+   ],
+   "kts": [
+    "starting-amount",
+    "interest-rate"
+   ],
+   "questions": [
+    "percentage-h1",
+    "percentage-h2",
+    "percentage-h3",
+    "interest-h1",
+    "interest-h2",
+    "starting-amount-e1",
+    "starting-amount-e2",
+    "starting-amount-m1",
+    "starting-amount-m2",
+    "starting-amount-m3",
+    "starting-amount-m4",
+    "starting-amount-h1",
+    "starting-amount-h2",
+    "starting-amount-h3",
+    "interest-rate-e1",
+    "interest-rate-e2",
+    "interest-rate-m1",
+    "interest-rate-m2",
+    "interest-rate-m3",
+    "interest-rate-m4",
+    "interest-rate-h1",
+    "interest-rate-h2",
+    "interest-rate-h3",
+    "simple-total-h1",
+    "loan-h3"
+   ]
+  },
+  "S01-p5": {
+   "pages": [
+    "M01-C01, page 4"
+   ],
+   "kts": [
+    "period"
+   ],
+   "questions": [
+    "interest-h2",
+    "interest-rate-e2",
+    "interest-rate-m2",
+    "interest-rate-h2",
+    "period-e1",
+    "period-e2",
+    "period-m1",
+    "period-m2",
+    "period-m3",
+    "period-m4",
+    "period-h1",
+    "period-h2",
+    "period-h3",
+    "months-in-years-h1",
+    "months-in-years-h3"
+   ]
+  },
+  "S01-p6": {
+   "pages": [
+    "M01-C02, page 1"
+   ],
+   "kts": [
+    "simple-interest"
+   ],
+   "questions": [
+    "starting-amount-m3",
+    "simple-interest-e1",
+    "simple-interest-e2",
+    "simple-interest-m1",
+    "simple-interest-m3",
+    "simple-interest-m4",
+    "simple-interest-h1",
+    "simple-interest-h2",
+    "simple-interest-h3",
+    "compound-interest-h2",
+    "simple-or-compound-m3",
+    "months-in-years-h2"
+   ]
+  },
+  "S01-p7": {
+   "pages": [
+    "M01-C02, page 2",
+    "M01-C02, page 5"
+   ],
+   "kts": [
+    "simple-total",
+    "simple-or-compound"
+   ],
+   "questions": [
+    "simple-interest-m2",
+    "simple-interest-h3",
+    "simple-total-e1",
+    "simple-total-e2",
+    "simple-total-m1",
+    "simple-total-m2",
+    "simple-total-m3",
+    "simple-total-m4",
+    "simple-total-h1",
+    "simple-total-h2",
+    "simple-total-h3",
+    "compound-interest-h3",
+    "compound-total-h1",
+    "compound-total-h3",
+    "simple-or-compound-h3",
+    "same-unit-m1",
+    "same-unit-h1",
+    "same-unit-h3",
+    "monthly-rate-h2",
+    "monthly-rate-h3",
+    "time-effect-h1",
+    "instalment-h3"
+   ]
+  },
+  "S01-p8": {
+   "pages": [
+    "M01-C02, page 5"
+   ],
+   "kts": [
+    "simple-or-compound"
+   ],
+   "questions": [
+    "simple-or-compound-e1",
+    "simple-or-compound-e2",
+    "simple-or-compound-m1",
+    "simple-or-compound-m2",
+    "simple-or-compound-m4",
+    "simple-or-compound-h1",
+    "simple-or-compound-h2",
+    "time-effect-h3"
+   ]
+  },
+  "S01-p9": {
+   "pages": [
+    "M01-C02, page 3"
+   ],
+   "kts": [
+    "compound-interest"
+   ],
+   "questions": [
+    "simple-interest-h2",
+    "compound-interest-e2",
+    "compound-interest-m3",
+    "compound-interest-h2",
+    "simple-or-compound-m3",
+    "simple-or-compound-h2",
+    "monthly-rate-h1",
+    "time-effect-h2",
+    "savings-plan-m3",
+    "monthly-saving-m3"
+   ]
+  },
+  "S01-p10": {
+   "pages": [
+    "M01-C02, page 3"
+   ],
+   "kts": [
+    "compound-interest"
+   ],
+   "questions": [
+    "compound-interest-m3",
+    "simple-or-compound-m2",
+    "simple-or-compound-m4"
+   ]
+  },
+  "S01-p11": {
+   "pages": [
+    "M01-C02, page 4",
+    "M01-C02, page 5"
+   ],
+   "kts": [
+    "compound-total",
+    "simple-or-compound"
+   ],
+   "questions": [
+    "simple-total-h3",
+    "compound-interest-m2",
+    "compound-interest-m4",
+    "compound-interest-h3",
+    "compound-total-e1",
+    "compound-total-e2",
+    "compound-total-m1",
+    "compound-total-m2",
+    "compound-total-m3",
+    "compound-total-m4",
+    "compound-total-h1",
+    "compound-total-h2",
+    "compound-total-h3",
+    "simple-or-compound-m1",
+    "simple-or-compound-h3",
+    "same-unit-h2",
+    "time-effect-h1",
+    "inflation-h2"
+   ]
+  },
+  "S01-p12": {
+   "pages": [
+    "M01-C02, page 3"
+   ],
+   "kts": [
+    "compound-interest"
+   ],
+   "questions": [
+    "compound-interest-e1",
+    "compound-interest-e2",
+    "compound-interest-m1",
+    "time-effect-m2",
+    "real-gain-h3"
+   ]
+  },
+  "S01-p13": {
+   "pages": [
+    "M01-C03, page 1",
+    "M01-C03, page 2",
+    "M01-C03, page 3"
+   ],
+   "kts": [
+    "same-unit",
+    "months-in-years",
+    "monthly-rate"
+   ],
+   "questions": [
+    "same-unit-e1",
+    "same-unit-e2",
+    "same-unit-m1",
+    "same-unit-m2",
+    "same-unit-m3",
+    "same-unit-m4",
+    "same-unit-h1",
+    "same-unit-h2",
+    "same-unit-h3",
+    "months-in-years-e1",
+    "months-in-years-e2",
+    "months-in-years-m1",
+    "months-in-years-m2",
+    "months-in-years-m3",
+    "months-in-years-m4",
+    "months-in-years-h1",
+    "months-in-years-h2",
+    "months-in-years-h3",
+    "monthly-rate-e1",
+    "monthly-rate-e2",
+    "monthly-rate-m1",
+    "monthly-rate-m2",
+    "monthly-rate-m3",
+    "monthly-rate-m4",
+    "monthly-rate-h1",
+    "monthly-rate-h2",
+    "monthly-rate-h3",
+    "longer-loan-h1",
+    "compare-loans-m2",
+    "compare-loans-h1",
+    "savings-goal-h3",
+    "monthly-saving-h2"
+   ]
+  },
+  "S01-p14": {
+   "pages": [
+    "M01-C03, page 4"
+   ],
+   "kts": [
+    "time-effect"
+   ],
+   "questions": [
+    "time-effect-e1",
+    "time-effect-e2",
+    "time-effect-m1",
+    "time-effect-m2",
+    "time-effect-m3",
+    "time-effect-m4",
+    "time-effect-h2",
+    "time-effect-h3",
+    "longer-loan-h3",
+    "savings-plan-h3"
+   ]
+  },
+  "S01-p15": {
+   "pages": [
+    "M02-C01, page 1",
+    "M02-C01, page 3"
+   ],
+   "kts": [
+    "loan",
+    "fees"
+   ],
+   "questions": [
+    "loan-e1",
+    "loan-e2",
+    "loan-m1",
+    "loan-m2",
+    "loan-m3",
+    "loan-m4",
+    "loan-h1",
+    "loan-h2",
+    "loan-h3",
+    "loan-cost-h1",
+    "loan-cost-h3",
+    "fees-e1",
+    "fees-m1",
+    "fees-m2",
+    "fees-m3",
+    "fees-m4",
+    "fees-h1",
+    "fees-h2",
+    "fees-h3",
+    "savings-plan-h1",
+    "monthly-saving-h1"
+   ]
+  },
+  "S01-p16": {
+   "pages": [
+    "M02-C01, page 2"
+   ],
+   "kts": [
+    "loan-cost"
+   ],
+   "questions": [
+    "loan-cost-e1",
+    "loan-cost-e2",
+    "loan-cost-m1",
+    "loan-cost-m2",
+    "loan-cost-m3",
+    "loan-cost-m4",
+    "loan-cost-h1",
+    "loan-cost-h2",
+    "loan-cost-h3",
+    "fees-m1",
+    "fees-m3",
+    "fees-m4",
+    "fees-h1",
+    "fees-h3",
+    "instalment-e2",
+    "instalment-h1",
+    "instalment-h2",
+    "longer-loan-h2",
+    "compare-loans-h2",
+    "real-gain-h1"
+   ]
+  },
+  "S01-p17": {
+   "pages": [
+    "M02-C02, page 1",
+    "M02-C02, page 2",
+    "M02-C02, page 3"
+   ],
+   "kts": [
+    "instalment",
+    "longer-loan",
+    "compare-loans"
+   ],
+   "questions": [
+    "compound-interest-h1",
+    "simple-or-compound-h1",
+    "instalment-e1",
+    "instalment-m1",
+    "instalment-m2",
+    "instalment-m3",
+    "instalment-m4",
+    "instalment-h1",
+    "instalment-h2",
+    "instalment-h3",
+    "longer-loan-e1",
+    "longer-loan-m1",
+    "longer-loan-m2",
+    "longer-loan-m3",
+    "longer-loan-m4",
+    "longer-loan-h1",
+    "longer-loan-h2",
+    "longer-loan-h3",
+    "compare-loans-e1",
+    "compare-loans-e2",
+    "compare-loans-m3",
+    "compare-loans-m4",
+    "compare-loans-h1",
+    "compare-loans-h2",
+    "compare-loans-h3",
+    "savings-goal-h2"
+   ]
+  },
+  "S01-p18": {
+   "pages": [
+    "M03-C01, page 1",
+    "M03-C01, page 2",
+    "M03-C01, page 3"
+   ],
+   "kts": [
+    "savings-plan",
+    "savings-goal",
+    "monthly-saving"
+   ],
+   "questions": [
+    "savings-plan-e1",
+    "savings-plan-e2",
+    "savings-plan-m1",
+    "savings-plan-m2",
+    "savings-plan-m3",
+    "savings-plan-m4",
+    "savings-plan-h1",
+    "savings-plan-h2",
+    "savings-plan-h3",
+    "savings-goal-e1",
+    "savings-goal-e2",
+    "savings-goal-m1",
+    "savings-goal-m2",
+    "savings-goal-m3",
+    "savings-goal-m4",
+    "savings-goal-h1",
+    "savings-goal-h2",
+    "savings-goal-h3",
+    "monthly-saving-e1",
+    "monthly-saving-e2",
+    "monthly-saving-m1",
+    "monthly-saving-m2",
+    "monthly-saving-m3",
+    "monthly-saving-m4",
+    "monthly-saving-h1",
+    "monthly-saving-h2",
+    "monthly-saving-h3",
+    "inflation-h1",
+    "inflation-h3"
+   ]
+  },
+  "S01-p19": {
+   "pages": [
+    "M03-C02, page 1",
+    "M03-C02, page 2"
+   ],
+   "kts": [
+    "inflation",
+    "real-gain"
+   ],
+   "questions": [
+    "monthly-saving-h3",
+    "inflation-e1",
+    "inflation-e2",
+    "inflation-m1",
+    "inflation-m2",
+    "inflation-m3",
+    "inflation-m4",
+    "inflation-h1",
+    "inflation-h2",
+    "inflation-h3",
+    "real-gain-e1",
+    "real-gain-e2",
+    "real-gain-m1",
+    "real-gain-m2",
+    "real-gain-m3",
+    "real-gain-m4",
+    "real-gain-h1",
+    "real-gain-h2",
+    "real-gain-h3"
+   ]
+  },
+  "S02-sheet-Savings": {
+   "pages": [
+    "M01-C02, page 3",
+    "M01-C02, page 4",
+    "M03-C01, page 1"
+   ],
+   "kts": [
+    "compound-interest",
+    "compound-total",
+    "savings-plan"
+   ],
+   "questions": [
+    "savings-plan-h2"
+   ]
+  },
+  "S02-sheet-Loans": {
+   "pages": [
+    "M02-C02, page 3"
+   ],
+   "kts": [
+    "compare-loans"
+   ],
+   "questions": [
+    "compound-interest-h1",
+    "compare-loans-m1",
+    "compare-loans-m2",
+    "compare-loans-h3"
+   ]
+  },
+  "S03": {
+   "pages": [
+    "M02-C01, page 2",
+    "M02-C02, page 1",
+    "M02-C02, page 2"
+   ],
+   "kts": [
+    "loan-cost",
+    "instalment",
+    "longer-loan"
+   ],
+   "questions": [
+    "loan-cost-m3",
+    "instalment-e1",
+    "instalment-e2",
+    "instalment-m2",
+    "longer-loan-e1",
+    "longer-loan-e2",
+    "longer-loan-m1"
+   ]
+  },
+  "S04": {
+   "pages": [
+    "M01-C01, page 2",
+    "M01-C01, page 3",
+    "M01-C01, page 4",
+    "M02-C01, page 1",
+    "M02-C01, page 3",
+    "M03-C01, page 1",
+    "M03-C02, page 1"
+   ],
+   "kts": [
+    "interest",
+    "starting-amount",
+    "interest-rate",
+    "period",
+    "loan",
+    "fees",
+    "savings-plan",
+    "inflation"
+   ],
+   "questions": [
+    "interest-e1",
+    "interest-rate-e1",
+    "period-e2",
+    "loan-e1",
+    "loan-e2",
+    "fees-e2",
+    "savings-plan-e2",
+    "inflation-e1",
+    "inflation-e2"
+   ]
+  }
+ }
+}

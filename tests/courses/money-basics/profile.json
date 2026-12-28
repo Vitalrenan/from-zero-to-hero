@@ -1,0 +1,13 @@
+{
+  "career": ["business owner"],
+  "hobbies": [
+    {"name": "cooking", "level": "deep"},
+    {"name": "travelling", "level": "light"}
+  ],
+  "interests": [
+    {"name": "Formula 1", "level": "deep", "detail": "race strategy"},
+    {"name": "perfumes", "level": "light"},
+    {"name": "TV shows", "level": "light", "detail": "medical series"}
+  ],
+  "theme": "Formula 1"
+}
