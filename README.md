@@ -68,8 +68,19 @@ A course uses the language of your files: English, Spanish or Brazilian Portugue
 
 ## Update and remove
 
+**Update.** Run both lines in a terminal. The first one gets the list of versions, the second one the new version:
+
 ```
-/plugin marketplace update from-zero-to-hero
+claude plugin marketplace update from-zero-to-hero
+claude plugin update from-zero-to-hero@from-zero-to-hero
+```
+
+Or in Claude Code: open `/plugin`, go to the tab **Marketplaces**, select `from-zero-to-hero` and choose **Update marketplace**.
+Then start Claude Code again. Close the window of an open course, too, and open `Start studying` again.
+
+**Remove.** In Claude Code:
+
+```
 /plugin uninstall from-zero-to-hero@from-zero-to-hero
 ```
 
