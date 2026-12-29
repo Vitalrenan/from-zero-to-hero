@@ -26,15 +26,22 @@ or *"Ayúdame a estudiar para el examen"*, or *"Me ajude a estudar para a prova"
 
 1. **Two short forms.** What do you study, what for, and how much time do you have each day?
 2. **A syllabus.** You say yes, or what to change, before anything else is written.
-3. **Classes.** One idea on each page: a picture and few words. Some examples come from your job, your hobbies or your city.
-4. **Questions and exams.** They get harder as you get better. After an exam you see what to read again.
+3. **Classes.** Step through illustrated examples, enlarge them or see all steps together. Follow decisions in branching diagrams.
+   One idea on each page: a picture and few words. Some examples come from your job, your hobbies or your city.
+4. **Questions and exams.** Each question shows its difficulty. After answering, you can try another question chosen for that concept or revisit the lesson. Corrections can illustrate your mistake. After an exam you see what to read again.
 5. **A review every day.** 10, 20 or 30 minutes, with what you are about to forget.
+6. **The gym.** What you got wrong, and what you have not seen for days, trains here: the material again, then a few questions. The forgetting curve of every
+   concept shows how likely you still know it, and the page checks its own estimate against your answers.
+7. **Focus blocks.** Only 5, 7 or 12 minutes free? Choose, and the page shows what fits. It counts only real study, keeps your place when
+   somebody interrupts you, and offers a short break at the end.
 
 A concept counts as mastered only after you were right on several different days.
 
-| A class | An exam result |
+| A class | The gym |
 |---|---|
-| ![A class page with a bar chart](docs/class.png) | ![The result of an exam, with the next steps](docs/exam.png) |
+| ![A class page with a bar chart](docs/class.png) | ![The gym: what went wrong, and the forgetting curve of a concept](docs/gym.png) |
+| **An exam result** | **The journey** |
+| ![The result of an exam, with the next steps](docs/exam.png) | ![The journey: the way from the first concept to the goal](docs/journey.png) |
 
 After a module is ready, you study without Claude: open `Start studying` in the folder of your course. This needs no internet.
 

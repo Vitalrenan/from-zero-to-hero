@@ -85,7 +85,7 @@ const TONES = [['amber', 'Seu mundo', 'Um exemplo da sua profissão, do seu hobb
 const FORMS = [['soft', 'Só mostra', 'canto 16, sombra macia'], ['press', 'Dá para apertar', 'canto 11, contorno e sombra dura'], ['round', 'Um fato curto', 'redondo, sem sombra'], ['open', 'Ainda não', 'tracejado']];
 const SIZES = [['30', 'font:800 30px/1.2 var(--label);letter-spacing:-.022em', 'Título da página', 'h1'], ['22', 'font:780 22px/1.2 var(--label);letter-spacing:-.022em', 'Título de uma parte', 'h2'], ['18,5', 'font:760 18.5px/1.2 var(--label);letter-spacing:-.022em', 'Título pequeno', 'h3'],
   ['18', 'font:450 18px/1.5 var(--read)', 'O texto começa aqui: grande e com espaço', 'texto'], ['15,5', 'font:450 15.5px/1.5 var(--read);color:var(--soft)', 'Um detalhe ao lado do principal', 'small'], ['14', 'font:700 14px/1.3 var(--label);letter-spacing:.045em;text-transform:uppercase;color:var(--soft)', 'Nada é menor que isto', 'etiqueta']];
-const SCREENS = [['dashboard', 'Painel'], ['page', 'Aula'], ['question', 'Pergunta'], ['journey', 'Jornada'], ['finish', 'Fim da aula'], ['result', 'Prova']];
+const SCREENS = [['dashboard', 'Painel'], ['page', 'Aula'], ['question', 'Pergunta'], ['gym', 'Academia'], ['journey', 'Jornada'], ['finish', 'Fim da aula'], ['result', 'Prova']];
 
 function draw() {
   const d = App.d, part = (id, title, idea, body) => html`<section class="ds-part" id="${id}"><h2>${title}</h2><p class="idea">${idea}</p>${body}</section>`;
@@ -125,6 +125,8 @@ function draw() {
       ${box('Respostas', html`<div class="quiz"><div class="options">${option(1, 'Ainda sem escolha')}${option(2, 'Escolhida', 'on')}${option(3, 'Certa', 'right', icon('check'))}${option(4, 'Errada', 'wrong', icon('x'))}</div></div>`, '.options')}
       ${box('Retorno', html`${answer(true, 'Isso mesmo!', 'Com o motivo, para você guardar.')}${answer(false, 'Ainda não.', 'Pense no que mudou entre os dois anos e tente de novo.')}`, '.say')}</div>
     ${box('Círculos', html`<div class="ds-row">${legend()}</div><div class="ds-row">${dots(d.modules[0].classes.flatMap(c => c.kts))}</div>`, 'dot() · dots() · legend()')}
+    ${box('Bloco de foco', html`<div class="ds-row">${dial(5, 5, 'large')}${dial(7, 3.4, 'large')}${dial(12, 12, 'large')}</div><div class="ask" data-ask>${Focus.chooser(d)}</div><p class="small" style="margin-top:16px">Cheio é tempo deste bloco, tracejado é o que não faz parte dele. O amarelo é a sua escolha.</p>`, 'dial() · .picks · .balance')}
+    ${box('Curva do esquecimento e treino', html`<section class="stage gym" data-curve style="min-height:460px">${Pages.gym.look(D.gym, d)}${barbell(['demo3', ...D.gym.list.map(x => x.kt)], ['demo3'])}</section><p class="small" style="margin-top:16px">A linha é a chance de lembrar, e cada marca é uma resposta. O pontilhado é o futuro sem revisão. Na barra, um peso cheio é um conceito que já treinou hoje.</p>`, 'Curve.html() · Curve.show() · barbell()')}
     ${box('Forma e movimento', html`<ul ${grid(4, 4, 2, 'ds-swatches ds-forms')}>${FORMS.map(([as, name, use]) => html`<li><u class="${as}"></u><b>${name}</b><span class="small">${use}</span></li>`)}</ul><p class="small" style="margin-top:16px">Um botão afunda em 0,09 s. O que chega leva 0,32 s. Com “menos movimento” no computador, nada se mexe.</p>`)}`)}
 
   ${part('blocos', 'Blocos', 'A parte que é só nossa. Escolha quantos dias certos o conceito já tem.', html`
@@ -184,10 +186,13 @@ async function screen(frame, what) {
     Pages.class.at = what === 'page' ? 4 : what === 'finish' ? steps.length - 1 : steps.findLastIndex(s => s.kind === 'exercise');
   }
   if (what === 'result') Object.assign(Pages.exams, { mode: 'result', result: D.result });
-  root.innerHTML = Pages[page].html(App.d).s;
+  if (what === 'gym') Object.assign(Pages.gym, { k: null, o: D.gym });
+  const d = { ...App.d, kts: Object.fromEntries(Object.entries(App.d.kts).filter(([k]) => !k.startsWith('demo'))) };   // only the real concepts
+  root.innerHTML = Pages[page].html(d).s;
   site.append(root);
-  if (['dashboard', 'journey'].includes(what)) Pages[page].ready(root, App.d);
+  if (['dashboard', 'journey'].includes(what)) Pages[page].ready(root, d);
   if (what === 'result') colourMap(root);
+  if (what === 'gym') Curve.draw(root.querySelector('.chart'), Pages.gym.pick, D.gym.curves[Pages.gym.pick]);
   if (what === 'question') {
     const q = Pages.class.question, s = D.solutions[q.id];
     Quiz.colour(root, q, s.right, true, s.right);
@@ -242,7 +247,9 @@ addEventListener('resize', () => {
   App.d = App.course;
   await Start.fresh();
   await document.fonts.ready;
+  Pages.gym.pick = D.gym.list[0].kt;
   draw();
+  Curve.show($('[data-curve] .memory'), Pages.gym.pick, D.gym.curves[Pages.gym.pick]);
   block(3);
   values();
   fit();

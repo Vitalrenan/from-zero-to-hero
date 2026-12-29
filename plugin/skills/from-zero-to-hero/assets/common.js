@@ -21,6 +21,8 @@ function t(key, o = {}) {
 const pick = (key, n) => { const all = App.text[App.d.lang][key]; return all[n % all.length]; };
 const pct = x => new Intl.NumberFormat(App.d.lang, { style: 'percent' }).format(x).replace(/\s/g, ' ');
 const time = min => min < 60 ? t('minutes', { n: min }) : `${Math.floor(min / 60)} h ${min % 60 ? `${min % 60} min` : ''}`.trim();
+/** The day of the next review, and why then. */
+const reviewTime = k => dayName(k.next) + (k.reason ? ` · ${t('spacing_' + k.reason)}` : '');
 const asDate = iso => new Date(iso + 'T12:00:00');
 const daysTo = iso => Math.round((asDate(iso) - asDate(App.d.today)) / 864e5);
 const shortDay = iso => new Intl.DateTimeFormat(App.d.lang, { day: 'numeric', month: 'short' }).formatToParts(asDate(iso))
@@ -69,9 +71,9 @@ const guide = (out, trail) => html`<div class="guide">${out}<ol class="trail ${t
 const foot = (help, back, next, more) => html`<div class="tools">${help && html`<div class="help">${help}</div>`}<div class="turn">${back}${next}</div>${more}</div>`;
 const backTo = (attribute, hidden) => html`<button type="button" class="btn light" ${raw(attribute)} aria-label="${t('back')}" title="${t('back')}" ${hidden && raw('hidden')}>${icon('arrow-left')}</button>`;
 
-/* one small window for notes, the original page and the concepts */
-function sheet(title, body, before = '') {
-  document.querySelector('.site dialog')?.remove();
+/* one small window for notes, the original page and the concepts. above = the one that is open stays open under it */
+function sheet(title, body, before = '', above = false) {
+  for (const old of document.querySelectorAll('.site dialog')) if (!above || !old.open) old.remove();        // also one that was closed a moment ago
   const box = document.createElement('dialog');
   box.innerHTML = html`<div class="sheet"><header>${typeof before === 'string' ? before && tile(before) : before}<h2>${title}</h2><button type="button" class="x" aria-label="${t('close')}">${icon('x')}</button></header>${body}</div>`;
   document.querySelector('.site').append(box);
@@ -83,13 +85,19 @@ function sheet(title, body, before = '') {
 function conceptSheet(id) {
   const k = App.d.kts[id], about = t('about_' + k.status, { n: k.days });
   const base = k.needs.map(n => App.d.kts[n].name).join(', ');
-  sheet(k.name, html`<div class="concept">${Scene.one(id)}<div><p>${state(k.status, k.days)}</p><p>${about}</p></div></div><dl>
-    ${k.status !== 'new' && html`<dt>${t('recall')}</dt><dd>${pct(k.recall)}</dd>`}
-    ${k.next && html`<dt>${t('next_review')}</dt><dd>${dayName(k.next)}</dd>`}
+  const box = sheet(k.name, html`<div class="concept">${Scene.one(id)}<div><p>${state(k.status, k.days)}</p><p>${about}</p></div></div>
+    ${k.page && classOf(k.page[0]).ready && html`<p class="links">${k.next && html`<button type="button" class="btn slim" data-gym="${id}">${icon('barbell')}${t('gym_train')}</button>`}<button type="button" class="btn light slim" data-see="${id}">${icon('book-2')}${t('see_page')}</button></p>`}
+    ${k.next && html`<div class="memory"></div>`}<dl>
+    ${k.next && html`<dt>${t('next_review')}</dt><dd>${reviewTime(k)}</dd>`}
     ${k.exam && html`<dt>${t('exam_mark')}</dt><dd>${verdict(k.exam === 'right')}</dd>`}
     ${base && html`<dt>${t('needs')}</dt><dd>${base}</dd>`}
-    ${k.last?.length > 0 && html`<dt>${t('last_answers')}</dt><dd class="last">${k.last.map(a => html`<span class="verdict ${a.right ? '' : 'no'}" title="${t(a.right ? 'right_word' : 'wrong_word')}">${icon(a.right ? 'check' : 'x')}${shortDay(a.day)}</span>`)}</dd>`}</dl>
-    ${k.page && classOf(k.page[0]).ready && html`<p class="links"><button type="button" class="btn light slim" data-see="${id}">${icon('book-2')}${t('see_page')}</button></p>`}`);
+    ${k.last?.length > 0 && html`<dt>${t('last_answers')}</dt><dd class="last">${k.last.map(a => html`<span class="verdict ${a.right ? '' : 'no'}" title="${t(a.right ? 'right_word' : 'wrong_word')}">${icon(a.right ? 'check' : 'x')}${shortDay(a.day)}${a.level && html` · ${t('difficulty_' + a.level)}`}</span>`)}</dd>`}</dl>`);
+  if (k.next) api('gym', { curve: id }).then(r => {                                          // how likely the student still knows it, and how it came to this
+    const place = box.querySelector('.memory');
+    if (!r?.curve) return place.remove();
+    place.outerHTML = Curve.html(id, r.curve);
+    Curve.show(box.querySelector('.memory'), id, r.curve);
+  });
 }
 const verdict = ok => html`<span class="verdict ${ok ? '' : 'no'}">${icon(ok ? 'check' : 'x')}${t(ok ? 'right_word' : 'wrong_word')}</span>`;
 
@@ -120,21 +128,37 @@ function mapBox(m) {
     <ol class="levels small-page">${rows.map(row => html`<li>${row.map(k => html`<button type="button" class="${kts[k].status}" data-kt="${k}">${dot(kts[k].status, kts[k].days)}${kts[k].name}</button>`)}</li>`)}</ol>`;
 }
 
+/** The numbers of a chart, where the mouse is. find(x) = {x, y, text} */
+function hover(box, top, bottom, find) {
+  const clear = () => box.querySelectorAll('.tip, .hair').forEach(n => n.remove()), svg = box.firstElementChild;
+  svg.addEventListener('pointermove', e => {
+    const at = find(e.clientX - box.getBoundingClientRect().left), tip = Object.assign(document.createElement('div'), { className: 'tip', textContent: at.text });
+    clear();
+    svg.insertAdjacentHTML('beforeend', `<line class="hair" x1="${at.x}" x2="${at.x}" y1="${top}" y2="${bottom}"/>`);
+    box.append(tip);
+    const half = tip.offsetWidth / 2;
+    tip.style.cssText = `left:${Math.max(half, Math.min(box.clientWidth - half, at.x))}px;top:${at.y - 12}px`;
+  });
+  svg.addEventListener('pointerleave', clear);
+}
+
 const topLine = now => html`<div class="top"><span class="course">${tile(App.d.theme.icon)}${App.d.name}</span><nav>
-  ${[['dashboard', 'layout-dashboard'], ['journey', 'route'], ['exams', 'clipboard-check']].filter(([page]) => page !== 'exams' || App.d.exams).map(([page, i]) => html`<button type="button" data-go="${page}" ${now === page && raw('aria-current="page"')}>${icon(i)}${t('nav_' + page)}</button>`)}<button type="button" class="gear" data-settings aria-label="${t('settings')}" title="${t('settings')}">${icon('settings')}</button></nav></div>`;
+  ${[['dashboard', 'layout-dashboard'], ['journey', 'route'], ['gym', 'barbell'], ['exams', 'clipboard-check']].filter(([page]) => page !== 'exams' || App.d.exams).map(([page, i]) => html`<button type="button" data-go="${page}" ${now === page && raw('aria-current="page"')}>${icon(i)}${t('nav_' + page)}</button>`)}<button type="button" class="gear" data-settings aria-label="${t('settings')}" title="${t('settings')}">${icon('settings')}</button></nav></div>`;
 
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-/** One second of paper. Not if the student or the computer is set to less movement. */
+/** One second of paper, cut at the edge of its page. Not if the student or the computer is set to less movement, and not in the middle of a focus block. */
 function celebrate(place) {
-  if (calm() || !App.d.settings.celebrate) return;
-  const colours = ['#ffe07a', '#93cd72', '#93bfee', '#f3a055', '#e58ba3'];
+  if (calm() || Focus.b || !App.d.settings.celebrate) return;
+  const colours = ['#ffe07a', '#93cd72', '#93bfee', '#f3a055', '#e58ba3'], box = document.createElement('div');
+  box.className = 'papers';
   for (let i = 0; i < 46; i++) {
     const p = document.createElement('i'), way = Math.random() * Math.PI * 2, far = 120 + Math.random() * 230;
     p.className = 'paper';
     p.style.cssText = `--c:${colours[i % 5]};--x:${Math.cos(way) * far}px;--y:${Math.sin(way) * far * .8 + 90}px;--turn:${Math.random() * 900 - 450}deg;animation-delay:${Math.random() * .12}s`;
-    place.append(p);
-    setTimeout(() => p.remove(), 1500);
+    box.append(p);
   }
+  place.append(box);
+  setTimeout(() => box.remove(), 1500);
 }
 
 const Pages = {};                                        // name: {html(d), ready(root, d)}

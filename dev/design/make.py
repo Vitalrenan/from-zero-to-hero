@@ -18,7 +18,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 SKILL = REPO / "plugin/skills/from-zero-to-hero"
 sys.path.insert(0, str(SKILL / "scripts"))
-from parts import draw, exam, formula, site                                 # noqa: E402
+from parts import draw, exam, formula, gym, site                                 # noqa: E402
 from parts.files import ASSETS, Course, icons                               # noqa: E402
 from parts.study import Study                                               # noqa: E402
 
@@ -48,7 +48,7 @@ def collect(folder):
     study, (course, text) = Study(folder, lambda: NOW), site.static(c)
     lessons = {x: site.lesson(c, x, {}) for x in ("M01-C01", "M01-C02")}
     asked = [c.questions[step["q"]["id"]] for x in lessons.values() for step in x["steps"] if step["kind"] == "exercise"]
-    return {"course": course, "text": {LANG: text}, "state": study.state(), "result": exam.result(study, "M01-exam1", 1), "lessons": lessons,
+    return {"course": course, "text": {LANG: text}, "state": study.state(), "result": exam.result(study, "M01-exam1", 1), "gym": gym.show(study, {}), "lessons": lessons,
             "solutions": {q["id"]: {"right": q["right"], "why": q["why"]} for q in asked},
             "drawings": [[name, when, drawing(line)] for name, when, line in DRAWINGS]
             + [["formula", "Uma fórmula", formula.draw("total = início * (1 + taxa)^n")], ["code", "Um programa", draw.code("for dia in semana:\n*     estudar(15)")]]}

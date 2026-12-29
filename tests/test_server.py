@@ -38,7 +38,7 @@ class Server(WithCourse):
             c.close()
 
     def test_a_class(self):
-        for name in ("", "index.html", "journey.html", "review.html", "M01-C01.html", "site.js", "site.css", "course.js", "text.woff2", "label.woff2"):
+        for name in ("", "index.html", "journey.html", "review.html", "block.html", "M01-C01.html", "site.js", "site.css", "course.js", "text.woff2", "label.woff2"):
             code, body, head = self.ask("GET", "/" + name)
             self.assertEqual(code, 200, name)
             self.assertTrue(body)
@@ -49,6 +49,24 @@ class Server(WithCourse):
         self.assertTrue(json.loads(body)["right"])
         self.assertEqual(self.text("history.jsonl").count("\n"), 2)
         self.assertEqual(json.loads(self.ask("POST", "/api/state", {})[1])["now"], "M01-C01")
+
+    def test_a_focus_block(self):
+        """Begin, stop, go on, end. The page reads the same from the server, and a message without a block does no harm."""
+        say = lambda do, **d: json.loads(self.ask("POST", "/api/block", {"do": do, **d})[1])
+        dash = lambda: json.loads(self.ask("POST", "/api/state", {})[1])["dash"]["block"]
+        self.assertEqual([x["seconds"] for x in dash()["lengths"]], [300, 420, 720])
+        self.assertEqual((say("go", id="nothing", active=20), say("last")), ({"open": None}, {}))
+        b = say("start", seconds=420)["open"]
+        self.assertEqual((b["planned"], b["active"]), (420, 0))
+        page = {"id": b["id"], "tab": "page-1"}
+        say("go", **page, seq=1, active=0)
+        self.assertEqual(say("stop", **page, seq=2, active=61.5, why="blur", place={"class": "M01-C01", "page": 2})["open"]["active"], 61.5)
+        self.assertEqual({k: dash()["open"][k] for k in ("id", "active", "place", "to")}, {"id": b["id"], "active": 61.5, "place": {"class": "M01-C01", "page": 2}, "to": "M01-C01"})
+        self.assertEqual(say("end", **page, seq=3, active=425), {"open": None, "kept": True})
+        x = say("last")
+        self.assertEqual({k: x[k] for k in ("id", "planned", "active", "extra", "how", "rest")}, {"id": b["id"], "planned": 420, "active": 420, "extra": 5, "how": "done", "rest": 120})
+        self.assertEqual((dash()["open"], dash()["last"], self.text("blocks.jsonl").count("\n"), self.text("open-block.json")), (None, 420, 1, ""))
+        self.assertEqual(self.text("history.jsonl"), "", "a block sends no answer")
 
     def test_only_our_pages(self):
         for bad in ({"Host": "evil.example"}, {"Host": f"evil.example:{self.port}"}, {"Origin": "https://evil.example"}, {"Origin": "null"},
@@ -79,9 +97,11 @@ class Server(WithCourse):
             self.assertEqual(self.ask("POST", "/api/page", d)[0], 400, d)
         for d in ({}, {"id": ["x"]}, {"id": {}}):
             self.assertEqual(self.ask("POST", "/api/mark", d)[0], 400, d)
+        for d in ({}, {"do": "start"}, {"do": "start", "seconds": 600}, {"do": "start", "seconds": "420"}, {"do": ["start"]}, {"do": {}}):
+            self.assertEqual(self.ask("POST", "/api/block", d)[0], 400, d)
         self.assertEqual(self.ask("POST", "/api/settings", {"feeling": [["a"], "good"], "goal": [1]})[0], 200)
         self.assertEqual(self.ask("POST", "/api/state", {})[0], 200, "it still works")
-        self.assertEqual(self.text("history.jsonl"), "")
+        self.assertEqual((self.text("history.jsonl"), self.text("open-block.json")), ("", ""))
 
     def test_not_saved(self):
         """The disk is full: the page must know it."""

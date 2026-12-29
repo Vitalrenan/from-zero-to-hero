@@ -66,16 +66,16 @@ class Reader:
         if up is None and down is None:
             return base
         a, b = ("munder", "mover") if base[0] == "large" else ("msub", "msup")
-        inside = f"<mrow>{base[1]}</mrow>" if base[0] == "group" else base[1]
         if up and down:
-            return "atom", f"<{a}{b[1:]}>{inside}{down}{up}</{a}{b[1:]}>"
-        return "atom", f"<{b}>{inside}{up}</{b}>" if up else f"<{a}>{inside}{down}</{a}>"
+            return "atom", f"<{a}{b[1:]}>{base[1]}{down}{up}</{a}{b[1:]}>"
+        return "atom", f"<{b}>{base[1]}{up}</{b}>" if up else f"<{a}>{base[1]}{down}</{a}>"
 
     def group(self, start):
+        """A bracket grows with its row. In a row of its own, a fraction beside it does not make it taller."""
         end = CLOSE[OPEN.index(start)]
         inside = join(self.row(end))
         self.next()
-        return "group", f'<mo stretchy="true">{start}</mo>{inside}<mo stretchy="true">{end}</mo>', inside
+        return "group", f'<mrow><mo stretchy="true">{start}</mo>{inside}<mo stretchy="true">{end}</mo></mrow>', inside
 
     def argument(self, word):
         if self.now() != "(":

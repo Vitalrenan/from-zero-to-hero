@@ -76,20 +76,31 @@ Pages.exams = {
   time() {                                               // the seconds of this question, over all visits
     const q = this.question, a = q && this.paper.answers[q.id];
     if (!q) return;
-    this.spent = { ...this.spent, [q.id]: (this.spent?.[q.id] ?? a?.seconds ?? 0) + Clock.seconds() };
-    if (a) a.seconds = Math.round(this.spent[q.id] * 10) / 10;
-    Clock.start();
+    const visit = Clock.snapshot(), base = this.base;
+    this.measured = { ...visit, startedAt: base.startedAt ?? visit.startedAt,
+      attemptId: base.attemptId ?? visit.attemptId, active: base.active + visit.active,
+      elapsed: base.elapsed + visit.elapsed, seconds: base.active + visit.active };
+    if (a) Object.assign(a, this.measured, { answeredAt: a.answeredAt ?? visit.answeredAt });
   },
   take(root, d, show) {
     const p = this.paper, q = this.question, body = root.querySelector('.quiz-body');
-    Clock.start();
+    Clock.start(q && { kind: 'answer', place: 'exam', question: q.id });
+    const prior = q && p.answers[q.id];
+    const resumed = prior && prior.attemptId === Clock.visit?.attemptId;
+    if (resumed) {
+      Clock.visit.active = Math.max(Clock.visit.active, prior.active);
+      Clock.visit.elapsed = Math.max(Clock.visit.elapsed, prior.elapsed);
+    }
+    this.base = { startedAt: prior?.startedAt, attemptId: prior?.attemptId,
+      active: resumed ? 0 : prior?.active ?? prior?.seconds ?? 0,
+      elapsed: resumed ? 0 : prior?.elapsed ?? prior?.seconds ?? 0 };
     if (q) {
       Quiz.fill(body, q, p.answers[q.id]?.given);
       Quiz.listen(body, q, () => {
         const given = Quiz.given(body, q);
         this.time();
         if (given == null) delete p.answers[q.id];
-        else p.answers[q.id] = { given, seconds: Math.round(this.spent[q.id] * 10) / 10 };
+        else p.answers[q.id] = { given, ...this.measured };
         clearTimeout(this.wait);
         this.wait = setTimeout(() => this.keep(), 250);
       });
@@ -131,12 +142,14 @@ Pages.exams = {
 
   /* the result */
   after(d) {
-    const e = this.result, info = d.exams.modules[e.key] ?? d.exams[e.key], up = e.rows.filter(r => r.after > r.before).length, down = e.rows.filter(r => !r.ok).length;
+    const e = this.result, info = d.exams.modules[e.key] ?? d.exams[e.key], up = e.rows.filter(r => r.ok && r.after > r.before).length, down = e.rows.filter(r => !r.ok).length;
     const asked = new Set(e.rows.map(r => r.kt)), maps = d.modules.filter(m => m.id === e.key || !d.exams.modules[e.key] && m.classes.some(c => c.kts.some(k => asked.has(k))));
-    const steps = [
+    const gym = d.dash.gym;
+    const part = info?.next && { title: t('part_open', { p: info.next.part, n: info.next.questions }), small: t('about_minutes', { n: info.next.minutes }), button: html`<button type="button" class="btn slim" data-exam="${e.key}">${t('start')}</button>` };
+    const steps = [part,
+      gym.why.wrong > 0 && { title: `${t('nav_gym')}: ${t('concepts', { n: gym.n })}`, small: t('gym_exam'), button: html`<button type="button" class="btn slim ${info?.next ? 'light' : ''}" data-go="gym">${t('gym_train')}</button>` },
       e.read.pages.length > 0 && { title: t('read_pages', { n: e.read.pages.length }), small: t('about_minutes', { n: e.read.minutes }), more: e.read.pages.map(([c, n]) => html`<a class="btn slim light" href="${c}.html#p${n}" target="_blank">${classOf(c).title}, ${t('page_nr', { n })}</a>`) },
-      info?.next && { title: t('part_open', { p: info.next.part, n: info.next.questions }), small: t('about_minutes', { n: info.next.minutes }), button: html`<button type="button" class="btn slim" data-exam="${e.key}">${t('start')}</button>` },
-      info?.retake && { title: t('retake', { n: info.retake.n }), small: info.retake.open ? t('new_questions') : t('from_tomorrow'), button: info.retake.open && html`<button type="button" class="btn slim" data-exam="${e.key}">${t('start')}</button>` }].filter(Boolean);
+      info?.retake && { title: t('retake', { n: info.retake.n }), small: info.retake.open ? t('new_questions') : t('from_tomorrow'), button: info.retake.open && html`<button type="button" class="btn slim ${gym.why.wrong ? 'light' : ''}" data-exam="${e.key}">${t('start')}</button>` }].filter(Boolean);
     return html`${topLine('exams')}<main data-step="result">
       ${desk(html`<p class="eyebrow"><span>${icon('clipboard-check')}${t('result')}</span><span class="tag">${e.parts > 1 ? t('part_of', { p: e.part, parts: e.parts }) : shortDay(e.day)}</span></p><h1>${this.name(e)}</h1>`,
         html`<section class="stage score"><div><p class="num"><b>${e.right}</b><span>${t('right_of', { of: e.of })}</span></p>
@@ -164,9 +177,10 @@ Pages.exams = {
 
   answer(a) {
     const many = list => list.length > 1 ? html`<ul>${list.map(x => html`<li>${up(x)}</li>`)}</ul>` : up(list[0] ?? t('no_answer')), k = App.d.kts[a.kt], took = a.took && App.d.kts[a.took];
-    return html`<details ${!a.ok && raw('open')}><summary><span class="badge ${a.ok ? '' : 'no'}">${icon(a.ok ? 'check' : 'x')}</span><span>${up(a.q)}</span>${icon('chevron-down')}</summary>
+    return html`<details ${!a.ok && raw('open')}><summary><span class="badge ${a.ok ? '' : 'no'}">${icon(a.ok ? 'check' : 'x')}</span><span>${up(a.q)} ${a.level && html`<small class="level-label">${t('difficulty_' + a.level)}</small>`}</span>${icon('chevron-down')}</summary>
       <dl>${!a.ok && html`<dt>${t('your_answer')}</dt><dd class="yours-no">${many(a.yours)}</dd>`}<dt>${t('right_answer')}</dt><dd class="yes">${many(a.right)}</dd><dt>${t('why')}</dt><dd class="why">${up(a.why)}</dd>
         ${took && html`<dt>${t('took_it_for')}</dt><dd class="why">${took.name}</dd>`}</dl>
+      ${a.visual && html`<figure class="stage v-feedback">${raw(a.visual)}</figure>`}
       <div class="foot">${k?.page && html`<button type="button" class="btn light slim" data-see="${a.kt}">${icon('book-2')}${k.name}</button>`}<button type="button" class="btn light slim" data-doubt="${a.id}">${icon('message-question')}${t('unclear')}</button></div></details>`;
   },
 

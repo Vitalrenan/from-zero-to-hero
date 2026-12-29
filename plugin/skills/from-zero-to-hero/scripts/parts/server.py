@@ -13,7 +13,7 @@ import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit
 
-from . import exam
+from . import blocks, exam, gym
 from .study import Study, Wrong
 
 TYPES = {"html": "text/html; charset=utf-8", "js": "text/javascript; charset=utf-8", "css": "text/css; charset=utf-8", "jpg": "image/jpeg", "woff2": "font/woff2"}
@@ -26,12 +26,15 @@ def actions(study):
     """What the pages can ask: {name: function with the values of the message}."""
     return {"state": lambda d: study.state(),
             "review": lambda d: study.round(),
-            "page": lambda d: study.page(d.get("class"), d.get("page"), d.get("seconds")),
-            "answer": lambda d: study.answer(d.get("question"), d.get("given"), d.get("seconds"), d.get("place")),
+            "gym": lambda d: gym.show(study, d),
+            "activity": study.activity,
+            "page": lambda d: study.page(d.get("class"), d.get("page"), d.get("seconds"), d.get("timing")),
+            "answer": lambda d: study.answer(d.get("question"), d.get("given"), d.get("seconds"), d.get("place"), d.get("assisted"), d.get("timing")),
             "exam": lambda d: exam.start(study, d.get("key")),
             "exam-save": lambda d: exam.save(study, d),
             "exam-send": lambda d: exam.send(study, d),
             "exam-result": lambda d: exam.result(study, d.get("exam"), d.get("part")),
+            "block": lambda d: blocks.change(study, d),
             "mark": lambda d: study.mark(d.get("id"), d.get("note", ""), d.get("page")),
             "settings": lambda d: study.change(**{k: d[k] for k in ("celebrate", "goal", "theme", "feeling") if k in d})}
 

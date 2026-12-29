@@ -91,6 +91,7 @@ Vamos lá! Primeiro, três perguntas rápidas:
   not write a course from memory, and do not make a course folder yet.
 - **A text in the chat** is material, too. Save it word for word as `notes.txt` and use it like a file.
 - **A date without a year** is the next one. "3/4" can be two days: repeat the date with the name of the month.
+- **The minutes are the goal of a day.** How long one block of study is (5, 7 or 12 minutes) the dashboard asks by itself, every time. Do not ask it here.
 - **An answer is missing?** Do not ask twice. Minutes: 20. Goal: curiosity. Say it, so the student can change it.
 
 ## Between the forms

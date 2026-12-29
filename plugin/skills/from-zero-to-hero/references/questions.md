@@ -44,6 +44,9 @@ calc: 1000 * 1.10 ** 3 = 1331
 
 ## Three levels
 
+Keep the level in the id and the level in the question header consistent. The practice engine reads both. Where the material and the question budget allow, make the two medium practice items test different applications, and vary the situation between hard questions. Name the specific concept behind each wrong option so that extra practice addresses the actual mistake. Keep reserved exam items separate.
+
+
 | Level | Kind | The student must | Words |
 |---|---|---|---|
 | easy | `remember`, `understand` | recall, recognise, say it in other words | 25 |
@@ -133,3 +136,17 @@ remember: Compound: interest on interest
    fresh one with this sheet is better than you, because it did not write the questions.
 
 Do not show the questions in the chat: the student would see the solutions.
+
+## Visual explanations after answering
+
+Where a relationship, calculation or common misconception is clearer with a drawing, add one `visual:` after the required feedback. Follow the diagram syntax in `classes.md`. Use a self-contained diagram (all kinds except `picture`). For a specific misconception, add `mistake:` with the **exact text** of the earlier wrong option followed by `|` and its diagram. One drawing per wrong option. Match the student's language. The drawing inherits the question's source pages. Verify every label and number against those pages.
+
+For example, for the question about choosing two different flavours from three, when one of the wrong options is `6 duplas`, finish the question with these lines.
+
+```text
+! A ordem dos sabores não muda a dupla. Há três pares possíveis.
+visual: illustration | Primeiro par :: berry Morango + cocoa Chocolate | Segundo par :: berry Morango + lemon Limão | Terceiro par :: cocoa Chocolate + lemon Limão
+mistake: 6 duplas | illustration | Comece pelo morango :: berry Morango + cocoa Chocolate | Inverter a ordem dá a mesma dupla :: cocoa Chocolate + berry Morango
+```
+
+Give the reason in the text even when there is a drawing. Do not put any part of the solution in the prompt. After the last attempt, the correction shows the matching drawing or the general one. If several wrong options match, the first in the file wins. Exams show these drawings only in the results.

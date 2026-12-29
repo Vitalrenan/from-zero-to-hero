@@ -20,10 +20,13 @@ Open a folder with your files (PDF, slides, Word, Excel, notes, photos) in Claud
 - "O que devo revisar hoje?"
 
 Claude asks a few short questions, shows a syllabus that you approve, and then writes the course module by module: classes
-with diagrams, questions, exams, and a review for every day. A concept counts as mastered only after you were right on
-several different days.
+with diagrams, questions, exams, and a review for every day. What you got wrong, or have not seen for days, goes to the gym: the
+material again, a few questions, and the forgetting curve of every concept. You study in focus blocks of 5, 7 or 12 minutes, with
+a short break after each one. A concept counts as mastered only after you were right on several different days.
 
 ![A class page: a picture and few words](images/class.png)
+
+![The gym: what went wrong, and the forgetting curve of a concept](images/gym.png)
 
 ![The result of an exam, with the next steps](images/exam.png)
 
@@ -54,8 +57,8 @@ It was tested on Windows. Mac, Linux and LibreOffice should work, but nobody has
 
 - The plugin has no account, no tracking and no server of its own. Its scripts send nothing to the internet.
 - Claude reads your files and your answers to its questions to write the course, like everything else that you show Claude.
-- In the course folder it saves copies of your files, the course, your goal and exam date, your answers and your progress. If you
-  want personal examples, it also saves your career, your hobbies and your places. You can skip that question.
+- In the course folder it saves copies of your files, the course, your goal and exam date, your answers, when and how long you study,
+  and your progress. If you want personal examples, it also saves your career, your hobbies and your places. You can skip that question.
 - All of it stays on your computer until you delete the course folder.
 
 ## Help

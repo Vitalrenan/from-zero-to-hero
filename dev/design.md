@@ -78,7 +78,14 @@ Sizes: 30 title · 22 part · 18.5 small title · **18 text** · 15.5 small · 1
 | Switch | `.switch` | two or three views. The chosen one is green, without a shadow |
 | Badge, verdict | `.badge`, `verdict()` | right, not yet |
 | Desk | `desk(head, stage, body)` | stage and rail. `low`: as high as its content. `one`: one column, for questions |
-| Trail | `guide(out, trail)` | the line at the top of a class, a review, an exam |
+| Trail | `guide(out, trail)` | the line at the top of a class, a review, an exam, a training |
+| Minutes | `dial(all, on)` | a circle with 12 minutes. Full: time of this block. Dashed: not there |
+| How long? | `Focus.card(d)`, `.picks` | three buttons. The chosen one is yellow, and the green button below it says what starts |
+| Clock of a block | `Focus.mark(root)`, `.focus` | in the line at the top: the time that is left, hide it, pause |
+| Forgetting curve | `Curve.html(k, c)`, `Curve.show(box, k, c)` | one concept over the days. A line of ink on the colour of its module. Dotted: the future without a review. A mark for every answer, the blue sign for the next review. The numbers of a day stand under the mouse |
+| Barbell | `barbell(kts, done)` | the training of today: a plate on each side for every concept. Dashed: it waits |
+| Who trains | `.train` | large buttons with a circle, the reason and the number. The chosen one is yellow, and the green button below it says what starts |
+| Quiet line | `beside(text, name, run)` | one question at the edge of the page. It covers nothing, and no answer is fine, too |
 | Help and way on | `foot(help, back, next)` | the last thing in the rail. On a phone it stays at the bottom of the window |
 
 ## Scenes
@@ -92,6 +99,7 @@ Sizes: 30 title · 22 part · 18.5 small title · **18 text** · 15.5 small · 1
 | `Scene.one(id)` | the window of one concept, with the height that is still free |
 | `Scene.town(icons)` | the journey: the world of the student, the theme in the middle |
 | `Scene.thing(icon)` | one thing alone, like the paper of an exam |
+| `dial()` in `.watch` | the page after a focus block, and its break: a large clock face instead of a scene |
 
 A block: 17% high while the student is learning without a right day, then 1/3, 2/3, and full height when it is mastered or needs a refresh.
 
@@ -100,10 +108,13 @@ A block: 17% high while the student is learning without a right day, then 1/3, 2
 `draw.py` turns one line of a class into HTML, and `style.css` part 6 gives it ink. `fit()` turns a row that is too long into a column, `grow()` makes
 a small drawing up to 1.3 times larger, until it fills the stage. No word moves to another line for it. So: few boxes, short words, and the picture gets large.
 
+A drawing in steps (`illustration`) shows one step on a small window, and the green button goes through all of them before the next page. A large window
+shows all steps beside each other.
+
 ## Movement
 
 Something moves only when it says something: a button sinks, blocks rise, the place on the road breathes, paper flies after a chapter.
-All of it stops with "less movement" of the computer, and the paper also with the setting.
+All of it stops with "less movement" of the computer, and the paper also with the setting. In a focus block no paper flies: it waits for the page after it.
 
 ## Before you add something
 

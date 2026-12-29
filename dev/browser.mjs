@@ -44,7 +44,7 @@ export async function open() {
       open.set(++id, [r => { clearTimeout(limit); ok(r); }, e => { clearTimeout(limit); no(e); }]);
       ws.send(JSON.stringify({ id, method, params }));
     });
-    await Promise.all([send('Page.enable'), send('Runtime.enable'), send('Network.enable')]);
+    await Promise.all([send('Page.enable'), send('Runtime.enable'), send('Network.enable'), send('Emulation.setFocusEmulationEnabled', { enabled: true })]);      // a hidden window is never in front: the clock of the student would stand still
     const size = (w, h) => send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: w < 600 });
     await size(width, height);
     if (calm) await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
@@ -64,6 +64,7 @@ export async function open() {
     await go(url);
     return {
       run, go, size, errors, requests, wait,
+      before: source => send('Page.addScriptToEvaluateOnNewDocument', { source }),       // runs in every page before its own code
       async key(key) {
         const code = key.length === 1 ? { text: key, windowsVirtualKeyCode: key.toUpperCase().charCodeAt(0) }
           : { windowsVirtualKeyCode: { Enter: 13, Escape: 27, Tab: 9, ArrowLeft: 37, ArrowRight: 39 }[key], ...(key === 'Enter' ? { text: '\r' } : {}) };

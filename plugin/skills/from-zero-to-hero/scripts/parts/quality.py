@@ -80,9 +80,17 @@ def answer(q):
     return " . ".join([*q["right"], *q["answers"], *(x for p in q["pairs"] for x in p), *q["order"]])
 
 
+def diagram_text(d):
+    """Only count words the student sees, not the names of the drawing symbols."""
+    parts = d.get("parts", [])
+    if d.get("kind") == "illustration":
+        return " ".join(re.sub(r"(::|[+])\s*\S+", " ", part) for part in parts)
+    return " ".join(parts)
+
+
 def said(q):
     """The question with its answer and feedback. The wrong options are not here: they are wrong on purpose."""
-    return " . ".join([q["q"], answer(q), q["why"]])
+    return " . ".join([q["q"], answer(q), q["why"], *(diagram_text(x["visual"]) for x in (q, *q["wrong"]) if "visual" in x)])
 
 
 def wrong(q):
@@ -108,7 +116,7 @@ class Files:
         world = " ".join([*answers(p), *(x.get("detail", "") for k in ("hobbies", "interests") for x in p.get(k, [])), *p.get("before", [])])
         course = [t for x in c.classes.values() for ch in x["chapters"] for t in ch["topics"]]
         pages = " ".join(" ".join([t["title"], t.get("idea", ""), *t["bullets"], t.get("more", ""), t.get("formula", ""), t.get("code", "") or "",
-                                   " ".join(t.get("diagram", {}).get("parts", []))]) for t in course)
+                                   diagram_text(t.get("diagram", {}))]) for t in course)
         everything = " ".join([" ".join(x["title"] + " " + x["text"] for x in c.raw.values()), pages, *(x["name"] for x in c.kts.values())])
         self.stems, self.numbers = stems(everything), numbers(everything)
         self.world = stems(world)
@@ -386,7 +394,7 @@ def look_pages(c, most=25):
     for cid, x in c.classes.items():
         words = {}
         for t in (t for ch in x["chapters"] for t in ch["topics"]):
-            for w in re.findall(r"[^\W\d_]{4,}", " ".join([t.get("idea", ""), *t["bullets"], t.get("more", ""), *t.get("diagram", {}).get("parts", [])])):
+            for w in re.findall(r"[^\W\d_]{4,}", " ".join([t.get("idea", ""), *t["bullets"], t.get("more", ""), diagram_text(t.get("diagram", {}))])):
                 if stem(w) not in known:
                     words.setdefault(stem(w), f"{w} (line {t['line']})")
         if words:

@@ -71,11 +71,18 @@ from the files and from the engine, so the chat and the course always say the sa
 
 Work module by module. The student can start with module 1 while you write module 2.
 
+For each page, choose the visual that teaches its main relationship. Build local illustrations in steps
+or branching diagrams when appropriate (see classes.md). When an error is easier to explain visually,
+write a diagram for the feedback and target the particular wrong option (see questions.md).
+Keep drawings grounded in the cited material and keep solutions out of the question.
+
 ### A module is ready
 
 - Run `serve` in the background. It opens the course in the browser and prints the address: give it to the student.
 - Say how it goes on without you: a double-click on `Start studying` in the course folder, every day. The window that opens
   must stay open while they study, because it saves the answers. No internet and no chat are needed.
+- The dashboard asks how long they can study now without interruptions: 5, 7 or 12 minutes. The pages count this focus block and offer a
+  break after it. Do not run a clock in the chat.
 - Nothing more has to be built when you change a text: `serve` makes the pages again by itself.
 - `status` shows under `feels` what the student said after a class. Too easy or too hard? Change the classes that are not
   written yet: more or less explanation, not more or fewer ideas.
@@ -86,7 +93,10 @@ Work module by module. The student can start with module 1 while you write modul
 
 | The student wants | You do |
 |---|---|
-| To study, or to know what comes today | `serve`. The first page shows the review of today and the next class |
+| To study, or to know what comes today | `serve`. The dashboard shows due reviews, the next suggested return time, optional practice and the next class. See references/progress.md for timing and retention |
+| A short session, a pomodoro, a break, or why a block counted less than the clock on the wall | `serve`. The dashboard has blocks of 5, 7 and 12 minutes. "Focus blocks" in `references/progress.md` has the rules |
+| To repair what went wrong, or to know what they have forgotten | `serve` and the page "Gym" (Gimnasio, Academia). "The gym" in `references/progress.md` has the rules |
+| Why a question got easier or harder, or how to practise a weak concept | Read "Adaptive practice" in `references/progress.md`. Use the exercise feedback and the extra practice button in the course |
 | To know what they have mastered | `references/progress.md`. `show progress` has the message |
 | To see the journey | `show journey`, or `serve` and the page "Journey" |
 | An exam, a mock exam, a retake | `references/exams.md` |

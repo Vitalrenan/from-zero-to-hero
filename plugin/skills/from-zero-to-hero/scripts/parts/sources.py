@@ -114,6 +114,13 @@ def _accent(letter, mark):
     return new if len(new) == 1 and letter.isalpha() else None
 
 
+def _piece(a, b, size):
+    """Two boxes with the same letter: is one of them only its accent? It is much lower, and stands right above or below the other one."""
+    (left, foot, right, top), (l, f, r, t) = a, b
+    low, high = sorted((top - foot, t - f))
+    return low < .7 * high and min(right, r) - max(left, l) > .5 * min(right - left, r - l) and -.3 * low < max(foot - t, f - top) < .12 * size
+
+
 def _runs(textpage, raw):
     h, n = textpage.raw, textpage.count_chars()
     text = textpage.get_text_range() if n else ""
@@ -122,6 +129,7 @@ def _runs(textpage, raw):
     box, m, x, y, name, flags = raw.FS_RECTF(), raw.FS_MATRIX(), c_double(), c_double(), create_string_buffer(200), c_int()
     out, low, top, broken, moved = [], 0, 0, False, False
     marks, letters, waiting = any(a in text for a in MARKS), collections.deque(maxlen=160), {}
+    accented = collections.deque(maxlen=8)                                  # the last letters with an accent, and their boxes
     for i, c in enumerate(text):
         if c in "\r\n":
             broken = True
@@ -152,6 +160,12 @@ def _runs(textpage, raw):
                 continue
         elif i in waiting:
             c = _accent(c, waiting[i])
+        elif not c.isascii() and len(unicodedata.normalize("NFD", c)) > 1:   # Chrome prints the í of Cambria in two pieces, and says of both: this is í
+            place = box.left, box.bottom, box.right, box.top
+            if any(c == other and _piece(place, there, last.size) for other, there in accented):
+                moved = True
+                continue
+            accented.append((c, place))
         if last and not last.angle and abs(box.bottom - low) < .05 and abs(box.top - top) < .05 and box.left > last.x1 - last.size:
             if not last.text.strip():                                       # spaces at the start of a line of code
                 last.text, last.x0 = "", box.left

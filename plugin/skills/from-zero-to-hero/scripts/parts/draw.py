@@ -277,7 +277,64 @@ def _picture(parts, lang, svg=""):
     return f'<div class="labelled">{svg}<ol class="labels">{"".join(names)}</ol></div>'
 
 
-KINDS = {"timeline": _timeline, "bars": _bars, "boxes": _boxes, "picture": _picture, "cycle": _cycle, "steps": _steps, "table": _table, "tree": _tree,
+# Only authored labels, never authored markup. Each pictogram has a distinct silhouette.
+SYMBOLS = {
+    "berry": "M9 20Q3 29 23 44Q45 28 39 20Q34 12 24 18Q14 12 9 20Z M24 17L15 7L24 10L33 5L31 14Z M16 24v1m9 5v1m6-9v1",
+    "cocoa": "M6 8H42V40H6Z M18 8V40M30 8V40M6 24H42",
+    "lemon": "M5 31Q8 7 34 9L40 6L43 14Q40 40 14 39L8 42Z M13 27Q16 18 24 17",
+    "user": "M15 14a9 9 0 1 0 18 0a9 9 0 1 0-18 0M6 42a18 15 0 0 1 36 0Z",
+    "server": "M5 6H43V21H5ZM5 27H43V42H5ZM11 13h2m5 0h2m-9 21h2m5 0h2",
+    "data": "M6 12V36a18 7 0 0 0 36 0V12M6 12a18 7 0 1 0 36 0a18 7 0 1 0-36 0M6 24a18 7 0 0 0 36 0",
+    "cloud": "M13 38a10 10 0 1 1 0-20a13 13 0 0 1 25 3a9 9 0 0 1-1 17Z",
+    "key": "M22 28a10 10 0 1 1-6-6L33 5H43V15H36V22H29Z",
+    "file": "M10 4H29L39 14V44H10ZM29 4V14H39M17 23H32M17 31H29",
+    "cell": "M4 24a20 17 0 1 0 40 0a20 17 0 1 0-40 0M14 22a7 7 0 1 0 14 0a7 7 0 1 0-14 0M34 28v2",
+    "coin": "M5 24a19 19 0 1 0 38 0a19 19 0 1 0-38 0M12 24a12 12 0 1 0 24 0a12 12 0 1 0-24 0",
+    "box": "M5 14L24 4L43 14V34L24 44L5 34ZM5 14L24 24L43 14M24 24V44",
+    "arrow": "M4 20H26V9L44 24L26 39V28H4Z",
+}
+
+
+def _caption(value, limit):
+    value = value.strip()
+    if not value or len(value) > limit:
+        raise ValueError(f"Use a visible label of 1 to {limit} characters: {value!r}.")
+    return escape(value)
+
+
+def _illustration(parts, lang):
+    """One to four frames. Every symbol and relation is also named in text."""
+    if not 1 <= len(parts) <= 4:
+        raise ValueError("An illustration needs 1 to 4 frames.")
+    frames = []
+    for i, part in enumerate(parts, 1):
+        title, sep, row = part.partition("::")
+        items = row.split("+")
+        if not sep or not 1 <= len(items) <= 4:
+            raise ValueError("Use caption :: symbol label + symbol label (1 to 4 symbols).")
+        figures = []
+        for item in items:
+            icon, _, label = item.strip().partition(" ")
+            if icon not in SYMBOLS:
+                raise ValueError(f"Unknown illustration symbol {icon!r}. Choose from {', '.join(SYMBOLS)}.")
+            figures.append(f'<span class="v-item"><svg aria-hidden="true" viewBox="0 0 48 48" class="v-{icon}">'
+                           f'<path d="{SYMBOLS[icon]}"/></svg>{_caption(label, 28)}</span>')
+        frames.append(f'<div class="v-frame"><strong>{i}. {_caption(title, 90)}</strong>'
+                      f'<div class="v-row">{"".join(figures)}</div></div>')
+    return f'<div class="v-story">{"".join(frames)}</div>'
+
+
+def _branch(parts, lang):
+    if not 3 <= len(parts) <= 5:
+        raise ValueError("A branch needs a question and 2 to 4 paths.")
+    paths = []
+    for part in parts[1:]:
+        label, _, result = part.partition("::")
+        paths.append(f'<div><strong>{_caption(label, 32)}</strong><span aria-hidden="true"> ↓ </span>{_caption(result, 80)}</div>')
+    return f'<div class="v-branch"><strong>{_caption(parts[0], 90)}</strong><div>{"".join(paths)}</div></div>'
+
+
+KINDS = {"illustration": _illustration, "branch": _branch, "timeline": _timeline, "bars": _bars, "boxes": _boxes, "picture": _picture, "cycle": _cycle, "steps": _steps, "table": _table, "tree": _tree,
          "pair": _pair, "lines": _lines}
 
 
@@ -289,7 +346,7 @@ def broad(d):
     if kind == "tree":
         root, below, _ = branches(parts)
         return depth(below, root) > 2
-    return kind in ("timeline", "boxes") or kind == "pair" and len(parts) > 2
+    return kind in ("timeline", "boxes", "illustration", "branch") or kind == "pair" and len(parts) > 2
 
 
 def code(text):

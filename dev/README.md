@@ -6,8 +6,8 @@ Nothing here is used when a student studies, and nothing here is installed. The 
 - `make_history.py` makes 3 weeks of answers for the sample courses, with the real engine
 - `site/` tests of the real pages with the real study server.
   - `node dev/site/check.mjs` every screen in 4 widths and 3 languages, also with names that are much too long, and a student who studies
-    in the browser for 10 days and takes every kind of exam. `student` or `screens` runs only one half (each about 75 seconds),
-    `screens dark` the screens in dark colours. All three can run at the same time
+    in the browser for 10 days and takes every kind of exam, and one who studies in focus blocks, with a clock that jumps. `student`, `screens` or `focus` runs
+    only one part (30 to 90 seconds), `screens dark` the screens in dark colours. They can run at the same time
   - `node dev/site/shots.mjs <folder> [language]` pictures of the main screens
   - `python dev/site/harness.py` the study servers for both, with a clock that the test sets
 - `browser.mjs` a hidden Chrome or Edge for tests, without extra packages (Node 22 or newer)

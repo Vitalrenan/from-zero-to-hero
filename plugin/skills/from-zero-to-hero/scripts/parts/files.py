@@ -20,11 +20,12 @@ FORMAT = 1
 LANGUAGES = ("en", "es", "pt-BR")
 GOALS = ("exam", "school", "work", "curiosity")
 MINUTES = {10: 15, 20: 30, 30: 45}                                          # minutes a day -> questions a day
+BLOCKS = {300: 60, 420: 120, 720: 180}                                      # seconds of a focus block -> seconds of the break after it
 KT_TYPES = ("fact", "concept", "how-to", "choice")
 BLOOM = {"easy": ("remember", "understand"), "medium": ("apply", "analyze"), "hard": ("analyze", "evaluate")}
 QUESTION_TYPES = ("one", "two", "pairs", "order", "number", "word", "picture")
 ASSETS = Path(__file__).resolve().parents[2] / "assets"
-DIAGRAMS = ("boxes", "timeline", "cycle", "steps", "table", "tree", "bars", "lines", "picture", "pair")
+DIAGRAMS = ("illustration", "branch", "boxes", "timeline", "cycle", "steps", "table", "tree", "bars", "lines", "picture", "pair")
 EXAMS = ("module", "final", "mock", "retake")
 
 ID = r"[a-z0-9]+(?:-[a-z0-9]+)*"
@@ -576,7 +577,7 @@ def calculate(text):
 
 def read_questions(path, problems, root=None):
     f = File(path, problems, root)
-    out, kt, q = [], None, None
+    out, kt, few, q = [], "", None, None                                    # few = None: no `# KT` was there yet
 
     def close(q):
         if q:
@@ -596,6 +597,9 @@ def read_questions(path, problems, root=None):
         elif m and m[1] == "id":
             close(q)
             p = split(m[2])
+            if few is None and (home := re.sub(r"-[emh]\d*$", "", p[0])) != kt:      # the id names the KT, too: one message for every KT, and no false ones after it
+                kt = home
+                f.bad(n, f"`{p[0]}` stands under no KT. Write the KT above its questions: `# {kt}`.")
             q = {"id": p[0], "line": n, "type": "one", "scene": None, "words": [], "few": bool(few), "kts": [kt], "exam": False, "q": "",
                  "right": [], "wrong": [], "pairs": [], "order": [], "answers": [], "near": 0, "why": "", "calc": None}
             out.append(q)
@@ -605,6 +609,23 @@ def read_questions(path, problems, root=None):
             q["level"], q["bloom"], q["from"] = p[1], p[2], pages(f, n, p[3])
         elif q is None:
             f.bad(n, "belongs to no question. A question starts with `id: …`.")
+        elif m and m[1] in ("visual", "mistake"):
+            spec = m[2].strip()
+            target = q
+            if m[1] == "mistake":
+                option, sep, spec = spec.partition("|")
+                target = next((w for w in q["wrong"] if w["text"] == option.strip()), None)
+                if not sep or target is None:
+                    f.bad(n, "Use mistake: exact text of an earlier wrong option | diagram.")
+                    continue
+            if "visual" in target:
+                f.bad(n, "Only one visual per explanation or wrong option.")
+                continue
+            visual = _diagram(f, n, spec)
+            if visual["kind"] == "picture":
+                f.bad(n, "Use a self-contained diagram in feedback, not a source picture.")
+            elif visual["kind"] in DIAGRAMS:
+                target["visual"] = visual
         elif m and m[1] in ("type", "scene", "kts", "exam", "calc", "picture"):
             k, v = m[1], m[2].strip()
             if k == "type" and v not in QUESTION_TYPES:
@@ -651,7 +672,7 @@ def read_questions(path, problems, root=None):
         elif line.startswith("! "):
             q["why"] = line[2:].strip()
         else:
-            f.bad(n, "is not a line of a question. Known: id, type, scene, kts, exam, picture, ?, +, -, =, ~, 1 2 3, !, calc.")
+            f.bad(n, "is not a line of a question. Known: id, type, scene, kts, exam, picture, ?, +, -, =, ~, 1 2 3, !, visual, mistake, calc.")
     close(q)
     seen = {}
     for q in out:
@@ -703,7 +724,7 @@ def _check_question(f, q):
         bad(f"`{q['id']}` needs the answer: `= 1331`.")
     if q["type"] == "picture" and not q.get("picture"):
         bad(f"`{q['id']}` needs the page of its picture: `picture: S01-p12`.")
-    options = [x.lower() for x in q["right"] + [x["text"] for x in q["wrong"]]]
+    options = [" ".join(x.split()) for x in q["right"] + [x["text"] for x in q["wrong"]]]        # capitals count: CO is not Co, F(b) is not f(b)
     if len(set(options)) != len(options):
         bad(f"`{q['id']}` has the same option twice.")
 
@@ -773,19 +794,24 @@ def read_guide(path, problems, root=None):
 
 def _at(v):
     try:
-        return bool(datetime.fromisoformat(v)) and "T" in v
+        return 2000 <= datetime.fromisoformat(v).year < 2200 and "T" in v    # year 1 of a damaged file has no time zone
     except (TypeError, ValueError):
         return False
 
 
 def _number(v):
-    return type(v) in (int, float) and v >= 0
+    return type(v) in (int, float) and 0 <= v < 1e9
 
 
 PAGE_LINE = {"at": _at, "type": lambda v: v == "page", "topic": lambda v: re.fullmatch(ID, str(v)), "seconds": _number, "expected": _number}
 ANSWER_LINE = {"at": _at, "type": lambda v: v == "answer", "place": lambda v: v in ("class", "review", "exam", "again"),
                "question": lambda v: re.fullmatch(QUESTION_ID, str(v)), "right": lambda v: type(v) is bool,
                "seconds": _number, "expected": _number}
+
+
+MORE = {"active": _number, "elapsed": _number, "focus": _number, "recordedAt": _at, "attemptId": lambda v: isinstance(v, str), "class": lambda v: isinstance(v, str),      # newer lines have them
+        "gym": lambda v: v is True,
+        "level": lambda v: v in tuple(BLOOM), "part": lambda v: type(v) is int, "kts": lambda v: isinstance(v, list) and all(isinstance(x, str) for x in v)}
 
 
 def _lines(f, check):
@@ -809,7 +835,7 @@ def _lines(f, check):
 def read_history(path, problems, root=None):
     def check(d):
         rules = PAGE_LINE if d.get("type") == "page" else ANSWER_LINE
-        wrong = [k for k, good in rules.items() if k not in d or not good(d[k])]
+        wrong = [k for k, good in rules.items() if k not in d or not good(d[k])] + [k for k, good in MORE.items() if k in d and not good(d[k])]
         if d.get("type") == "answer" and d.get("place") == "exam" and not d.get("exam"):
             wrong.append("exam")
         return wrong
@@ -834,6 +860,39 @@ def read_open_exam(path, problems, root=None):
         and type(d.get("part")) is int and _at(d.get("at")) and isinstance(d.get("exam"), str)
     if not good:
         f.bad(1, 'looks like {"exam": "M01-exam1", "part": 1, "at": "2027-01-08T19:20:00", "answers": {"interest-m4": {"given": ["10%"], "seconds": 20}}, "later": []}.')
+        return {}
+    return d
+
+
+def _place(v):
+    """Where the student stopped: in the review, in the gym, or at a page of a class."""
+    return v is None or isinstance(v, dict) and (v.get("review") is True or v.get("gym") is True or bool(re.fullmatch(CLASS, str(v.get("class")))) and type(v.get("page", 1)) is int)
+
+
+def _pause(v):
+    return isinstance(v, dict) and _at(v.get("at")) and isinstance(v.get("why"), str)
+
+
+BLOCK = {"id": lambda v: isinstance(v, str) and bool(v), "planned": lambda v: type(v) is int and v in BLOCKS, "start": _at, "active": _number, "longest": _number,
+         "pauses": lambda v: isinstance(v, list) and all(_pause(x) and _number(x.get("seconds")) and _number(x.get("after")) for x in v),
+         "place": _place, "sessions": lambda v: isinstance(v, list) and all(isinstance(x, str) for x in v)}
+BLOCK_LINE = {**BLOCK, "end": _at, "extra": _number, "how": lambda v: v in ("done", "left")}
+OPEN_BLOCK = {**BLOCK, "seen": _at, "run": _number, "paused": lambda v: v is None or _pause(v), "tab": lambda v: v is None or isinstance(v, str), "seq": lambda v: type(v) is int}
+
+
+def read_blocks(path, problems, root=None):
+    """The focus blocks that are over."""
+    return _lines(File(path, problems, root), lambda d: [k for k, good in BLOCK_LINE.items() if k not in d or not good(d[k])])
+
+
+def read_open_block(path, problems, root=None):
+    f = File(path, problems, root)
+    d = f.json()
+    if d is None:
+        return {}
+    wrong = [k for k, good in OPEN_BLOCK.items() if k not in d or not good(d[k])] if isinstance(d, dict) else ["{ … }"]
+    if wrong:
+        f.bad(1, f"these values are missing or wrong: {', '.join(wrong)}.")
         return {}
     return d
 
@@ -913,6 +972,8 @@ class Course:
         self.history = some("progress/history.jsonl", read_history, [])
         self.marks = some("progress/marks.jsonl", read_marks, [])
         self.open_exam = some("progress/open-exam.json", read_open_exam, {})
+        self.blocks = some("progress/blocks.jsonl", read_blocks, [])
+        self.open_block = some("progress/open-block.json", read_open_block, {})
         for m in self.index["modules"] + self.index["not_included"] if self.index else ():
             m["empty"] = bool(m["from"])
             m["from"] = list(dict.fromkeys(p for w in m["from"] for p in self._real(w)))
@@ -991,6 +1052,9 @@ class Course:
         for q in self.questions.values():
             known(([k for k in q["kts"] if k], kts), q["path"], q["line"], "kt.txt")
             known((q["from"], self.raw), q["path"], q["line"], "the raw content")
+            for entry in (q, *q["wrong"]):
+                if (d := entry.get("visual")) and (wrong := draw.problem(d, self.course.get("language"))):
+                    bad(q["path"], d["line"], wrong)
             for w in q["wrong"]:
                 known(([w["kt"]] if w["kt"] != "self" else [], kts), q["path"], w["line"], "kt.txt")
         if self.guide:

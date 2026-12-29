@@ -1,0 +1,15 @@
+{"id":"sample-2026-12-08","planned":300,"start":"2026-12-08T19:03:51","end":"2026-12-08T19:07:23","active":212,"extra":0,"longest":212,"pauses":[],"how":"left","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-09","planned":420,"start":"2026-12-09T19:21:51","end":"2026-12-09T19:28:51","active":420,"extra":0,"longest":420,"pauses":[],"how":"done","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-10","planned":300,"start":"2026-12-10T19:17:51","end":"2026-12-10T19:21:23","active":212,"extra":0,"longest":212,"pauses":[],"how":"left","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-11","planned":420,"start":"2026-12-11T19:23:51","end":"2026-12-11T19:30:51","active":420,"extra":0,"longest":420,"pauses":[],"how":"done","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-12","planned":420,"start":"2026-12-12T18:59:51","end":"2026-12-12T19:06:51","active":420,"extra":0,"longest":420,"pauses":[],"how":"done","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-14","planned":720,"start":"2026-12-14T19:02:51","end":"2026-12-14T19:14:51","active":720,"extra":0,"longest":720,"pauses":[],"how":"done","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-15","planned":420,"start":"2026-12-15T19:09:51","end":"2026-12-15T19:16:51","active":420,"extra":0,"longest":420,"pauses":[],"how":"done","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-16","planned":420,"start":"2026-12-16T19:24:51","end":"2026-12-16T19:31:37","active":406,"extra":0,"longest":406,"pauses":[],"how":"left","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-17","planned":300,"start":"2026-12-17T19:10:51","end":"2026-12-17T19:18:41","active":300,"extra":0,"longest":150,"pauses":[{"at":"2026-12-17T19:13:21","why":"hidden","seconds":170,"after":150}],"how":"done","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-18","planned":300,"start":"2026-12-18T19:00:51","end":"2026-12-18T19:05:51","active":300,"extra":0,"longest":300,"pauses":[],"how":"done","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-21","planned":720,"start":"2026-12-21T19:09:51","end":"2026-12-21T19:21:51","active":720,"extra":0,"longest":720,"pauses":[],"how":"done","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-22","planned":300,"start":"2026-12-22T19:17:51","end":"2026-12-22T19:19:29","active":98,"extra":0,"longest":98,"pauses":[],"how":"left","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-24","planned":720,"start":"2026-12-24T18:59:51","end":"2026-12-24T19:10:38","active":647,"extra":0,"longest":647,"pauses":[],"how":"left","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-25","planned":300,"start":"2026-12-25T19:10:51","end":"2026-12-25T19:11:34","active":43,"extra":0,"longest":43,"pauses":[],"how":"left","place":{"review":true},"sessions":[]}
+{"id":"sample-2026-12-26","planned":300,"start":"2026-12-26T19:00:51","end":"2026-12-26T19:01:54","active":63,"extra":0,"longest":63,"pauses":[],"how":"left","place":{"review":true},"sessions":[]}

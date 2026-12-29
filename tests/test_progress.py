@@ -1,6 +1,7 @@
 """The numbers of the dashboard and of the chat are the numbers of the engine, and nothing is shown that is not known."""
 import json
 import re
+import shutil
 import unittest
 
 from study_help import WithCourse
@@ -43,6 +44,19 @@ class Numbers(WithCourse):
         self.assertEqual([w["minutes"] for w in self.study.state()["dash"]["weeks"]][:2], [7, 2])
 
 
+class NotWritten(WithCourse):
+    def test_before_the_syllabus(self):
+        """The student asks for the progress, and nobody has written a syllabus yet: a message, not a Python error."""
+        index = self.folder / "3-course/index.md"
+        index.write_text(index.read_text("utf-8").split("\n# M")[0] + "\n", "utf-8")       # a syllabus without modules, and there are concepts and questions
+        for part in (None, "3-course", "4-knowledge"):
+            if part:
+                shutil.rmtree(self.folder / part)
+            text = "\n".join(show.progress(Study(self.folder, self.clock), "en"))
+            self.assertIn("progress: Money basics", text)
+            self.assertNotIn("is ready", text)
+
+
 class Ready(WithCourse):
     def test_weights_of_the_guide(self):
         (self.folder / "5-questions/guide.txt").write_text(GUIDE, "utf-8", newline="\n")
@@ -73,6 +87,9 @@ class ChatAfterWeeks(WithCourse):
             with self.subTest(lang=lang):
                 self.assertNotRegex(text, r"\bM\d\d\b|\bS\d\d-|\{|None|undefined")
                 d = self.study.state()
+                gym = [self.study.kts[k]["name"] for k in d["dash"]["gym"]["kts"]]
+                self.assertTrue(gym)
+                self.assertRegex(lines[-1], rf"^(Gym|Gimnasio|Academia), \w+: {len(gym)} \w.* \({re.escape(', '.join(gym))}\)$")
                 for k, x in d["kts"].items():                               # every idea stands there once in its module
                     self.assertEqual(sum(bool(re.search(rf"(: |, ){re.escape(self.study.kts[k]['name'])}(,|$)", y)) for y in lines if y.startswith("- ") and "·" not in y), 1, k)
 

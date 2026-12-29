@@ -12,7 +12,7 @@ ASSETS = Path(__file__).resolve().parents[1] / "plugin/skills/from-zero-to-hero"
 PAGES = """layout-dashboard route topology-star-3 clipboard-check arrow-left arrow-right chevron-down chevron-right notes file-text
 message-question x check clock flame target-arrow calendar-event refresh flag flag-3 trophy plus minus bulb book-2 table chart-line
 device-mobile device-desktop alert-triangle player-play repeat confetti star arrows-left-right send world pencil map-pin list-check
-folder settings moon sun"""
+folder settings moon sun eye eye-off player-pause"""
 WORLD = """
 nurse stethoscope heart-rate-monitor school chalkboard gavel scale building-bridge chef-hat code building-store palette shield rocket
 tractor plane news microscope flask brain briefcase tools

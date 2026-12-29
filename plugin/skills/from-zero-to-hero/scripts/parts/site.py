@@ -1,6 +1,6 @@
 """Makes the pages of a course: 6-site. Everything here comes from the files of the course, nothing from `progress`, so it can always be made again.
 
-  index.html, journey.html, review.html, exams.html, M01-C01.html …   one shell each: the scripts draw the page
+  index.html, journey.html, review.html, gym.html, block.html, exams.html, M01-C01.html …   one shell each: the scripts draw the page
   course.js      name, theme, modules, classes, KTs, maps, pages that compare, texts in the language of the course
   pages/         images of the pages of the student's files, for the button "Original page" and for pictures
 """
@@ -14,8 +14,8 @@ from pathlib import Path
 from . import draw, formula, graph, show, study
 from .files import ASSETS, LANGUAGES, icons, read_texts
 
-SCRIPTS = ("common", "scene", "quiz", "journey", "lesson", "review", "exam", "dashboard", "start")
-PAGES = ("index", "journey", "review", "exams")
+SCRIPTS = ("common", "scene", "quiz", "focus", "journey", "lesson", "review", "gym", "exam", "dashboard", "start")
+PAGES = ("index", "journey", "review", "gym", "block", "exams")
 EMPTY = '<path stroke="none" d="M0 0h24v24H0z" fill="none" />'                # every icon has this invisible square
 DEFAULT = {"exam": "target-arrow", "school": "school", "work": "briefcase", "curiosity": "bulb"}      # icons for a course without a theme
 OTHERS = ("book-2", "pencil", "brain", "star", "puzzle", "flag-3")

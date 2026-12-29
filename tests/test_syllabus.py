@@ -398,7 +398,7 @@ class References(test_files.Folder):
         names = re.findall(r"`([a-z0-9-]+)`", text[text.index("**Icons:**"):text.index("## Rules for every scene")])
         self.assertEqual([x for x in names if x not in files.icons()], [])
         self.assertEqual(len(names), len(set(names)))
-        left = "alert-triangle arrow-left arrow-right arrows-left-right check chevron-down chevron-right clipboard-check file-text flag-3 folder layout-dashboard list-check message-question minus moon player-play plus refresh repeat send settings sun table target-arrow x"
+        left = "alert-triangle arrow-left arrow-right arrows-left-right check chevron-down chevron-right clipboard-check eye eye-off file-text flag-3 folder layout-dashboard list-check message-question minus moon player-pause player-play plus refresh repeat send settings sun table target-arrow x"
         self.assertEqual(set(files.icons()) - set(names), set(left.split()), "every other icon is in the list")
 
     def test_all_files_are_named(self):

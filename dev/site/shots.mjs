@@ -3,8 +3,9 @@ import { spawn } from 'node:child_process';
 import { open } from '../browser.mjs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-export async function servers() {
-  const p = spawn('python', ['-X', 'utf8', join(dirname(fileURLToPath(import.meta.url)), 'harness.py')], { stdio: ['pipe', 'pipe', 'inherit'] });
+/** kinds: see harness.py */
+export async function servers(kinds = ['', 'new']) {
+  const p = spawn('python', ['-X', 'utf8', join(dirname(fileURLToPath(import.meta.url)), 'harness.py'), kinds.join(',')], { stdio: ['pipe', 'pipe', 'inherit'] });
   let text = '';
   const urls = await new Promise((ok, no) => { p.stdout.on('data', d => { text += d; if (text.includes('\n')) ok(JSON.parse(text)); }); p.on('exit', no); });
   return { urls, close: () => new Promise(r => { p.on('exit', r); p.stdin.end(); }) };
@@ -14,6 +15,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const shot = async (name, url, code) => { await p.go(url); if (code) await p.run(code); await p.wait(200); await p.shot(join(folder, `${lang}-${name}.png`)); };
   const u = s.urls[lang], at = n => `Pages.class.at = ${n}; Start.show()`;
   await shot('dash', u); await shot('dash-end', u, 'scrollTo(0, 1e5)'); await shot('dash-new', s.urls[lang + '-new']); await shot('journey', u + 'journey.html'); await shot('review', u + 'review.html');
+  await shot('gym', u + 'gym.html', `new Promise(r => { const wait = setInterval(() => document.querySelector('.memory svg') && r(clearInterval(wait)), 20); })`);
   for (const n of [0, 1, 2, 3, 4]) await shot(`class${n}`, u + 'M01-C02.html', at(n));
   await shot('exams', u + 'exams.html'); await shot('exam', u + 'exams.html#M01'); await shot('exam-over', u + 'exams.html#M01', 'Pages.exams.at = 8; Start.show()'); await shot('exam-result', u + 'exams.html#M01-exam1/1'); await shot('exam-before', s.urls[lang] + 'exams.html#M01', 'Pages.exams.at = -1; Start.show()');
   await shot('finish', u + 'M01-C02.html', at('App.lesson.steps.length - 1'));

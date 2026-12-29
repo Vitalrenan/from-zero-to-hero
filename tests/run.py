@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-SLOW = ("Office", "ValuesA", "ValuesB", "ValuesC", "AnyCourse", "Exam", "Server", "Stuck", "Anything", "Mistakes", "Damage", "Students", "Forecast", "Show", "Numbers", "NewVersion", "Files", "Marks")     # these start first
+SLOW = ("Office", "ValuesA", "ValuesB", "ValuesC", "AnyCourse", "Exam", "Server", "Stuck", "Anything", "Mistakes", "Damage", "Students", "Forecast", "Show", "Numbers", "NewVersion", "Files", "Marks", "Blocks", "OldCourse", "PracticeAndReview", "Training", "StoryA", "StoryB", "WhoTrains", "TheCurve")     # these start first
 
 
 def jobs():

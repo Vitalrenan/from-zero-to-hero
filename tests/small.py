@@ -27,7 +27,8 @@ def _rc4(key, data):
 def pdf(path, *pages, contents=(), password=None, size=(720, 540)):
     """A page is a list of things. (0, 0) is the corner at the bottom on the left.
     (x, y, size, "text") or (x, y, size, "text", "mono"); a text can be a list with steps to the left, ["A", 120, "B"]; ("turned", x, y, size, "text"), ("box", x, y, w, h), ("dot", x, y, w),
-    ("line", x, y, x2, y2), ("picture", x, y, w, h, number), ("note", "text"), ("ink",), ("rotate", 90)"""
+    ("line", x, y, x2, y2), ("picture", x, y, w, h, number), ("note", "text"), ("ink",), ("rotate", 90), ("raw", "what stands in the file").
+    Only for "raw" there is the font /Fpiece: a = a letter without its accent, b = the accent, which reaches to the left, back over the letter."""
     objects = [b"", b""]                                                    # 1 = catalog, 2 = pages
 
     def add(text, stream=None):
@@ -36,6 +37,10 @@ def pdf(path, *pages, contents=(), password=None, size=(720, 540)):
         return len(objects)
 
     fonts = {k: add(f"<< /Type /Font /Subtype /Type1 /BaseFont /{v} /Encoding /WinAnsiEncoding >>") for k, v in FONTS.items()}
+    if any(t[0] == "raw" for things in pages for t in things):
+        a, b = add("<< >>", b"250 0 0 0 200 430 d1 0 0 200 430 re f"), add("<< >>", b"0 0 -260 480 -60 640 d1 -260 480 200 160 re f")
+        fonts["piece"] = add("<< /Type /Font /Subtype /Type3 /FontBBox [-260 0 200 640] /FontMatrix [.001 0 0 .001 0 0] /FirstChar 97 /LastChar 98 /Widths [250 0] "
+                             f"/Encoding << /Type /Encoding /Differences [97 /a /b] >> /Resources << >> /CharProcs << /a {a} 0 R /b {b} 0 R >> >>")
     pictures, kids = {}, []
     for things in pages:
         out, notes, extra, used = [], [], "", set()
@@ -58,6 +63,8 @@ def pdf(path, *pages, contents=(), password=None, size=(720, 540)):
                 notes.append(add("<< /Type /Annot /Subtype %s /Rect [10 10 90 90] /Contents (%s) >>" % (kind, t[1] if len(t) > 1 else "")))
             elif t[0] == "rotate":
                 extra += f" /Rotate {t[1]}"
+            elif t[0] == "raw":
+                out.append(t[1])
             else:
                 turned = t[0] == "turned"
                 x, y, high, text, *font = t[1:] if turned else t

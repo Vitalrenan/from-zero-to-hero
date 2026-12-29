@@ -197,7 +197,7 @@ def status(folder, now=None):
     asks = [f"{show.pages(c, [w])}: {x[5:] if x.startswith('ask: ') else x}" for w, r in c.report.items() for x in r["facts"] if x.startswith(("ask: ", "not readable: "))]
     out += [f"  ask    {x}" for x in asks[:3]] + ([f"  ask    {len(asks) - 3} more in 2-raw-content/report.md"] if len(asks) > 3 else [])
     if c.history:
-        kts = engine.replay(c.history, void_answers(c.marks))
+        kts = engine.replay(c.history, void_answers(c.marks), now=now.astimezone())
         m = engine.mastery(kts, [k for k, x in c.kts.items() if not x["retired"]], today, exam)
         asks = sum(len(levels) for _, levels in engine.review(kts, today, MINUTES.get(d.get("minutes_a_day"), 30), exam))
         out.append(f"  study  {m['mastered']} of {m['of']} KTs mastered, average {m['average']:.0%}, planned for the review of today: {asks} questions")

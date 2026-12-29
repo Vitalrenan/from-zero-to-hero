@@ -158,8 +158,8 @@ class Exam(WithCourse):
         self.assertTrue(all(a["right"] and a["why"] for a in r["answers"]), "feedback for every question")
         now = self.study.replay()
         for row in r["rows"]:
-            self.assertAlmostEqual(row["before"], before[row["kt"]].recall(self.study.today), 2)
-            self.assertAlmostEqual(row["after"], now[row["kt"]].recall(self.study.today), 2)
+            self.assertAlmostEqual(row["before"], before[row["kt"]].proficiency(self.study.today), delta=.0051)
+            self.assertAlmostEqual(row["after"], now[row["kt"]].proficiency(self.study.today), delta=.0051)
         self.assertTrue(r["read"]["pages"])
         saved = exam.result(self.study, p["exam"], 1)
         self.day(9)

@@ -171,6 +171,18 @@ class Pdf(Folder):
         for page in ([line, *signs], [*signs, line], [*signs[:2], line, *signs[2:]]):
             self.assertEqual(lines(self.pdf(page)), [right])
 
+    def test_a_letter_in_two_pieces(self):
+        """Chrome prints the \u00ed of the font Cambria as a letter and an accent, and says of both: this is \u00ed. The next letter stands between them."""
+        def two(x, before, after):
+            i = x + 6 * len(before)
+            return (f"BT /Fmono 10 Tf 1 0 0 1 {x} 300 Tm ({before}) Tj /Span << /ActualText <FEFF00ED> >> BDC /Fpiece 10 Tf 1 0 0 1 {i} 300 Tm (a) Tj 1 0 0 1 {i + 2.7} 300 Tm (b) Tj EMC "
+                    f"/Fmono 10 Tf 1 0 0 1 {i + 2.5} 300 Tm ({after[0]}) Tj 6 0 Td ({after[1:]}) Tj ET")
+
+        self.assertEqual(lines(self.pdf([("raw", two(40, "cont", "nua"))])), ["cont\u00ednua"])
+        self.assertEqual(lines(self.pdf([("raw", two(40, "a", " vem") + " " + two(100, "f", "sica"))])), ["a\u00ed vem f\u00edsica"])
+        accents = [(40, 300, 10, "a\u00ed\u00ed \u00e9\u00e9", "mono"), (40, 288, 10, "a\u00ed\u00ed \u00e9\u00e9", "mono")]        # really two letters, and the same letters in the next line
+        self.assertEqual(" ".join(lines(self.pdf(accents))).split(), ["a\u00ed\u00ed", "\u00e9\u00e9"] * 2)
+
     def test_files_that_cannot_be_read(self):
         good = self.pdf([BODY[0]]).read_bytes()
         for data, reason in ((small.pdf(self.folder / "b.pdf", [BODY[0]], password="secret").read_bytes(), "password"), (b"%PDF-1.4 nothing", "damaged"), (b"", "damaged"),

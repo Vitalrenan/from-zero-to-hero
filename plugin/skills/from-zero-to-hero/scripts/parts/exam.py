@@ -224,7 +224,7 @@ def about(s, k, done_classes):
         parts, right = [len(p["questions"]) for p in x["parts"]], done.get(x["id"], {})
         out = {"id": x["id"], "kind": x["kind"], "parts": parts, "done": [sum(e["right"] for e in right[i]) if i in right else None for i in range(1, len(parts) + 1)] if right else []}
     else:
-        first = k == s.c.index["modules"][0]["id"]
+        first = k in [m["id"] for m in s.c.index["modules"][:1]]
         n = s.c.guide["questions"] if k == "mock" else min(FINAL, len(own) + len(own) // MIXED) + (0 if first or k == "final" else OLD)
         out = {"id": None, "kind": kind, "parts": sizes(n), "done": []}
     out |= {"ready": bool(mine) or ready(s, k, done_classes), "minutes": minutes(s, k, sum(out["parts"]))}
@@ -261,6 +261,12 @@ def view(s, done_classes):
 
 
 # while an exam is open
+
+def waiting(s):
+    """The questions of all parts that are made and not handed in. Before the exam nobody may see their answers."""
+    done = results(s) if s.c.exams else {}
+    return {q for x in s.c.exams for n, part in enumerate(x["parts"], 1) if n not in done.get(x["id"], {}) for q in part["questions"]}
+
 
 def _open(s):
     """The part that was started and not handed in, or None."""
@@ -305,7 +311,7 @@ def start(s, k):
                 "minutes": minutes(s, k, len(some)), "seen": sum(q["id"] in seen and q["level"] != "easy" for q in some)}
 
 
-def _given(v):
+def allowed(v):
     """Only what a page can really send."""
     text = lambda x: isinstance(x, str) and len(x) <= 400
     return text(v) or isinstance(v, list) and 0 < len(v) <= 12 and all(text(x) or isinstance(x, list) and len(x) == 2 and all(map(text, x)) for x in v)
@@ -321,7 +327,7 @@ def save(s, d):
         x = next(x for x in s.c.exams if x["id"] == now["exam"])
         mine = {q["id"] for q in _questions(s, x, now["part"])}
         got, later = d.get("answers"), d.get("later")
-        answers = {q: {"given": a["given"], "seconds": s._seconds(a.get("seconds"))} for q, a in got.items() if q in mine and isinstance(a, dict) and _given(a.get("given"))} if isinstance(got, dict) else {}
+        answers = {q: {"given": a["given"], "seconds": s._seconds(a.get("seconds")), **st.activity.timing(a)} for q, a in got.items() if q in mine and isinstance(a, dict) and allowed(a.get("given"))} if isinstance(got, dict) else {}
         on = d.get("on")
         _keep(s, {**now, "answers": answers, "later": [q for q in later if isinstance(q, str) and q in mine] if isinstance(later, list) else [], "on": on if type(on) is int and 0 <= on <= 15 else 0})
         return {}
@@ -337,9 +343,10 @@ def send(s, d):
         for q in _questions(s, x, now["part"]):
             a = now["answers"].get(q["id"], {"given": None, "seconds": 0})
             right, picked = st.judge(q, a["given"])
-            lines.append(s._line(q, right, picked, a["seconds"], "exam", exam=x["id"], part=now["part"], given=st.told(q, a["given"])))
-            if a["given"] is None:                                          # no answer is no answer in one second
-                lines[-1]["seconds"] = lines[-1]["expected"]
+            lines.append(s._line(q, right, picked, a["seconds"], "exam", choices=a["given"], exam=x["id"], part=now["part"], given=st.told(q, a["given"])))
+            s.stamp(lines[-1], a)
+            if a["given"] is None:                                          # no answer is no answer in one second. The real time is in the visits
+                lines[-1].update(seconds=lines[-1]["expected"], active=0)
         s._add("history.jsonl", *lines)
         (s.progress / "open-exam.json").unlink(missing_ok=True)
         s.c.open_exam = {}
@@ -364,15 +371,16 @@ def result(s, name, part):
             if b in s.kts:
                 rows[b] = rows.get(b, True) and e["right"]
             if q:
-                answers.append({"id": q["id"], "kt": q["kts"][0], "q": q["q"], "ok": e["right"], "yours": e.get("given") or [], "right": st.solution(q), "why": q["why"], "type": q["type"],
+                answers.append({**st.feedback_visual(q, e.get("given"), s.c.course["language"]),
+                                "id": q["id"], "level": e.get("level", q["level"]), "kt": q["kts"][0], "q": q["q"], "ok": e["right"], "yours": e.get("given") or [], "right": st.solution(q), "why": q["why"], "type": q["type"],
                                 "took": b if b != q["kts"][0] else e["picked"] if e.get("picked") in s.kts and not e["right"] else None})
-        recall = lambda kts, i: round(kts[i].recall(day), 2) if i in kts else 0
+        chance = lambda kts, i: round(kts[i].proficiency(day), 2) if i in kts else 0
         bad = [i for i, ok in rows.items() if not ok]
         pages = list(dict.fromkeys(tuple(w) for i in bad for w in [_page(s, i)] if w))
         every = [e for p in done[name].values() for e in p]
         full = len(done[name]) == len(x["parts"])
         return {"exam": name, "key": k, "kind": x["kind"], "part": part, "parts": len(x["parts"]), "right": sum(e["right"] for e in lines), "of": len(lines),
-                "day": date.fromordinal(day).isoformat(), "rows": [{"kt": i, "before": recall(before, i), "after": recall(after, i), "ok": ok} for i, ok in rows.items()], "answers": answers,
+                "day": date.fromordinal(day).isoformat(), "rows": [{"kt": i, "before": chance(before, i), "after": chance(after, i), "ok": ok} for i, ok in rows.items()], "answers": answers,
                 "read": {"pages": [list(p) for p in pages], "minutes": max(1, round(len(pages) * .6)) if pages else 0},
                 "total": {"right": sum(e["right"] for e in every), "of": len(every)} if full and len(x["parts"]) > 1 else None,
                 "pass": s.c.guide.get("pass") if full and k == "mock" else None}

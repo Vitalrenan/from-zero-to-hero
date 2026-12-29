@@ -35,7 +35,7 @@ class Judge(unittest.TestCase):
     def test_no_solution_goes_to_the_page(self):
         for q in self.questions.values():
             page = public(q)
-            self.assertLessEqual(set(page), {"id", "type", "q", "options", "left", "image"})
+            self.assertLessEqual(set(page), {"id", "type", "q", "options", "left", "image", "level"})
             if q["type"] == "order":
                 self.assertNotEqual(page["options"], q["order"], q["id"])
             if q["type"] in ("word", "number"):

@@ -156,7 +156,7 @@ def progress(s, lang=None):
     done = lambda k: kts[k]["status"] in ("mastered", "refresh")
     out = [f"**{t('progress')}: {c.course.get('name', '')}**", ""]
     if d["first"]:
-        return [*out, t("first_day") + "."]
+        return [*out, f"{t('first_day' if d['nowReady'] else 'module_soon')}."]
     out += [f"- **{dash['mastered']}** {t('mastered_big', of=len(kts))}", f"- {t('average')}: {t.share(dash['average'])}"]
     if dash["ready"]:
         need = f". {t('pass_needed', share=t.share(dash['ready']['pass']))}" if dash["ready"]["pass"] else ""
@@ -173,8 +173,10 @@ def progress(s, lang=None):
         for w in dash["weak"]:
             page = _page(c, w["other"] if w["why"] == "base_weak" else w["kt"])
             out.append(f"- {name(w['kt'])}: {t(w['why'], w.get('n'), other=name(w['other']) if w.get('other') else '')}" + (f" · *{page}*" if page else ""))
-    r = dash["review"]
+    r, train = dash["review"], dash["gym"]["kts"]
     out += ["", f"{t('review')}, {t('today')}: {t('questions', r['questions'])}, {t('about_minutes', r['minutes'])}" if r["questions"] else t("no_review") if not r["asked"] else t("review_done")]
+    if train:
+        out += ["", f"{t('nav_gym')}, {t('today')}: {t('gym_n', len(train))} ({', '.join(map(name, train))})"]
     return out
 
 

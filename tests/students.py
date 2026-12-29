@@ -1,7 +1,9 @@
 """Simulated students. They answer through the real engine, so a change of the formula shows here first.
 
-python tests/students.py          -> the tables of the plan (Module 6)
+python tests/students.py               -> the tables of the plan (Module 6)
+python tests/students.py proficiency   -> does the number that the student sees come true?
 """
+import math
 import os
 import random
 import statistics as st
@@ -9,6 +11,7 @@ import sys
 from concurrent.futures import ProcessPoolExecutor
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "plugin", "skills", "from-zero-to-hero", "scripts"))
+from parts import engine                                                    # noqa: E402
 from parts.engine import KT, review as today                                # noqa: E402
 
 LEVELS = ("easy", "medium", "hard")
@@ -124,6 +127,75 @@ def course(kind, size, goal, seed=0, per_day=6, last=400):
     return last
 
 
+# the proficiency. These students have a memory of their own for every concept, and it is known what they really remember
+
+PEOPLE = {  # knows it after the class, learns from an error, share of the days without study
+    "normal": (.60, .50, .10), "weak start": (.40, .35, .10), "good": (.95, .80, .10), "learns little from errors": (.60, .15, .10), "often away": (.60, .50, .60)}
+
+
+class Pupil:
+    """One student on one concept."""
+    def __init__(self, learns, fixes, memory, day, rnd):
+        self.rnd, self.fixes, self.knows, self.memory, self.last = rnd, fixes, rnd.random() < learns, memory * math.exp(rnd.gauss(0, .3)), day
+
+    def there(self, day):
+        """The chance that it is still there."""
+        return 2 ** (-(day - self.last) / self.memory) if self.knows else 0
+
+    def answer(self, day, level):
+        self.knows, self.last = self.rnd.random() < self.there(day), day
+        ok = self.rnd.random() < ((.95, .88, .78)[LEVELS.index(level)] if self.knows else .25)
+        self.knows = self.knows or not ok and self.rnd.random() < self.fixes
+        return ok
+
+
+def story(kind, seed, size=40, last=60, goal=14):
+    """(the history of one student, {day: how many concepts they really remember then})"""
+    rnd = random.Random(f"{kind} {seed}")
+    learns, fixes, away = PEOPLE[kind]
+    learns, fixes, memory = (min(.97, max(.05, rnd.gauss(learns, .12))), min(.95, max(.05, rnd.gauss(fixes, .15))), 4 * math.exp(rnd.gauss(0, .5)))
+    kts, pupils, lines, real, person = {}, {}, [], {}, engine.Person()
+
+    def ask(k, day, level, place):
+        e = {"at": f"{engine.date.fromordinal(START + day)}T19:00:00", "type": "answer", "question": f"{k}-{level[0]}1", "place": place,
+             "right": pupils[k].answer(day, level), "seconds": 30, "expected": 30}
+        lines.append(e)
+        engine._answer(kts, START + day, e, "normal", person)
+        return e["right"]
+
+    for day in range(last):
+        if day > 3 and rnd.random() < away:
+            continue
+        for k, levels in today(kts, START + day, goal):
+            good = all([ask(k, day, level, "review") for level in levels])
+            pupils[k].memory = pupils[k].memory * 1.8 if good else max(2, pupils[k].memory * .7)
+        for k in [f"k{n}" for n in range(len(kts), min(size, len(kts) + 4))]:
+            pupils[k] = Pupil(learns, fixes, memory, day, rnd)
+            lines.append({"at": f"{engine.date.fromordinal(START + day)}T19:00:00", "type": "page", "topic": k, "seconds": 24, "expected": 24})
+            kts[k] = KT(True, person)
+            kts[k].read(START + day)
+            ask(k, day, "easy", "class")
+        for x in kts.values():
+            x.end_day(START + day)
+        real[START + day] = sum(rnd.random() < p.there(day) for p in pupils.values())
+    return lines, real
+
+
+START = engine.date(2027, 1, 4).toordinal()
+
+
+def proficiency(kind, seeds=40):
+    """[(expected, right)] of all answers without help, and [(expected number of concepts, least, most, real number)] of many days."""
+    tests, counts = [], []
+    for seed in range(seeds):
+        lines, real = story(kind, seed)
+        seen = {}
+        kts = engine.replay(lines, each=lambda day, kts: seen.update({day: engine.remembered(list(kts.values()), day)}))
+        tests += next(iter(kts.values())).person.tests
+        counts += [(*seen[day], n) for day, n in real.items() if day in seen and (day - START) % 5 == 0]
+    return tests, counts
+
+
 def _job(job):
     what, args = job
     return globals()[what](*args)
@@ -148,6 +220,14 @@ def tables(workers=None):
 if __name__ == "__main__":
     import time
     start = time.time()
+    if "proficiency" in sys.argv:
+        with ProcessPoolExecutor() as pool:
+            for kind, (tests, counts) in zip(PEOPLE, pool.map(proficiency, PEOPLE)):
+                share = lambda some, i: 100 * sum(x[i] for x in some) / max(1, len(some))
+                parts = [[x for x in tests if a <= x[0] < b] for a, b in ((0, .45), (.45, .6), (.6, .75), (.75, 1))]
+                print(f"{kind:26} expected {share(tests, 0):3.0f}% right, really {share(tests, 1):3.0f}% | " + "  ".join(f"{share(p, 0):.0f} > {share(p, 1):.0f}" for p in parts if len(p) > 80)
+                      + f" | concepts: expected {st.mean(c[0] for c in counts):.1f}, really {st.mean(c[3] for c in counts):.1f}, inside {100 * st.mean(a <= n <= b for _, a, b, n in counts):.0f}%")
+        sys.exit()
     kinds, protect, days = tables()
     for kind, (share, typical, real) in kinds.items():
         print(f"{kind:18} day 14/30/60: {share[0]:5.1f} {share[1]:5.1f} {share[2]:5.1f}   plan {PLAN[kind]}   typical day {typical[0]}, "

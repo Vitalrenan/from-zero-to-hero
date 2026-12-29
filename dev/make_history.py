@@ -1,4 +1,4 @@
-"""Writes progress/history.jsonl of the 3 sample courses: 3 weeks of a simulated student.
+"""Writes progress/history.jsonl and blocks.jsonl of the 3 sample courses: 3 weeks of a simulated student.
 
 The answers go through the real engine, so every number on the pages is a real result.
 """
@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "plugin/skills/from-zero-to-hero" / "scripts"))
 from parts.engine import mastery, replay, review, study_day                # noqa: E402
 from parts import exam                                                     # noqa: E402
-from parts.files import Course                                             # noqa: E402
+from parts.files import BLOCKS, Course                                     # noqa: E402
 from parts.study import Study                                              # noqa: E402
 
 TODAY = date(2026, 12, 27)
@@ -73,6 +73,20 @@ def study(course, homes, name, seed):
     return history
 
 
+def focus(history):
+    """One focus block on every day with a review: the longest one that the work of the day fills. On one day the student was called away."""
+    out = []
+    for day in sorted({e["at"][:10] for e in history if e.get("place") == "review"}):
+        some = [e for e in history if e["at"][:10] == day and e.get("place") != "exam"]
+        work = sum(e["seconds"] + 7 for e in some)
+        planned = max((n for n in BLOCKS if n <= work * 1.15), default=min(BLOCKS))
+        active, start = min(work, planned), datetime.fromisoformat(some[0]["at"]) - timedelta(seconds=9)
+        pause = [{"at": (start + timedelta(seconds=150)).isoformat(), "why": "hidden", "seconds": 170, "after": 150}] if day == "2026-12-17" else []
+        out.append({"id": f"sample-{day}", "planned": planned, "start": start.isoformat(), "end": (start + timedelta(seconds=active + 170 * len(pause))).isoformat(), "active": active, "extra": 0,
+                    "longest": max(150, active - 150) if pause else active, "pauses": pause, "how": "done" if active == planned else "left", "place": {"review": True}, "sessions": []})
+    return out
+
+
 def fits(course, homes, name, history):
     """A story that shows every status: 8 or 9 of 14, 2 of 6, 0 of 5, and the two wrong ones were strong before."""
     now, before = study_day(f"{TODAY}T20:00:00"), replay([e for e in history if e.get("place") != "exam"])
@@ -113,6 +127,12 @@ if __name__ == "__main__":
         q = next(course.questions[q] for q in rest if course.questions[q]["type"] in ("one", "two"))
         (folder / "progress/open-exam.json").write_text(json.dumps({"exam": "M01-exam1", "part": 2, "at": f"{TODAY}T19:20:00", "answers": {q["id"]: {"given": q["right"], "seconds": 33}},
                                                                     "later": [q["id"]], "on": rest.index(q["id"])}, ensure_ascii=False) + "\n", "utf-8", newline="\n")
+        with open(folder / "progress/blocks.jsonl", "w", encoding="utf-8", newline="\n") as f:
+            f.writelines(json.dumps(x, ensure_ascii=False, separators=(",", ":")) + "\n" for x in focus(history))
+        if name == "money-basics":                                          # one is open: the window was closed after 96 seconds
+            at = f"{TODAY}T19:41:36"
+            (folder / "progress/open-block.json").write_text(json.dumps({"id": "sample-open", "planned": 420, "start": f"{TODAY}T19:40:00", "seen": at, "active": 96, "run": 0, "longest": 0, "pauses": [],
+                                                                         "paused": {"at": at, "why": "leave"}, "place": {"review": True}, "sessions": [], "tab": "page", "seq": 9}) + "\n", "utf-8", newline="\n")
         now = study_day(f"{TODAY}T20:00:00")
         kts = replay(history)
         m = mastery(kts, list(course.kts), now)

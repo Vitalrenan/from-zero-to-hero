@@ -293,8 +293,10 @@ class Safe(unittest.TestCase):
             m = engine.mastery(kts, names, DAY0 + 91, DAY0 + 100)
             engine.review(kts, DAY0 + 91, 30, DAY0 + 100)
             for x in m["kts"].values():
-                self.assertTrue(0 <= x["recall"] <= x["score"] <= .98 and 0 <= x["right_days"] <= 3)
-            self.assertTrue(all(1 <= x.wait <= 60 and x.half_life >= 2 for x in kts.values()))
+                self.assertTrue(0 <= x["recall"] <= .99 and 0 <= x["score"] <= .98 and 0 <= x["right_days"] <= 3)
+            self.assertTrue(all(1 <= x.wait <= 60 and x.half_life >= 2 and x.recall(DAY0 + 91) <= x.score for x in kts.values()))
+            some, least, most = engine.remembered(list(kts.values()), DAY0 + 91)
+            self.assertTrue(0 <= least <= some <= most <= len(kts))
 
 
 if __name__ == "__main__":

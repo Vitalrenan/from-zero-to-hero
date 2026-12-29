@@ -1,5 +1,46 @@
 # Changes
 
+## 1.3.0
+
+- Focus blocks of 5, 7 or 12 minutes. The dashboard asks how long you can study now without interruptions, remembers the last choice, and shows what
+  probably fits, from your own pace. The goal of the day stays the same: the blocks fill it, and the dashboard shows what is left
+- During a block a class and the review show the time that is left. It can be hidden. Confetti and other messages wait until the end
+- An interruption is no study time. After a longer one the page asks: go on with the rest, or start another block? A window that was closed opens at the same
+  question, with the same time
+- When the time is over nothing is sent for you. You finish the open question, and this extra time stands apart. Then a page shows the minutes, the longest time
+  without a pause, where you stopped, and what comes back and why. It offers a break of 1, 2 or 3 minutes, and then the next block. Nothing starts by itself
+- An exam has its own time: a block stands still there
+- The minutes of study count a question without an answer in an exam with the time that you really needed, and only once
+- The gym, a new page (Gimnasio, Academia). Here you train what you got wrong in a class, a review or an exam, what you have not seen for days, the weak base
+  under an error, and what you read in a hurry. At most 5 concepts a day. First a question without help. After an error you see the page of the class again,
+  with your answer and the right one beside it, and then you practise. The dashboard, the end of a review, the result of an exam and the window of every
+  concept lead there
+- The forgetting curve of every concept, after Ebbinghaus: how likely you still know it, what every answer did to it, how it will fall without a review, and
+  when it comes back
+- The proficiency is measured better. After an error it was too low. Now it is the chance that you know a concept today, without help, and it learns from you:
+  it compares what it expected with your real answers. The gym shows how many concepts are there today, with the limits of this estimate. What counts as
+  mastered is as strict as before
+- Practice that fits you. After an answer one sentence says what would help now, and a button opens one more question of the right level: easy, medium after one
+  right answer, hard after two different medium ones, and back to the page after an error. It never takes a question away from the review of today or from an
+  exam, and it does not count as a mastered day
+- The next review has a reason: a first review, you were wrong, or before you forget. It comes when about 80% is still there, and it is open the whole study
+  day. What does not fit into the goal of the day waits for the next one
+- Two new drawings: an illustration in steps, with back, all steps and larger letters, and a decision with its paths. A wrong option can have its own drawing
+  that shows this error
+- A page that was read very fast or very slowly gets one question that shows what stayed. Only active minutes count, and to read needs no hand: the clock
+  goes on without mouse and keyboard as long as the page needs. After a very long time one quiet line asks if you were reading
+- On a phone the confetti does not make a page wider for a moment any more
+- A drawing in steps leaves nothing out: the green button shows the next step first. On a large window all steps stand beside each other
+- Courses from before get all this at their next start. `progress` has four new files: `blocks.jsonl`, `open-block.json`, `activity.json` and `activity.jsonl`
+
+## 1.2.3
+
+- Formulas: a bracket is as tall as what stands in it. Before, the brackets of f'(a) grew with the fraction beside them
+- The chart of the progress: dates and numbers never lie on each other, on a phone, after many weeks and with many mastered concepts, too
+- PDF files that Chrome printed with the font Cambria: "contínua" is one word again. Before, the reader made "contín" and "í ua" of it
+- Two options may differ only in a capital: F(b) and f(b), CO and Co. Before, `check` called them the same option
+- Questions without the line `# KT` above them get a message with the line that is missing. Before, every command stopped with a Python error
+
 ## 1.2.2
 
 - An icon, and a README in the plugin that says everything it does and saves on the computer. The skill itself is the same

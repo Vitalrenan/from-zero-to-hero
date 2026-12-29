@@ -54,6 +54,11 @@ class Build(WithCourse):
                 found = set(re.findall(r"https?://[^\s\"'`)<]+", p.read_text("utf-8"))) - {"http://www.w3.org/2000/svg", "http://www.w3.org/1998/Math/MathML"}
                 self.assertEqual(found, set(), p.name)
 
+    def test_no_window_of_the_browser(self):
+        """A native window stops everything, looks like an error and swallows the next click. The pages have their own ones."""
+        for p in site.ASSETS.glob("*.js"):
+            self.assertNotRegex(p.read_text("utf-8"), r"(?<![\w.])(?:window\.)?(?:alert|confirm|prompt)\(", p.name)
+
     def test_the_pages_are_correct_code(self):
         node = shutil.which("node")
         if not node:

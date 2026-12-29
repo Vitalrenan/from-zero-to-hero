@@ -47,7 +47,8 @@ class Diagrams(unittest.TestCase):
 
     def test_no_code_from_a_text(self):
         bad = "<img src=x onerror=a()>'\"<script"
-        shapes = {"timeline": [f"{bad} :: {bad}"], "boxes": ["a > (<img src=x) b > <script"], "picture": [f"1 {bad}"], "cycle": ["<img src=x > <script > c"], "steps": [bad, "b"],
+        shapes = {"illustration": [f"{bad} :: box Test"], "branch": [bad, "A :: B", f"C :: {bad}"],
+                  "timeline": [f"{bad} :: {bad}"], "boxes": ["a > (<img src=x) b > <script"], "picture": [f"1 {bad}"], "cycle": ["<img src=x > <script > c"], "steps": [bad, "b"],
                   "table": [f"{bad} :: b", f"{bad} :: 1", "c :: 2"], "tree": ["<script > <img src=x, b"], "pair": [f"{bad} :: a", f"b :: {bad}"],
                   "bars": [f"{bad} 5<b>", "c 6<b>"], "lines": [f"{bad} :: <i> :: 2", f"{bad} :: 1 :: 2"]}
         self.assertEqual(set(shapes), set(draw.KINDS))
@@ -118,6 +119,16 @@ class Formulas(unittest.TestCase):
             for part in parts:
                 self.assertIn(part, got, text)
             self.assertIsNone(formula.problem(text), text)
+
+    def test_a_bracket_is_as_tall_as_its_content(self):
+        """A bracket grows with its row. So every pair needs a row of its own: a fraction beside it must not make it taller."""
+        for text, pairs in (("f'(a) = lim_(h -> 0) (f(a + h) - f(a))/h", 3), ("F(b) - F(a) = 1/2", 2), ("(a/b)^2 + (c + d)_1", 2), ("[a, (b + c)]/2 + {x}", 2)):
+            page = xml.dom.minidom.parseString(formula.draw(text))
+            left = [x for x in page.getElementsByTagName("mo") if x.firstChild.data in formula.OPEN]
+            self.assertEqual(len(left), pairs, text)
+            for x in left:
+                self.assertIs(x.parentNode.firstChild, x, text)
+                self.assertEqual(x.parentNode.lastChild.firstChild.data, formula.CLOSE[formula.OPEN.index(x.firstChild.data)], text)
 
     def test_messages(self):
         for text in ("(a + b", "a + b)", "", "a /", "/ b", "a |"):

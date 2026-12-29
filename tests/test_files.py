@@ -60,6 +60,7 @@ MISTAKES = [  # file, old text, new text, part of the message. The problem must 
     ("5-questions/M01.txt", "id: compound-interest-e1 | easy | understand", "id: compound-interest-e1 | easy | evaluate", "does not fit easy"),
     ("5-questions/M01.txt", "+ 1,331\n- simple-interest | 1,300", "- self | 1,331\n- simple-interest | 1,300", None),
     ("5-questions/M01.txt", "- simple-interest | 1,300", "- 1,300", "names the KT behind the error"),
+    ("5-questions/M01.txt", "# percentage\n\n", "", "stands under no KT. Write the KT above its questions: `# percentage`"),
     ("5-questions/M01.txt", "- simple-interest | 1,300", "- simple-intrest | 1,300", "Did you mean `simple-interest`?"),
     ("5-questions/M01.txt", "calc: 1000 * 1.10 ** 3 = 1331", "calc: 1000 * 1.10 ** 3 = 1330", "the result is 1331, not 1330"),
     ("5-questions/M01.txt", "calc: 500 * 1.02 ** 2 = 520.2", "calc: open('x') = 520.2", "only numbers"),
@@ -67,12 +68,15 @@ MISTAKES = [  # file, old text, new text, part of the message. The problem must 
     ("5-questions/exams.txt", "| module | M01 |", "| modul | M01 |", "Kinds: module"),
     ("progress/history.jsonl", '"type":"page","topic":"interest"', '"type":"page","topik":"interest"', "missing or wrong: topic"),
     ("progress/marks.jsonl", '"why":"not clear"', '"why":"bored"', "missing or wrong: why"),
-    ("progress/open-exam.json", '"part": 2', '"part": "2"', "looks like")]
+    ("progress/open-exam.json", '"part": 2', '"part": "2"', "looks like"),
+    ("progress/blocks.jsonl", '"planned":300', '"planned":301', "missing or wrong: planned"),
+    ("progress/open-block.json", '"id"', '"name"', "missing or wrong: id")]
 
 READERS = [(r"course.json", files.read_course), ("profile.json", files.read_profile), ("report.md", files.read_report),
            ("2-raw-content/S", files.read_raw), ("index.md", files.read_index), ("journey.md", files.read_journey), ("/C0", files.read_class),
            ("kt.txt", files.read_kts), ("compare.txt", files.read_compare), ("exams.txt", files.read_exams), ("5-questions/M", files.read_questions),
-           ("history.jsonl", files.read_history), ("marks.jsonl", files.read_marks), ("open-exam.json", files.read_open_exam)]
+           ("history.jsonl", files.read_history), ("marks.jsonl", files.read_marks), ("open-exam.json", files.read_open_exam),
+           ("blocks.jsonl", files.read_blocks), ("open-block.json", files.read_open_block)]
 
 
 def texts(folder):
@@ -183,6 +187,29 @@ class Mistakes(Folder):
                     self.assertTrue(hits, f"expected {name}:{want} with `{message}`, but got:\n" + "\n".join(f"{p.file}:{p.line} {p.text}" for p in found))
                 else:
                     self.assertTrue(any(p.file == name and abs(p.line - want) <= 4 for p in found), found)
+
+    def test_questions_under_no_kt(self):
+        """Without the lines `# KT` there is one message for every KT, at its first question. No other message comes from it."""
+        path = self.copy() / "5-questions/M01.txt"
+        good = path.read_text("utf-8").split("\n")
+        names = [x[2:].split(" |")[0] for x in good if x.startswith("# ")]
+        lines = [x for x in good if not x.startswith("# ")]
+        path.write_text("\n".join(lines), "utf-8", newline="")
+        course = files.Course(path.parents[1])
+        self.assertGreater(len(names), 5)
+        self.assertEqual([p.text.split("`# ")[1] for p in course.problems], [f"{x}`." for x in names])
+        self.assertTrue(all(lines[p.line - 1].startswith("id: ") for p in course.problems))
+        self.assertEqual({q["kts"][0] for x, q in course.questions.items() if x.startswith("percentage-")}, {"percentage"})
+
+    def test_the_same_option_twice(self):
+        """CO is not Co, F(b) is not f(b), and true is not True. Only the same text is the same option."""
+        path = self.copy() / "5-questions/M01.txt"
+        good, options = path.read_text("utf-8"), "+ 1,331\n- simple-interest | 1,300"
+        self.assertIn(options, good)
+        for right, wrong, same in (("F(b) - F(a)", "f(b) - f(a)", False), ("CO", "Co", False), ("1,331", "1,331", True), ("the  same words", "the same words", True)):
+            path.write_text(good.replace(options, f"+ {right}\n- simple-interest | {wrong}", 1), "utf-8", newline="")
+            found = [p.text for p in files.Course(path.parents[1]).problems]
+            self.assertEqual(any("the same option twice" in x for x in found), same, (right, wrong, found))
 
     def test_broken_files(self):
         folder = self.copy()

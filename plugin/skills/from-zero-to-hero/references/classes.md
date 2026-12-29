@@ -64,6 +64,22 @@ class. `check course` counts them. Too long? Two pages, or the rest into `more`.
 - What the subject asks for: mathematics a solved example, history causes and results, law a rule and its exception,
   languages the word in a sentence, programming a few lines with the important one marked.
 
+## Illustrations and decisions
+
+Before writing a page, identify the relationship the student needs to see and its exact source in `from:`. Choose the clearest representation. Use `boxes` for a process, `pair` for a contrast, `branch` for choices and `illustration` for an example built from objects. Prefer the student's original image and numbered labels for precise spatial details. If the source lacks a fact, flag the gap instead of illustrating a guess.
+
+Create the drawing while you write the lesson. Use the student's language for all visible text. The fixed symbol names below work in every language. The course draws them locally. No image service is needed.
+
+```text
+diagram: branch | Is the key valid? | Yes :: Open the document | No :: Ask for a new key
+diagram: illustration | The user sends a request :: user Reader + arrow Sends + server Server | The server returns a document :: server Server + arrow Returns + file Document
+```
+
+- `branch` takes a question (90 characters maximum) and 2 to 4 paths of `condition :: outcome` (32 and 80 characters).
+- `illustration` takes 1 to 4 frames separated by `|`. Each has a caption (90 characters maximum), then `::`, then 1 to 4 items separated by `+`. Each item is a symbol name, one space and a visible label of up to 28 characters. Available symbols are `berry cocoa lemon user server data cloud key file cell coin box arrow`.
+- Describe the relationship in each caption. A reader who cannot see the shapes must be able to follow the explanation. Use one frame per step. The reader can step back, show all frames or enlarge the drawing.
+- Check the source, labels and reading order. Shorten a long caption or split a complex drawing. Never paste SVG, markup or a remote URL into a diagram.
+
 ## Something to look at
 
 Every page has exactly one. It shows the idea of this page, not only its title. If you can cover the text and still understand the
