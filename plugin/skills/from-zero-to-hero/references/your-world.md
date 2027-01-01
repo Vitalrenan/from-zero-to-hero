@@ -40,7 +40,7 @@ The first thing that the student sees: the whole way, from module 1, class 1 to 
 syllabus, for the complete course.
 
 ```text
-theme: cooking | Menu | Recipe | Dinner
+theme: cooking
 goal: As a business owner, choose the best loan for a new restaurant
 icons: tools-kitchen-2, building-store, plane, building-castle
 M01 | Why borrowed money costs more than you got
@@ -51,37 +51,21 @@ M02 | Your restaurant needs an oven: which bank costs less?
 
 | Line | Rule |
 |---|---|
-| `theme` | The `theme` of `profile.json`, then three names: for a module, a class and an exam. 24 letters at most |
+| `theme` | The `theme` of `profile.json`. Its icon is the sign of the course |
 | `goal` | The last stop: a task from the career that uses the goals of the syllabus. 120 letters at most |
 | `icons` | 1 to 8 names from the list below, the theme first, then the other answers. Leave the line out if nothing fits |
 | `M01`, `M01-C01` | One line for every module and every class, 80 letters at most: why this idea matters. About 1 in 3 seen from their world |
 
 - **The idea must be in the line.** "Interest on interest: why 3 years at 10% are more than 30%" says it. "The secret ingredient!" is nothing.
-- The theme gives its names to the modules, classes and exams. The lines do not have to talk about it.
+- Modules, classes and exams are always called that. Never rename them after the hobby ("Recipe 3"): the student did not see that it was
+  meant for them, and did not know what it was. The lines do not have to talk about the theme either.
 - The script adds titles, numbers and minutes. Do not write them.
 - The language is the language of the course, like in the syllabus.
-- **No answers in the profile?** `theme: neutral`, without names. The goal is a task from normal life or from the exam, and the
+- **No answers in the profile?** `theme: neutral`. The goal is a task from normal life or from the exam, and the
   lines say in plain words why the class matters.
 
 Then `check course`, and `show journey --language pt-BR`, with the language in which the student writes to you. Send it word
 for word. Below it: what you do next, and when the first module will be ready to study.
-
-**Names for a theme.** Another hobby gets its names in the same way: something large, one part of it, its big day.
-
-| Hobby | English | Español | Português |
-|---|---|---|---|
-| Running | Season, Training, Race | Temporada, Entrenamiento, Carrera | Temporada, Treino, Corrida |
-| Football | Match week, Training, Match | Jornada, Entrenamiento, Partido | Rodada, Treino, Jogo |
-| Dancing | Choreography, Rehearsal, Show | Coreografía, Ensayo, Función | Coreografia, Ensaio, Apresentação |
-| Cooking | Menu, Recipe, Dinner | Menú, Receta, Cena | Cardápio, Receita, Jantar |
-| Drawing | Collection, Sketch, Exhibition | Colección, Boceto, Exposición | Coleção, Esboço, Exposição |
-| Gardening | Garden, Planting, Harvest | Jardín, Siembra, Cosecha | Jardim, Plantio, Colheita |
-| Video games | World, Level, Final boss | Mundo, Nivel, Jefe final | Mundo, Fase, Chefão |
-| Chess | Tournament, Game, Final | Torneo, Partida, Final | Torneio, Partida, Final |
-| Travelling | Trip, Stop, Arrival | Viaje, Parada, Llegada | Viagem, Parada, Chegada |
-| Reading | Book, Chapter, Last chapter | Libro, Capítulo, Último capítulo | Livro, Capítulo, Último capítulo |
-| Singing | Album, Song, Concert | Álbum, Canción, Concierto | Álbum, Música, Show |
-| A career | Project, Task, Delivery | Proyecto, Tarea, Entrega | Projeto, Tarefa, Entrega |
 
 **Icons:** `ball-football` (soccer), `ball-american-football`, `ball-baseball`, `ball-basketball`, `ball-tennis`,
 `ball-volleyball`, `barbell`, `beach`, `bike`, `book`, `book-2`, `brain`, `briefcase`, `brush`, `building-bank`,

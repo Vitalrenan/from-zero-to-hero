@@ -355,8 +355,6 @@
   "study_room_1": "With {m} minutes a day there is time for 1 class",
   "study_estimate": "An estimate, made with simulated students.",
   "approve": "Is this the course you want? Say yes, or tell me what to change: less, more, another order.",
-  "journey_stop": "{name} (class {n})",
-  "journey_part": "{name} (module {n})",
   "date": "{day} {month}",
   "date_year": "{day} {month} {year}",
   "graph_title": "map of the ideas",

@@ -1,5 +1,11 @@
 # Changes
 
+## 1.3.2
+
+- Modules, classes and exams are called Module, Class and Exam again, in every course. Names from a hobby ("Menu", "Recipe") confused students. Career,
+  hobbies and places stay in the icons, the goal and some examples. Old courses need no change: their names are no longer shown
+- Pages of a class explain first what something is and what it is for. Every bullet is a whole sentence. A page may have 85 words, before it was 45
+
 ## 1.3.1
 
 - Install the standalone skill for Claude Code through skills.sh. See the README for install, update and removal commands.

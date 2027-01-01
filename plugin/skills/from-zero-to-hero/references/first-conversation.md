@@ -206,7 +206,7 @@ Did `extract` ask for something? Then a third form right after this one, or one 
 ## The answers: profile.json
 
 `deep` = with a `*`, or with details in their own words. `light` = everything else, also a chosen option. `detail` keeps what makes a
-hobby special ("Italian food", "samba"). `lives` and `dream` are places: city and country. `theme` gives the names in the journey: the `name`
+hobby special ("Italian food", "samba"). `lives` and `dream` are places: city and country. `theme` gives the course its icon: the `name`
 of one hobby, written in exactly the same way, one with `*` first. No hobby? The career. Leave out what the student did not say.
 Skipped: write `{}`, so nobody asks again.
 

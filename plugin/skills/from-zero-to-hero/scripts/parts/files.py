@@ -371,7 +371,7 @@ icons.known = {}
 
 def read_journey(path, problems, root=None):
     f = File(path, problems, root)
-    out = {"theme": None, "names": None, "goal": "", "icons": [], "lines": {}, "at": {}, "where": {}}
+    out = {"theme": None, "goal": "", "icons": [], "lines": {}, "at": {}, "where": {}}
     for n, line in f.rest(1):
         if not line.strip():
             continue
@@ -388,12 +388,10 @@ def read_journey(path, problems, root=None):
                     f.bad(n, f"`{x}` is not an icon.{near(x, icons()) or ' All names are in assets/icons.json.'}")
         elif m:
             p = split(m[2])
-            if p == ["neutral"]:
-                out["theme"] = "neutral"
-            elif len(p) == 4 and all(p):
-                out["theme"], out["names"] = p[0], dict(zip(("module", "class", "exam"), p[1:]))
+            if len(p) in (1, 4) and all(p):                                     # 4: a course from before 1.3.2 also has names for module, class and exam. Nobody shows them any more
+                out["theme"] = p[0]
             else:
-                f.bad(n, "looks like `theme: Music | Album | Track | Concert`, or `theme: neutral`.")
+                f.bad(n, "looks like `theme: Music`, or `theme: neutral`.")
         elif len(p) == 2 and p[1] and re.fullmatch(rf"{CLASS}|M\d{{2}}", p[0]):
             if p[0] in out["lines"]:
                 f.bad(n, f"`{p[0]}` appears twice.")

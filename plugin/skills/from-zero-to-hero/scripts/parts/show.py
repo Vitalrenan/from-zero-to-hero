@@ -132,16 +132,14 @@ def journey(c, lang=None):
     """The way of the student, from module 1, class 1 to the last task."""
     x, j = c.index, c.journey
     t = Words(lang or c.course.get("language") or "en")
-    names, neutral = j["names"] or {}, not j["names"]
     classes = c.classes_in_order()
-    called = lambda what, n: f"{t(what)} {n}" if neutral else t({"module": "journey_part", "class": "journey_stop"}[what], name=f"{names[what]} {n}", n=n)
-    out = [f"**{t('journey')}: {c.course.get('name', x['course'])}**" + ("" if neutral else f" · {j['theme']}"), "",
+    out = [f"**{t('journey')}: {c.course.get('name', x['course'])}**" + ("" if j["theme"] in (None, "neutral") else f" · {j['theme']}"), "",
            f"- {t('journey_from')}: {classes[0]['title']}", f"- {t('journey_to')}: {j['goal']}"]
     for i, m in enumerate(x["modules"], 1):
-        out += ["", f"**{called('module', i)}: {m['title']}**  ", j["lines"].get(m["id"], "")]
+        out += ["", f"**{t('module')} {i}: {m['title']}**  ", j["lines"].get(m["id"], "")]
         if len(classes) <= SHORT or i == 1:
-            out += [f"- {called('class', n)}: **{y['title']}**, {t('minutes', y['minutes'])}. {j['lines'].get(y['id'], '')}" for n, y in enumerate(m["classes"], 1)]
-            out.append(f"- {names.get('exam', t('exam'))}: {t('module_exam')}")
+            out += [f"- {t('class')} {n}: **{y['title']}**, {t('minutes', y['minutes'])}. {j['lines'].get(y['id'], '')}" for n, y in enumerate(m["classes"], 1)]
+            out.append(f"- {t('exam')}: {t('module_exam')}")
         else:
             out.append(f"- {t('classes', len(m['classes']))}: " + " · ".join(y["title"] for y in m["classes"]))
     return [*out, "", f"**{t('finish')}**: {t('finish_text')}"]

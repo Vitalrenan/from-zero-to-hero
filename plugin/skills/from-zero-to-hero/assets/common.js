@@ -49,11 +49,8 @@ const kdot = id => {
 const dots = ids => html`<div class="dots">${ids.map(kdot)}</div>`;
 const legend = () => html`<ul class="legend">${STATUS.slice().reverse().map(s => html`<li>${state(s, { learning: 1, almost: 2 }[s])}</li>`)}</ul>`;
 
-/** Names of the theme: "Practice 2", "Grand Prix 1", "Race". Without a theme: "Class 2". */
-const called = (what, n) => {
-  const name = App.d.theme.names?.[what] ?? t(what);
-  return n ? `${name} ${n}` : name;
-};
+/** "Class 2", "Module 1", "Exam": always the plain words, so nobody has to guess what they mean. */
+const called = (what, n) => n ? `${t(what)} ${n}` : t(what);
 const allClasses = () => App.d.modules.flatMap(m => m.classes);
 const classOf = id => allClasses().find(c => c.id === id);
 const classNr = id => Number(id.slice(-2));

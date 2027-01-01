@@ -37,9 +37,7 @@ MISTAKES = [  # file, old text, new text, part of the message, where the problem
     (INDEX, ", S02-sheet-Loans, S03, S04", ", S04", "S02-sheet-Loans, S03: in no module. Every page of the student needs a place", 0, "M01"),
     (INDEX, "- Taxes: not in your files", "- Taxes: not in your files | S01-p3", "S01-p3 is not included, but a module uses it, too"),
     (INDEX, "- Taxes: not in your files", "- Taxes: not in your files | S01-p99", "is not in the raw content"),
-    (JOURNEY, "theme: Formula 1 |", "theme: Perfumes |", "the theme is `Perfumes`, but profile.json says `Formula 1`"),
-    (JOURNEY, "| Grand Prix | Practice | Race", "| Race | Practice | Race", "three different names"),
-    (JOURNEY, "| Grand Prix | Practice | Race", "| The largest Grand Prix of the year | Practice | Race", "24 is the limit"),
+    (JOURNEY, "theme: Formula 1", "theme: Perfumes", "the theme is `Perfumes`, but profile.json says `Formula 1`"),
     (JOURNEY, "device-tv", "device-tv, book, school, music", "9 icons. 8 is the limit"),
     (JOURNEY, "M03-C01 | A little after every race\nM03-C02 | Prices race, too", "M03-C01 | A little after every race", "M03-C02: no line"),
     (JOURNEY, "M03-C02 | Prices race, too", "M03-C02 | Three banks on the grid, one winner", "M03-C02 has the same line as M02-C02"),
@@ -47,7 +45,7 @@ MISTAKES = [  # file, old text, new text, part of the message, where the problem
     (JOURNEY, "M03-C02 | Prices race, too", "M03-C02 | " + "Prices race, too, and " * 5, "80 is the limit"),
     (CLASS, "class: Simple and compound interest", "class: Compound interest", "but the syllabus says `Simple and compound interest`", None),
     (CLASS, "minutes: 12", "minutes: 15", "it has 15 minutes, but the syllabus says 12", None),
-    (CLASS, "idea: You also earn", f"idea: {LONG} {LONG} You also earn", "45 is the limit", None),
+    (CLASS, "idea: You also earn", f"idea: {LONG} {LONG} {LONG} {LONG} You also earn", "85 is the limit", None),
     (CLASS, "- Year 1:", "- One\n- Two\n- Three\n- Year 1:", "6 bullets. 5 is the limit", None),
     (CLASS, "diagram: bars", "more: bars", "has nothing to look at", None),
     (CLASS, "done:", "more:", "has no line `done:`", None),
@@ -103,7 +101,7 @@ class Limits(test_files.Folder):
         self.assertIn("- Exam: Module exam", said)
         self.assertIn("- The other files: later · *money-basics.pdf, savings.xlsx, words.txt*", show.syllabus(c, None, TODAY))
         path = folder / JOURNEY
-        path.write_text(path.read_text("utf-8").replace("theme: neutral", "theme: Music | Album | Track | Concert"), "utf-8")
+        path.write_text(path.read_text("utf-8").replace("theme: neutral", "theme: Music"), "utf-8")
         self.assertIn("Without answers the theme is `neutral`", limits.of(files.Course(folder))[0].text)
 
     def test_a_course_can_be_too_large(self):
@@ -254,7 +252,7 @@ class Show(test_files.Folder):
         self.assertIn(" · ".join(f"Class {k} of 4" for k in range(1, 7)) + "  ", said)
         way = show.journey(files.Course(folder))
         self.assertIn("- 6 classes: " + " · ".join(f"Class {k} of 4" for k in range(1, 7)), way)
-        self.assertIn("- Practice 3 (class 3): **Months and years**, 14 min. Never compare laps with minutes", way, "module 1 has every class")
+        self.assertIn("- Class 3: **Months and years**, 14 min. Never compare laps with minutes", way, "module 1 has every class")
         path.write_text(text.replace("- C01 | What", "## M01-A First steps\n- C01 | What").replace("- C03 | Months", "## M01-B Time\n- C03 | Months"), "utf-8")
         said = "\n".join(show.syllabus(files.Course(folder), None, TODAY))
         self.assertIn("\n*First steps*\n\n1. What is interest? · 10 min\n2. Simple and compound interest · 12 min\n\n*Time*\n\n3. Months and years", said)
@@ -382,15 +380,14 @@ class References(test_files.Folder):
         (folder / INDEX).write_text(self.example("syllabus.md", "---\ncourse:").replace("S01-p18 to S01-p19", "S01-p18 to S01-p19, S02-sheet-Savings"), "utf-8")
         self.assertEqual(limits.of(files.Course(folder)), [])
 
-    def test_names_for_a_theme(self):
-        rows = re.findall(r"^\| ([^|]+) \| ([^|]+) \| ([^|]+) \| ([^|]+) \|$", (HERE.parent / "plugin/skills/from-zero-to-hero" / "references/your-world.md").read_text("utf-8"), re.M)
-        rows = [r for r in rows if r[0] not in ("Hobby", "---")]
-        self.assertEqual(len(rows), 12, "the 11 hobbies of form 2, and a career")
-        for what, *langs in rows:
-            for names in langs:
-                three = names.split(", ")
-                self.assertEqual((len(three), len(set(three))), (3, 3), what)
-                self.assertTrue(all(len(x) <= 24 for x in three), what)
+    def test_a_course_with_names_from_before(self):
+        """Until 1.3.1 the theme had names for module, class and exam. Such a course still works, and shows the plain words."""
+        folder = self.copy()
+        path = folder / JOURNEY
+        now = show.journey(files.Course(folder))
+        path.write_text(path.read_text("utf-8").replace("theme: Formula 1", "theme: Formula 1 | Grand Prix | Practice | Race"), "utf-8")
+        c = files.Course(folder)
+        self.assertEqual((limits.of(c, "journey"), show.journey(c)), ([], now))
 
     def test_icons(self):
         """The list in the rules is shorter than the file: only names, and without the signs of the pages."""

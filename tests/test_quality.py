@@ -186,7 +186,7 @@ class World(test_files.Folder):
         folder, n, k = self.copy(), 0, 0
         (folder / "profile.json").write_text(json.dumps(profile), "utf-8")
         journey = folder / "3-course/journey.md"
-        journey.write_text(re.sub(r"^theme: [^|]+", "theme: cooking ", journey.read_text("utf-8")), "utf-8")
+        journey.write_text(re.sub(r"^theme: .+", "theme: cooking", journey.read_text("utf-8")), "utf-8")
         for path in sorted((folder / "5-questions").glob("M*.txt")):
             def scene(_):
                 nonlocal n, k

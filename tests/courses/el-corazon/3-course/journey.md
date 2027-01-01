@@ -1,4 +1,4 @@
-theme: Series médicas | Temporada | Episodio | Final de temporada
+theme: Series médicas
 goal: En enfermería, explicar a un paciente el camino de su sangre
 icons: heart-rate-monitor, nurse, run, tools-kitchen-2, music, ball-football
 M01 | Conoce a los protagonistas

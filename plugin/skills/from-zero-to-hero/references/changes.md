@@ -58,7 +58,7 @@ Ready with a page: `changes --done S01-p6`, or `--done all`.
 
 1. Change `profile.json`. Move the names that are gone into `before`: `"before": ["cooking"]`. Old texts can keep them.
 2. Ask once: only for new texts, or the old ones, too? Without an answer: only new texts, and say so. All old texts cost a lot of time.
-3. New theme? Then also `journey.md`: the names and one line for every class.
+3. New theme? Then also `journey.md`: the theme, the icons and one line for every class.
 4. Old texts, too: change `world:` and the questions with this `scene:`, module by module, first the ones that the student has not studied.
    The same idea, level, source and solution. Only the story is new.
 

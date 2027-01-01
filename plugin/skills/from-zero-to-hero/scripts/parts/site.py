@@ -151,7 +151,7 @@ def static(c):
     problems = []
     text = read_texts(ASSETS, problems)[lang]
     return {"lang": lang, "name": c.course["name"], "goal": j.get("goal") or (c.index["goals"][0]["text"] if c.index.get("goals") else ""), "icons": mine,
-            "theme": {"names": j.get("names"), "icon": mine[0]}, "kts": {k: {"name": names[k], "needs": [n for n in x["needs"] if n in kts], "page": where.get(k)} for k, x in kts.items()},
+            "theme": {"icon": mine[0]}, "kts": {k: {"name": names[k], "needs": [n for n in x["needs"] if n in kts], "page": where.get(k)} for k, x in kts.items()},
             "modules": modules, "compare": [{"kts": x["kts"], "same": x["same"], "differs": x["differs"], "remember": x["remember"]} for x in c.compare],
             "goals": sorted(study.MINUTES.values())}, {k: v for k, v in text.items() if not k.startswith(("study_", "syllabus", "graph_", "approve"))}
 

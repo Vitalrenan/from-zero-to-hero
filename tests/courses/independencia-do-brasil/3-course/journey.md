@@ -1,4 +1,4 @@
-theme: Novelas | Fase | Capítulo | Último capítulo
+theme: Novelas
 goal: Na sala de aula, contar a história de 1822 em 10 minutos
 icons: device-tv-old, school, book, microphone-2, music, perfume, ball-football
 M01 | Uma família importante chega à cidade

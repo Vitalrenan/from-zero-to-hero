@@ -355,8 +355,6 @@
   "study_room_1": "Con {m} minutos al día cabe 1 clase",
   "study_estimate": "Es una estimación, hecha con estudiantes simulados.",
   "approve": "¿Es este el curso que quieres? Di que sí, o dime qué cambiar: menos, más, otro orden.",
-  "journey_stop": "{name} (clase {n})",
-  "journey_part": "{name} (módulo {n})",
   "date": "{day} de {month}",
   "date_year": "{day} de {month} de {year}",
   "graph_title": "mapa de las ideas",

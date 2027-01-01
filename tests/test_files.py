@@ -37,7 +37,7 @@ MISTAKES = [  # file, old text, new text, part of the message. The problem must 
     ("3-course/index.md", "| S01-p15 to S01-p17", "| S01-p15 to S01-p99", "is not in the raw content"),
     ("3-course/index.md", "| S01-p15 to S01-p17", "| S01-p15 to S01-p179999999", "is not a source page"),
     ("3-course/index.md", "| S01-p15 to S01-p17", "| S01-p15 to S01-p170000", "is not a source page"),
-    ("3-course/journey.md", "| Grand Prix | Practice | Race", "| Grand Prix | Practice", "theme: Music"),
+    ("3-course/journey.md", "theme: Formula 1", "theme: Formula 1 | Grand Prix | Practice", "theme: Music"),
     ("3-course/journey.md", "M02-C01 |", "M02-C07 |", "is not in the syllabus"),
     ("3-course/journey.md", "icons: steering-wheel", "icons: steering-whel", "Did you mean `steering-wheel`?"),
     (CLASS, "kt: compound-interest", "kt: compound-intrest", "Did you mean `compound-interest`?"),

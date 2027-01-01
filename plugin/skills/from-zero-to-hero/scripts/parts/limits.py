@@ -9,7 +9,7 @@ from .extract import NAMES, SURE, language, ranges
 from .files import Problem, answers, near
 
 TITLE, GOAL, LINE = 60, 120, 80                                             # letters: it must fit on a phone
-PAGE, WORLD, MORE = 45, 20, 80                                              # words
+PAGE, WORLD, MORE = 85, 20, 80                                              # words
 SCENES = 3                                                                  # one page in 3 has an example from the world of the student
 CLASSES = 60                                                                # in one course
 VAGUE = {   # nobody can test these
@@ -118,10 +118,6 @@ def _journey(c, bad):
         bad(where("theme"), f"the theme is `{j['theme']}`, but profile.json says `{theme}`.")
     elif not theme and j["theme"] not in (None, "neutral", *names):
         bad(where("theme"), f"`{j['theme']}` is no answer in profile.json.{near(j['theme'], names)} Without answers the theme is `neutral`.")
-    for k in (j["names"] or {}).values():
-        _long(where("theme"), k, 24, f"`{k}`", bad)
-    if j["names"] and len(set(map(str.casefold, j["names"].values()))) < 3:
-        bad(where("theme"), "module, class and exam need three different names.")
     _long(where("goal"), j["goal"], GOAL, "the goal", bad)
     if len(j["icons"]) > 8:
         bad(where("icons"), f"{len(j['icons'])} icons. 8 is the limit.")

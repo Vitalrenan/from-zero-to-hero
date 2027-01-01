@@ -1,4 +1,4 @@
-theme: Formula 1 | Grand Prix | Practice | Race
+theme: Formula 1
 goal: As a business owner, choose the best loan for a racing team
 icons: steering-wheel, building-store, tools-kitchen-2, plane, perfume, device-tv
 M01 | Small gains win championships

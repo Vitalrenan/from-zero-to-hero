@@ -18,10 +18,10 @@ minutes: 12
 kt: compound-interest
 uses: simple-interest
 from: S01-p12, S02-sheet-Savings
-idea: You also earn interest on the earlier interest.
-- Year 1: 10% of 1,000 = **100**
-- Year 2: 10% of 1,100 = **110**
-- Year 3: 10% of 1,210 = **121**
+idea: You leave money in the bank for some years, and every year it earns interest. With compound interest, next year's interest is calculated on the earlier interest, too.
+- You start with 1,000, at 10% a year. In year 1 you earn **100**
+- In year 2 the bank calculates 10% of 1,100, so you earn **110**
+- In year 3 it is 10% of 1,210: you earn **121**, because the amount has grown again
 diagram: bars | start 1,000 | year 1 1,000 + 100 | year 2 1,100 + 110 | year 3 1,210 + 121
 exercise: compound-interest-e1
 more: Total = start × (1 + rate) to the power of the number of periods.
@@ -39,8 +39,8 @@ overview: boxes | Start > Interest > New start
 | `kt` | the ideas from kt.txt that are explained here for the first time, 1 to 3. This page is their home |
 | `uses` | ideas from earlier pages that come back. Optional |
 | `from` | the source pages. They must be in this module of the syllabus |
-| `idea` | the page in one sentence |
-| `- …` | 3 to 5 bullets. The important word or number in `**bold**` |
+| `idea` | 2 or 3 short sentences: what this is, and which problem it solves. Read first, so it gives the context for everything below |
+| `- …` | 3 to 5 bullets. Each one is a whole sentence that is clear alone. The important word or number in `**bold**` |
 | `diagram`, `picture`, `formula`, `code` | one of them on every page, see below |
 | `exercise` | an easy question about what was just read, after every 2 or 3 pages: `compound-interest-e1`. You write it later, with the questions of this module |
 | `more` | "Notes": the reason, a second example, the exact definition. 80 words at most. Optional |
@@ -49,11 +49,18 @@ overview: boxes | Start > Interest > New start
 | `done` | end of every chapter: what the student can do now. Exact, no praise |
 | `overview` | end of the class: one diagram with everything |
 
-**Limits:** 45 words for idea and bullets together, 60 letters for a title, 6 pages in a chapter, 4 chapters and 12 pages in a
+**Limits:** 85 words for idea and bullets together, 60 letters for a title, 6 pages in a chapter, 4 chapters and 12 pages in a
 class. `check course` counts them. Too long? Two pages, or the rest into `more`. Never a smaller letter.
 
 ## How to write a page
 
+- **First the context, then the details.** Somebody who never heard of this opens the page: after the idea they know what it is, what it is for, and why
+  it stands here. Only then come the cases, limits and numbers.
+- **Short is good, cut off is not.** A bullet keeps its subject and its reason. Weak: "Fixed: stays the same". What stays the same? Good: "With a
+  **fixed** rate, the interest stays the same for the whole loan". Weak: "Costs more". Good: "A longer loan has smaller payments, but **costs more** in total".
+- Labels in a drawing follow the same rule: what two sides are for, not only their names.
+- What the class exercise asks stands on the page, not only in the notes.
+- Read the page again without the files. Is there a word that nobody explained, or a "what does this belong to?" Then it is not ready.
 - Explain directly, inside the subject. The student came for the subject: bullets, notes and diagrams never talk about their job or hobbies.
 - Short, daily words. One new word for one new idea, explained where it appears first, and always the same word after that.
 - First the example with numbers or a case, then the rule, if the idea is new for most people.
