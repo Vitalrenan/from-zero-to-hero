@@ -1,5 +1,7 @@
 # From Zero to Hero
 
+[![Install on skills.sh](https://img.shields.io/badge/skills.sh-Install-18181b)](https://www.skills.sh/vitalrenan/from-zero-to-hero/from-zero-to-hero)
+
 **Turn your own files into a course, and see what you have really mastered.**
 
 A skill for [Claude Code](https://code.claude.com). Give it your slides, a PDF, notes or photos of a whiteboard, on any
