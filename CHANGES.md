@@ -1,5 +1,10 @@
 # Changes
 
+## Not released yet
+
+- The skill never installs Python packages, and Claude is told not to. It says which package is missing and what it is for, and you install it yourself. The README
+  shows how, in the new part "Python packages". Text files need no package
+
 ## 1.3.2
 
 - Modules, classes and exams are called Module, Class and Exam again, in every course. Names from a hobby ("Menu", "Recipe") confused students. Career,

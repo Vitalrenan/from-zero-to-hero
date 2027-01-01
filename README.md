@@ -66,8 +66,28 @@ After a module is ready, you study without Claude: open `Start studying` in the 
 
 - Claude Code on your computer. The skill opens a course in your browser, so it is not made for the chat on claude.ai
 - [Python](https://www.python.org/downloads/) 3.10 or newer
-- The Python packages `pypdfium2`, `Pillow` and `openpyxl`, if your files need them. Claude asks before it installs anything
+- The Python packages `pypdfium2`, `Pillow` and `openpyxl`, if your files need them: see [Python packages](#python-packages)
 - Only for pictures from PowerPoint and for old Office files: Microsoft Office or LibreOffice (free)
+
+### Python packages
+
+Text files (`.txt`, `.md`, `.csv`) need no package. For other files you install the packages once, yourself. The skill never installs anything.
+
+| Your files | Package |
+|---|---|
+| PDF, PowerPoint | `pypdfium2` and `Pillow` |
+| Word, photos | `Pillow` |
+| Excel | `openpyxl` |
+| Slides and old Office files, read with Microsoft Office on Windows | also `pywin32` |
+
+Open a terminal and run this line with the packages that you need:
+
+```
+python -m pip install pypdfium2 Pillow openpyxl
+```
+
+On Mac and Linux write `python3`. You have more than one Python? Claude shows the path of the one that it uses: write this path in quotation marks
+instead of `python` (in PowerShell with `&` and a space before it). Then tell Claude that you are ready.
 
 A course uses the language of your files: English, Spanish or Brazilian Portuguese.
 

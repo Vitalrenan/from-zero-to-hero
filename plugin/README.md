@@ -50,8 +50,8 @@ It was tested on Windows. Mac, Linux and LibreOffice should work, but nobody has
   version of this plugin.
 - **Uses Office or LibreOffice in the background**, if you have it, to read slides and old files.
   Macros never run, and it closes only the programs that it started.
-- **Installs nothing by itself.** If a Python package is missing, Claude asks you first. With your yes, it runs `pip install`
-  for the packages above, which come from PyPI.
+- **Installs nothing.** If a Python package is missing, Claude says which one and what it is for. You install it yourself:
+  [how to do it](https://github.com/Vitalrenan/from-zero-to-hero#python-packages). Text files need no package.
 
 ## Your data
 

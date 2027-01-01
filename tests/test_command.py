@@ -212,6 +212,25 @@ class Setup(Folder):
         for name in ("Python", "pypdfium2", "Pillow", "openpyxl", "PowerPoint", "Excel", "Word"):
             self.assertIn(name, text)
 
+    def test_a_missing_package_is_for_the_student(self):
+        self.put("a.pdf")
+        done = subprocess.run([sys.executable, "-S", "-X", "utf8", str(SCRIPTS / "mastery.py"), "setup", str(self.folder)],   # -S: Python without packages
+                              capture_output=True, text=True, encoding="utf-8")
+        text = done.stdout
+        self.assertEqual(done.returncode, 1, done.stderr)
+        self.assertIn("Missing Python packages: pypdfium2 Pillow. Do not install them.", text)
+        self.assertIn("#python-packages", text)
+        self.assertIn(sys.executable, text)
+        self.assertIn("### Python packages", (HERE.parent / "README.md").read_text("utf-8"), "the link goes there")
+
+    def test_no_file_installs_a_package(self):
+        """The plugin does not install, and does not tell Claude to install."""
+        plugin = HERE.parent / "plugin"
+        files = [p for p in plugin.rglob("*") if p.suffix in (".py", ".md", ".json", ".js", ".html")]
+        self.assertGreater(len(files), 30)
+        for path in files:
+            self.assertNotRegex(path.read_text("utf-8"), r"(?i)\bpip3?\b|\bnpm i(nstall)?\b|\bnpx\b|\buvx?\b|ensurepip", str(path))
+
     def test_nothing_is_installed(self):
         code = (SCRIPTS / "parts/setup.py").read_text("utf-8") + (SCRIPTS / "mastery.py").read_text("utf-8")
         self.assertNotIn("subprocess", code)

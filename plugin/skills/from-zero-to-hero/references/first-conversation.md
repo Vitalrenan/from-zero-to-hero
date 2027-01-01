@@ -96,7 +96,8 @@ Vamos lá! Primeiro, três perguntas rápidas:
 
 ## Between the forms
 
-1. First course on this computer: `setup <files>`. Something is missing? Say what it is for, and ask before you install.
+1. First course on this computer: `setup <files>`. Something is missing? Say what it is for and give the link
+   that it shows. The student installs it, never you. Then run `setup` again.
 2. `new "<name>" --goal exam --exam-date 2027-03-14 --minutes 20 --files <files>`. The name is what the student calls it,
    with its accents and capital letters: "História", not "historia".
 3. `extract --course <folder>`. It takes seconds, only PowerPoint and old Office files take longer.

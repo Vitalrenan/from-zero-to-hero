@@ -51,7 +51,8 @@ only where no such tool exists.
 - Only a subject and no files? Ask for material, with form 1: a chapter, slides, notes, photos, or text in the
   chat. Do not write a course from memory. The student could not check it.
 - Form 2 can be skipped. Then the examples are neutral.
-- Something is missing on this computer? Ask before you install anything.
+- Something is missing on this computer? Never install it. Say what it is for and give the link from `setup`. The student installs it, or saves
+  the file in another type.
 
 ## Making a course
 

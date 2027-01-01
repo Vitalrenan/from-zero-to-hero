@@ -52,6 +52,9 @@ def one_course(args):
     sys.exit("There are several courses here. Choose one with --course: " + ", ".join(str(f) for f in found))
 
 
+HOW = "https://github.com/Vitalrenan/from-zero-to-hero#python-packages"
+
+
 def setup(args):
     from parts.setup import look, types_in
     lost = [p for p in args.paths if not Path(p).exists()]
@@ -60,7 +63,8 @@ def setup(args):
     lines, missing, unread = look(types_in(args.paths))
     say(*lines)
     if missing:
-        say("", "Ask the student before you install:", f'  "{sys.executable}" -m pip install {" ".join(missing)}')
+        say("", f"Missing Python packages: {' '.join(missing)}. Do not install them. The student does it, or saves the files as .txt, which need none.",
+            f"How: {HOW}", f"They belong to this Python: {sys.executable}")
     if unread:
         say("", f"Without Office or LibreOffice these files are not read completely: {' '.join(sorted(set(unread)))}.",
             "Ask the student to save them as PDF, or to install LibreOffice (free).")
