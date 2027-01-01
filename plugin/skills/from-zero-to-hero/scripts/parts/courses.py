@@ -10,7 +10,7 @@ from pathlib import Path
 from . import changes, engine, quality, show
 from .files import FORMAT, MINUTES, Course, plain, read_course, void_answers
 from .limits import problems
-from .setup import TYPES
+from .setup import TYPES, source_files
 
 FOLDERS = ("1-sources", "2-raw-content", "3-course", "4-knowledge", "5-questions", "6-site", "progress")
 
@@ -47,8 +47,8 @@ def make(name, where, goal, exam_date=None, minutes=20, language=None, files=())
 
 
 def _all(files):
-    """Every file in these files and folders."""
-    found = [f for p in map(Path, files) for f in (sorted(x for x in p.rglob("*") if x.is_file()) if p.is_dir() else [p])]
+    """Expand study folders and report missing files before making the course."""
+    found = [f for p in map(Path, files) for f in source_files(p)]
     lost = [f for f in found if not f.exists()]
     if lost:
         raise FileNotFoundError(lost[0])

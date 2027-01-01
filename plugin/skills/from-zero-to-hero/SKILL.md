@@ -1,5 +1,6 @@
 ---
 name: from-zero-to-hero
+license: MIT
 description: >-
   Use this skill first, before you open any file, whenever someone wants to study, learn, memorize
   or prepare for a test from their own material (PDF, slides, Word, Excel, notes, photos) on any

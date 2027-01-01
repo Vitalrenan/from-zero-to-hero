@@ -9,6 +9,19 @@ subject. It makes classes with diagrams, questions, exams and a dashboard that o
 
 ## Install
 
+Choose one installation method. If you already use the Claude Code plugin, keep it.
+
+### Standalone skill via [skills.sh](https://www.skills.sh/docs)
+
+With Node.js and Git installed, run this in a terminal. The `-g` option makes the skill available
+in every study folder for your user account.
+
+```sh
+npx skills add Vitalrenan/from-zero-to-hero --skill from-zero-to-hero -a claude-code -g --copy
+```
+
+### Claude Code plugin
+
 In Claude Code:
 
 ```
@@ -16,7 +29,9 @@ In Claude Code:
 /plugin install from-zero-to-hero@from-zero-to-hero
 ```
 
-Then open a folder with your study files and write, for example:
+### Start studying
+
+Open a folder with your study files in Claude Code and try this prompt.
 
 > Help me study these files
 
@@ -68,6 +83,16 @@ A course uses the language of your files: English, Spanish or Brazilian Portugue
 
 ## Update and remove
 
+Use the same method you chose when installing. Your course files and progress stay in your folder.
+The `Start studying` shortcut needs the skill or plugin to remain installed.
+
+### Standalone skill via skills.sh
+
+Run `npx skills update from-zero-to-hero -g` to update.
+To uninstall, run `npx skills remove from-zero-to-hero -a claude-code -g`.
+
+### Claude Code plugin
+
 **Update.** Run both lines in a terminal. The first one gets the list of versions, the second one the new version:
 
 ```
@@ -84,11 +109,10 @@ Then start Claude Code again. Close the window of an open course, too, and open 
 /plugin uninstall from-zero-to-hero@from-zero-to-hero
 ```
 
-Your courses and your progress are in your own folders. They stay in both cases.
-
 ## For developers
 
-- `plugin/` is what gets installed. `python tests/run.py` runs all tests
+- Claude Code installs `plugin/` as a plugin. The Skills CLI installs only `plugin/skills/from-zero-to-hero/`.
+- `python tests/run.py` runs all tests
 - [dev/README.md](dev/README.md) explains the tools, [CHANGES.md](CHANGES.md) what is new, [dev/design.md](dev/design.md) the look
 - New version: change the number in `plugin/.claude-plugin/plugin.json` and in `VERSION` in `mastery.py`
 

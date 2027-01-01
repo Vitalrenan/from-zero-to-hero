@@ -14,11 +14,23 @@ TYPES = {  # file type: (Python packages, does it need Office or LibreOffice?)
     ".pptx": (("pypdfium2", "Pillow"), "PowerPoint"), ".ppt": (("pypdfium2", "Pillow"), "PowerPoint")}
 
 
+def source_files(path):
+    """Keep project-local agent files out of study material when scanning a folder."""
+    if not path.is_dir():
+        return [path]
+    found = []
+    for root, folders, names in os.walk(path):
+        folders[:] = [name for name in folders if name.casefold() not in {".agents", ".claude"}]
+        base = Path(root)
+        found.extend(base / name for name in names if (base / name).is_file())
+    return sorted(found)
+
+
 def types_in(paths):
     """The file types in these files and folders: {".pdf": 3}. Others are counted, too."""
     out = {}
     for p in map(Path, paths):
-        for f in sorted(p.rglob("*")) if p.is_dir() else [p]:
+        for f in source_files(p):
             if f.is_file() and not f.name.startswith((".", "~$")):
                 out[f.suffix.lower()] = out.get(f.suffix.lower(), 0) + 1
     return out

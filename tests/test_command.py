@@ -72,6 +72,17 @@ class New(Folder):
         self.assertEqual(run("new", "Second course", "--goal", "curiosity", "--in", self.folder)[0], 0)
         self.assertEqual(json.loads((self.folder / "second-course/course.json").read_text("utf-8"))["port"], 8771, "both sites can be open")
 
+    def test_local_skills_are_not_study_material(self):
+        from parts.setup import types_in
+        self.put("week one/notes.txt")
+        self.put(".claude/skills/from-zero-to-hero/SKILL.md")
+        self.put(".agents/skills/from-zero-to-hero/references/changes.md")
+        self.put("week one/.agents/skills/example/assets/license.txt")
+        self.assertEqual(types_in([self.folder]), {".txt": 1})
+        code, text = run("new", "Study", "--goal", "school", "--files", ".", folder=self.folder)
+        self.assertEqual(code, 0, text)
+        self.assertEqual([p.name for p in (self.folder / "study/1-sources").iterdir()], ["notes.txt"])
+
     def test_nothing_is_made_after_a_mistake(self):
         year = date.today().year
         for args, message in ((("--files", self.folder / "gone.pdf"), "Not found"), (("--exam-date", "14/03/2027"), "must look like"),

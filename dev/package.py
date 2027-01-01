@@ -19,13 +19,13 @@ def main(to):
     git = lambda *a: subprocess.run(["git", "-C", str(SKILL), *a], capture_output=True, check=True).stdout
     if git("status", "--porcelain"):
         sys.exit("There are changes that are not in git. Commit first.")
-    names = [n for n in git("ls-files").decode("utf-8").split("\n") if n] + ["LICENSE"]
+    names = [n for n in git("ls-files").decode("utf-8").split("\n") if n]
     look, found = re.compile("|".join([*PERSON, rf"\b{re.escape(getpass.getuser())}\b"]), re.I), []
     path = Path(to) / f"{SKILL.name}.skill"
     memory = io.BytesIO()
     with zipfile.ZipFile(memory, "w", zipfile.ZIP_DEFLATED) as z:
         for n in names:
-            data = ((REPO if n == "LICENSE" else SKILL) / n).read_bytes()
+            data = (SKILL / n).read_bytes()
             if not n.endswith(".woff2"):
                 found += [f"{n}: {m[0]}" for m in look.finditer(data.decode("utf-8"))]
             z.writestr(f"{SKILL.name}/{n}", data)

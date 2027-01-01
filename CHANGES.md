@@ -1,5 +1,11 @@
 # Changes
 
+## 1.3.1
+
+- Install the standalone skill for Claude Code through skills.sh. See the README for install, update and removal commands.
+- When you select a whole study folder, the skill skips `.agents` and `.claude` folders so its own instructions stay out of your course.
+- Standalone installations include the MIT license.
+
 ## 1.3.0
 
 - Focus blocks of 5, 7 or 12 minutes. The dashboard asks how long you can study now without interruptions, remembers the last choice, and shows what
